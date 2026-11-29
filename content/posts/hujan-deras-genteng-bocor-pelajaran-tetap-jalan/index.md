@@ -5,7 +5,7 @@ date: 2026-11-29T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Hujan deras membuat genteng kelas bocor di tengah jam pelajaran, meja digeser, ember dipasang, dan saya belajar bahwa pelajaran yang baik tidak menunggu ruangan yang sempurna."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kehidupan Sekolah", "Pembelajaran Matematika", "Inspirasi"]
 categories: ["Refleksi"]
 ---
@@ -36,4 +36,4 @@ Saya juga belajar bahwa murid memperhatikan cara gurunya menghadapi masalah keci
 
 Minggu depannya genteng itu diperbaiki. Tukang naik ke atap, mengganti dua lembar genteng yang retak, dan sejak itu tidak ada lagi tetesan di pojok belakang kelas. Tetapi saya tidak pernah lupa pagi itu. Setiap kali hujan turun deras dan saya mendengar bunyi hujan di atap seng, saya teringat ember biru di pojok kelas dan empat puluh dua tetes dalam satu menit.
 
-Mungkin itulah yang membuat saya tetap betah mengajar di sekolah ini setelah bertahun-tahun. Bukan karena gedungnya megah atau alatnya lengkap, melainkan karena di kelas yang sederhana ini, hujan boleh bocor dari atap, tetapi semangat belajar anak-anak tidak pernah ikut bocor. Selama guru dan muridnya mau sama-sama menggeser meja dan memasang ember, pelajaran akan selalu menemukan jalannya sendiri.
+Mungkin itulah yang membuat saya tetap betah mengajar di sekolah ini setelah bertahun-tahun. Bukan karena gedungnya megah atau alatnya lengkap, melainkan karena di kelas yang sederhana ini, hujan boleh bocor dari atap, tetapi semangat belajar anak-anak tidak pernah ikut bocor. Selama guru dan muridnya mau sama-sama menggeser meja dan memasang ember, pelajaran akan selalu menemukan jalannya sendiri. Rain ... .
