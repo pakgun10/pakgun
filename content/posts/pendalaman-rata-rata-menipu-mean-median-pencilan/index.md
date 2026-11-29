@@ -5,7 +5,7 @@ date: 2026-11-28T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman mean dan median untuk kelas VIII: mengapa satu nilai pencilan bisa menarik rata-rata menjauh dari kebanyakan murid, dan kapan nilai tengah lebih jujur mewakili kelas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Mean", "Median", "Statistika", "Pendalaman", "Kelas VIII"]
 categories: ["Matematika"]
@@ -48,4 +48,4 @@ Saya biasa menutup materi ini dengan kegiatan singkat. Saya menulis sepuluh nila
 
 Di akhir kegiatan saya menambahkan satu pertanyaan lagi: "Kalau nilai 100 itu ternyata salah ketik dan seharusnya 70, apa yang berubah?" Mereka menghitung ulang: jumlah menjadi $661$, rata-rata menjadi $66{,}1$ — hampir sama dengan median $66{,}5$. Kelas itu pun sadar: ketika tidak ada pencilan, rata-rata dan median berdekatan dan saling menguatkan. Keduanya bercerita sama. Tetapi ketika ada pencilan, keduanya bercerita berbeda — dan tugas kita adalah mendengar kedua cerita itu sebelum mengambil kesimpulan.
 
-Jadi, lain kali Anda melihat satu angka rata-rata — rata-rata nilai kelas, rata-rata penghasilan, rata-rata apa pun — tanyakanlah satu hal: berapa mediannya? Bila keduanya berdekatan, angka itu bisa dipercaya. Bila keduanya berjauhan, ada satu cerita yang sedang disembunyikan oleh satu angka yang terlalu besar, atau terlalu kecil. Dan murid yang bertanya "siapa yang nilainya 69?" di awal pelajaran tadi — ia sudah mengerti hal yang paling penting: angka tidak pernah bercerita sendiri. Kitalah yang harus bertanya.
+Jadi, lain kali Anda melihat satu angka rata-rata — rata-rata nilai kelas, rata-rata penghasilan, rata-rata apa pun — tanyakanlah satu hal: berapa mediannya? Bila keduanya berdekatan, angka itu bisa dipercaya. Bila keduanya berjauhan, ada satu cerita yang sedang disembunyikan oleh satu angka yang terlalu besar, atau terlalu kecil. Dan murid yang bertanya "siapa yang nilainya 69?" di awal pelajaran tadi — ia sudah mengerti hal yang paling penting: angka tidak pernah bercerita sendiri. Kitalah yang harus bertanya. Hemm... .
