@@ -1,0 +1,29 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{amsmath}
+\definecolor{bgdark}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{biru}{HTML}{7FB4E8}
+\pagecolor{bgdark}
+\color{white}
+\begin{document}
+\begin{tikzpicture}[>=stealth, scale=1.0]
+% --- sumbu ---
+\draw[white, thick, ->] (0,0) -- (10.5,0) node[below left, text=white] {\small waktu (menit)};
+\draw[white, thick, ->] (0,0) -- (0,6.2) node[left, text=white] {\small jarak (ratusan m)};
+\foreach \x in {2,4,6,8,10} \draw[white] (\x,0.08) -- (\x,-0.08) node[below, text=white] {\small \x};
+\foreach \y in {1,2,3,4,5} \draw[white] (0.08,\y) -- (-0.08,\y) node[left, text=white] {\small \y};
+% --- grid halus ---
+\draw[white, opacity=0.12, very thin] (0,0) grid[step=0.5] (10,6);
+% --- Andi: berangkat 3 km dari sekolah, jalan 0,15 km/menit ---
+\draw[aksen, very thick] (0,3) -- (5,5.25) node[right, text=aksen, font=\small] {Andi};
+% --- Beni: berangkat 1 km dari sekolah, naik sepeda 0,35 km/menit ---
+\draw[biru, very thick] (0,1) -- (5,5.75) node[right, text=biru, font=\small] {Beni};
+% --- titik berpapasan ---
+\fill[white] (4,4.8) circle (2.5pt);
+\draw[white, dashed] (4,0) node[below, text=white, font=\small] {4} -- (4,4.8);
+\draw[white, dashed] (0,4.8) node[left, text=white, font=\small] {4,8} -- (4,4.8);
+% --- label rumah-sekolah ---
+\node[below, text=white, font=\small] at (0,-0.55) {rumah};
+\node[below, text=white, font=\small] at (10,-0.85) {sekolah};
+\end{tikzpicture}
+\end{document}
