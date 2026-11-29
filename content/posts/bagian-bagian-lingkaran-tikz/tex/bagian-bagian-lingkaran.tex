@@ -1,0 +1,68 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{biru}{HTML}{7DD3FC}
+\definecolor{hijau}{HTML}{86EFAC}
+\pagecolor{bg}
+\usetikzlibrary{calc}
+\color{white}
+\begin{document}
+\begin{tikzpicture}[scale=1.15,>=stealth,
+  titik/.style={circle,fill=aksen,inner sep=1.7pt},
+  tunjuk/.style={thin,white!55!bg}]
+
+  % Lingkaran pusat O, jari-jari 3
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (0:3);
+  \coordinate (Q) at (180:3);
+  \coordinate (A) at (40:3);
+  \coordinate (B) at (150:3);
+
+  % Lingkaran
+  \draw[very thick,aksen] (O) circle (3);
+
+  % Jari-jari OP
+  \draw[thick,biru] (O) -- (P);
+
+  % Diameter PQ
+  \draw[thick,hijau] (Q) -- (P);
+
+  % Tali busur AB
+  \draw[thick,biru] (A) -- (B);
+
+  % Apotema OM
+  \coordinate (M) at ($(A)!0.5!(B)$);
+  \draw[thick,aksen,dashed] (O) -- (M);
+
+  % Tanda siku di M
+  \draw[biru] ($(M)+(0.22,0)$) -- ($(M)+(0.22,-0.22)$) -- ($(M)+(0,-0.22)$);
+
+  % --- Label dengan garis penunjuk, supaya tidak bertumpuk ---
+  % r (di bawah garis jari-jari, kanan)
+  \node[font=\small,color=biru] (Lr) at (1.55,-0.62) {$r$};
+  \draw[tunjuk] (Lr.north) -- (1.45,-0.10);
+
+  % d = 2r (kiri atas garis diameter)
+  \node[font=\small,color=hijau] (Ld) at (-1.85,0.55) {$d = 2r$};
+  \draw[tunjuk] (Ld.south) -- (-1.85,0.12);
+
+  % tali busur (kiri atas)
+  \node[font=\small,color=biru] (Lt) at (-2.05,2.45) {tali busur};
+  \draw[tunjuk] (Lt.south east) -- (-1.35,1.72);
+
+  % apotema (kanan, menunjuk ke tengah apotema)
+  \node[font=\small,color=aksen] (La) at (1.15,1.05) {apotema};
+  \draw[tunjuk] (La.west) -- (0.02,1.02);
+
+  % Titik dan label huruf
+  \node[titik] at (O) {}; \node[below left=1pt,font=\small] at (O) {$O$};
+  \node[titik] at (P) {}; \node[right=4pt,font=\small] at (P) {$P$};
+  \node[titik] at (Q) {}; \node[left=4pt,font=\small] at (Q) {$Q$};
+  \node[titik] at (A) {}; \node[above right=2pt,font=\small] at (A) {$A$};
+  \node[titik] at (B) {}; \node[above left=2pt,font=\small] at (B) {$B$};
+  \node[titik,fill=hijau] at (M) {}; \node[above=3pt,font=\small] at (M) {$M$};
+
+\end{tikzpicture}
+\end{document}
