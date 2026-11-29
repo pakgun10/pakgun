@@ -1,0 +1,78 @@
+% Jaring-jaring kerucut dengan TikZ
+% Dua contoh: (r = 7 cm, s = 25 cm, sudut juring 100,8 derajat)
+% dan (r = 6 cm, s = 10 cm, sudut juring 216 derajat).
+% Kompilasi: pdflatex jaring-jaring-kerucut.tex (butuh paket tikz).
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{tikz}
+\usepackage{amsmath}
+\definecolor{navy}{RGB}{20,33,61}
+\definecolor{emas}{RGB}{201,162,39}
+\begin{document}
+
+\section*{Jaring-jaring kerucut: $r = 7$ cm, $s = 25$ cm}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[x=0.16cm, y=0.16cm]
+  \def\r{7}
+  \def\s{25}
+  \def\th{100.8}
+  % Juring selimut: jari-jari s, sudut pusat th, simetris terhadap sumbu-x.
+  \fill[emas!25] (0,0) -- (\th/2:\s) arc (\th/2:-\th/2:\s) -- cycle;
+  \draw[thick, navy] (0,0) -- (\th/2:\s) arc (\th/2:-\th/2:\s) -- cycle;
+  % Label garis pelukis s pada jari-jari atas juring.
+  \draw[thick, navy] (0,0) -- (\th/2:\s)
+    node[midway, above, sloped] {$s = 25$ cm};
+  % Label sudut pusat di dekat titik pusat.
+  \node at (7,0) {$\theta = 100{,}8^\circ$};
+  % Titik pusat.
+  \fill[navy] (0,0) circle (0.35);
+  \node[below left] at (0,0) {$O$};
+  % Label panjang busur di bawah juring, di luar busur.
+  \node at (16,-24.5) {busur $= 2\pi r = 44$ cm};
+  % Lingkaran alas menempel di tengah busur.
+  \draw[thick, navy] (32.5,0) circle (\r);
+  \draw[thick, navy] (32.5,0) -- (25.5,0)
+    node[midway, above] {$r = 7$ cm};
+  \fill[navy] (32.5,0) circle (0.35);
+  \node[below] at (32.5,-8.5) {alas};
+\end{tikzpicture}
+\caption{Jaring-jaring kerucut dengan $r = 7$ cm dan $s = 25$ cm.
+Juring selimut bersudut $100{,}8^\circ$; lingkaran alas menempel di tengah busur.}
+\end{figure}
+
+\section*{Jaring-jaring kerucut: $r = 6$ cm, $s = 10$ cm}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[x=0.35cm, y=0.35cm]
+  \def\r{6}
+  \def\s{10}
+  \def\th{216}
+  % Juring selimut: sudut lebih dari setengah lingkaran.
+  \fill[emas!25] (0,0) -- (-\th/2:\s) arc (-\th/2:\th/2:\s) -- cycle;
+  \draw[thick, navy] (0,0) -- (-\th/2:\s) arc (-\th/2:\th/2:\s) -- cycle;
+  % Label garis pelukis s pada jari-jari bawah juring.
+  \draw[thick, navy] (0,0) -- (-\th/2:\s)
+    node[midway, below, sloped] {$s = 10$ cm};
+  % Label sudut pusat di dekat titik pusat.
+  \node at (4.5,0) {$\theta = 216^\circ$};
+  % Titik pusat.
+  \fill[navy] (0,0) circle (0.18);
+  \node[below left] at (0,0) {$O$};
+  % Label panjang busur di luar busur, sisi bawah.
+  \node at (-60:12.5) {busur $= 12\pi \approx 37{,}7$ cm};
+  % Lingkaran alas menempel di tengah busur.
+  \draw[thick, navy] (16.5,0) circle (\r);
+  \draw[thick, navy] (16.5,0) -- (10.5,0)
+    node[midway, above] {$r = 6$ cm};
+  \fill[navy] (16.5,0) circle (0.18);
+  \node[below] at (16.5,-7.5) {alas};
+\end{tikzpicture}
+\caption{Jaring-jaring kerucut dengan $r = 6$ cm dan $s = 10$ cm.
+Sudut juring $216^\circ$ --- lebih dari setengah lingkaran --- karena
+panjang busur harus sama dengan keliling alas.}
+\end{figure}
+
+\end{document}
