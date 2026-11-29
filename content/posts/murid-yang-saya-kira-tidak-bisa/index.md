@@ -5,7 +5,7 @@ date: 2026-11-29T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Setahun saya mengira Arka tidak bisa matematika, sampai satu jawabannya yang digambar — bukan dihitung dengan simbol — membuat saya sadar bahwa ia hanya belum menemukan caranya sendiri."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kehidupan Sekolah", "Pembelajaran Matematika", "Inspirasi"]
 categories: ["Refleksi"]
 ---
@@ -40,4 +40,4 @@ Sekarang Arka sudah duduk di kelas IX. Kalau ada teman yang macet pada soal ceri
 
 Saya sering mengingat label yang dulu saya tempelkan dalam kepala saya sendiri. Kalau saja saya berhenti di situ — kalau saja saya terus memberinya soal yang lebih mudah dan harapan yang lebih rendah — saya tidak akan pernah tahu bahwa yang ia butuhkan bukan soal yang lebih mudah, melainkan cara yang berbeda.
 
-Mungkin di kelas Anda juga ada seorang Arka. Seorang murid yang sudah Anda beri label dalam hati, entah label "tidak bisa", "malas", atau "lambat". Sebelum label itu mengeras, cobalah satu hal: mintalah ia menunjukkan cara ia berpikir, dengan cara apa pun yang ia mau — gambar, cerita, benda di atas meja. Jawabannya mungkin mengejutkan Anda, seperti jawaban Arka mengejutkan saya. Karena sering kali, murid itu tidak sedang gagal. Ia hanya belum menemukan caranya — dan menemukan cara itu adalah pekerjaan kita bersama, bukan pekerjaannya sendirian.
+Mungkin di kelas Anda juga ada seorang Arka. Seorang murid yang sudah Anda beri label dalam hati, entah label "tidak bisa", "malas", atau "lambat". Sebelum label itu mengeras, cobalah satu hal: mintalah ia menunjukkan cara ia berpikir, dengan cara apa pun yang ia mau — gambar, cerita, benda di atas meja. Jawabannya mungkin mengejutkan Anda, seperti jawaban Arka mengejutkan saya. Karena sering kali, murid itu tidak sedang gagal. Ia hanya belum menemukan caranya — dan menemukan cara itu adalah pekerjaan kita bersama, bukan pekerjaannya sendirian. Huff...
