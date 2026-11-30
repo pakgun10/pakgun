@@ -4,7 +4,7 @@ date: 2026-11-29T15:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tepi nol penggaris yang tergerus mengajarkan pelajaran besar tentang mengukur panjang. Bagaimana saya mengangkatnya menjadi diskusi kelas dan menggambarnya dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["pengukuran", "panjang", "TikZ", "media ajar"]
 categories: ["Matematika"]
 math:

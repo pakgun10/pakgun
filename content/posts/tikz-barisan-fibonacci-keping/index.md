@@ -4,7 +4,7 @@ date: 2026-11-28T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajarkan barisan Fibonacci lewat susunan keping persegi yang tiap sisinya jumlah dua sisi sebelumnya, digambar dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["fibonacci", "barisan", "tikz", "geometri"]
 categories: ["Matematika"]
 

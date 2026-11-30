@@ -5,7 +5,7 @@ date: 2026-11-28T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman gradien garis tegak lurus untuk kelas VIII: segitiga kemiringan yang diputar 90 derajat menjelaskan mengapa m₁ × m₂ = −1, lengkap dengan pengecualian garis mendatar dan tegak serta kegiatan kertas berpetak."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Gradien", "Garis Tegak Lurus", "Pendalaman", "Kelas VIII"]
 categories: ["Matematika"]

@@ -4,7 +4,7 @@ date: 2026-11-28T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengapa penjumlahan pecahan paling sederhana — 1 + 1/2 + 1/3 + 1/4 + ... — bisa melampaui semua batas, dan bagaimana bukti Nicolas Oresme dari abad ke-14 saya gambar ulang dengan TikZ supaya siswa melihatnya sendiri."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "deret harmonik", "sejarah matematika", "barisan dan deret"]
 categories: ["Matematika", "TikZ"]
 math:

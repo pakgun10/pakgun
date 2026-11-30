@@ -4,7 +4,7 @@ date: 2026-11-29T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajak siswa mewarnai peta dengan aturan sederhana: daerah bertetangga tidak boleh senada. Dari sana muncul pertanyaan yang berujung pada Teorema Empat Warna."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "teori graf", "pewarnaan", "media pembelajaran"]
 categories: ["Matematika"]
 math:

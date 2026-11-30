@@ -5,7 +5,7 @@ date: 2026-11-29T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sepatu Raka satu nomor lebih besar, dibeli ibunya supaya awet — dan kalimat itu mengingatkan saya bahwa murid tumbuh lebih cepat daripada ukuran lama yang masih saya pakai untuk menilai mereka."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kehidupan Sekolah", "Inspirasi"]
 categories: ["Refleksi"]
 ---

@@ -5,7 +5,7 @@ date: 2026-11-29T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sehari menjadi guru piket membuat saya melihat sekolah dari lorong: gerbang pagi, kelas yang sedang bekerja, dan istirahat yang ramai — sisi sekolah yang tidak pernah terlihat dari balik meja guru."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kehidupan Sekolah", "Inspirasi"]
 categories: ["Refleksi"]
 ---
