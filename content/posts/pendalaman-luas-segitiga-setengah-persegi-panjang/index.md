@@ -5,7 +5,7 @@ date: 2026-11-28T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman luas segitiga untuk kelas VII: membuktikan rumus ½ × alas × tinggi lewat dua segitiga yang digabung menjadi jajar genjang, lalu menggunakannya untuk menghindari jebakan sisi miring."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Segitiga", "Pendalaman", "Geometri", "Kelas VII"]
 categories: ["Matematika"]

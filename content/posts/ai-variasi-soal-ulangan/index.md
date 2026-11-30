@@ -4,7 +4,7 @@ date: 2026-11-28T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pengalaman saya meminta AI membuat variasi soal ulangan dari satu soal inti, lalu memeriksanya satu-satu sebelum dicetak."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["AI", "asesmen", "perangkat pembelajaran"]
 categories: ["AI dalam Pendidikan"]
 math:

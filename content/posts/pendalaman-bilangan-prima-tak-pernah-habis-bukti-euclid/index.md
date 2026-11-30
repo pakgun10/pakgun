@@ -5,7 +5,7 @@ date: 2026-11-28T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman bilangan prima untuk kelas VIII dan IX: bukti Euclid bahwa prima tidak pernah habis, dicoba langsung dengan perkalian prima pertama ditambah satu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Bilangan Prima", "Pendalaman", "Teori Bilangan", "Kelas VIII", "Kelas IX"]
 categories: ["Matematika"]

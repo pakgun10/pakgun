@@ -4,7 +4,7 @@ date: 2026-11-28T17:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kisah sederhana bagaimana saya akhirnya memasang backup otomatis di server GezyTech — dan kenapa guru yang punya aplikasi sendiri wajib punya rencana cadangan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["backup", "VPS", "GezyTech", "server", "data"]
 categories: ["Teknologi Pendidikan"]
 math:

@@ -4,7 +4,7 @@ date: 2026-11-27T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Belah ketupat sering digambar asal jadi di lembar soal. Dengan TikZ, saya akhirnya bisa menggambar bangun ini dengan jujur: diagonal yang benar-benar saling tegak lurus dan membagi sudut."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "bangun datar", "geometri"]
 categories: ["Matematika"]
 math:

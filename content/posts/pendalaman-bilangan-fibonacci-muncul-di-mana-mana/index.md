@@ -5,7 +5,7 @@ date: 2026-11-28T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman barisan Fibonacci untuk kelas VIII: dari soal kelinci tahun 1202, rasio yang mendekati 1,618, sampai spiraling bunga matahari dan cara menaiki tangga — semuanya lahir dari satu aturan penjumlahan yang sama."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Barisan Fibonacci", "Pendalaman", "Kelas VIII"]
 categories: ["Matematika"]

@@ -4,7 +4,7 @@ date: 2026-11-28T19:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kisah koperasi mini di kelas saya: modal, untung, rugi, dan diskon yang tidak lagi sekadar angka di buku paket, karena kasnya benar-benar berpindah tangan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["aritmetika sosial", "kontekstual", "media pembelajaran"]
 categories: ["Pembelajaran Matematika"]
 math:

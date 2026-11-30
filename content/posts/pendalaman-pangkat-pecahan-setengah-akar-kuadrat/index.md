@@ -5,7 +5,7 @@ date: 2026-11-28T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman pangkat pecahan untuk kelas IX: membuktikan a pangkat setengah sama dengan akar kuadrat a lewat sifat perkalian pangkat, lalu menggunakannya untuk menghindari jebakan a pangkat setengah disangka a dibagi dua."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Bilangan Berpangkat", "Pendalaman", "Kelas IX"]
 categories: ["Matematika"]

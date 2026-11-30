@@ -4,7 +4,7 @@ date: 2026-11-27T21:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajari siswa membedakan simetri lipat dan simetri putar lewat ornamen batik yang digambar dengan TikZ — dan mengapa keduanya sering tertukar di kepala anak."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags:
   - TikZ
   - simetri
