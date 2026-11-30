@@ -4,7 +4,7 @@ date: "2026-11-26T12:30:00+07:00"
 draft: false
 authors: ["Gunanto"]
 description: "Aritmetika modulo sering diajarkan sebagai hafalan sisa pembagian. Dengan menggambarnya sebagai jam lingkaran di TikZ, siswa bisa melihat bahwa angka yang berputar kembali ke nol punya aturan yang bisa dipertanggungjawabkan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "aritmetika modulo", "bilangan"]
 categories: ["Matematika"]
 math:

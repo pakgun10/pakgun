@@ -4,7 +4,7 @@ date: 2026-11-26T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Jeda setelah bertanya ternyata bukan waktu yang terbuang. Catatan kecil tentang wait time di kelas matematika saya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["pembelajaran matematika", "asesmen formatif", "diskusi kelas"]
 categories: ["Pembelajaran Matematika"]
 math:

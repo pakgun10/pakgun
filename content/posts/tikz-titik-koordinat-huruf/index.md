@@ -4,7 +4,7 @@ date: 2026-11-26T18:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Aktivitas menulis huruf dari pasangan bilangan (x, y) di kertas berpetak: cara sederhana membuat siswa merasakan bahwa koordinat itu alat, bukan hafalan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "bidang koordinat", "sistem koordinat kartesius"]
 categories: ["Matematika"]
 math:

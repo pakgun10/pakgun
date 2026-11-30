@@ -4,7 +4,7 @@ date: 2026-11-26T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajarkan perbandingan nilai uang lewat struk belanja asli: murid jadi tahu kenapa 'isi dua lebih murah' tidak selalu benar."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["harga satuan", "aritmetika sosial", "numerasi", "konteks nyata"]
 categories: ["Pembelajaran Matematika"]
 math:

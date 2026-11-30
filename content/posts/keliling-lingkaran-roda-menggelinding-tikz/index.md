@@ -5,7 +5,7 @@ date: 2026-11-30T21:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kalau roda berputar satu putaran penuh, jarak yang dilaluinya sama dengan keliling lingkaran. Dari satu pengamatan sederhana itu, saya mengajak siswa menemukan sendiri hubungan keliling dan diameter — dan menggambarnya dengan TikZ supaya kebenarannya bisa dipertanggungjawabkan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Lingkaran", "Keliling", "Ide Mengajar", "TikZ"]
 categories: ["Matematika"]

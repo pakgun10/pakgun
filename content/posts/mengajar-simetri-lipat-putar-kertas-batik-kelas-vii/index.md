@@ -5,7 +5,7 @@ date: 2026-12-01T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Simetri sering dihafal sebagai tabel, padahal anak lebih cepat paham kalau melipat dan memutar sendiri: di tulisan ini saya membagikan cara mengajarkan simetri lipat dan simetri putar dari kertas, kipas, dan motif batik."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Simetri Lipat", "Simetri Putar", "Kelas VII", "Ide Mengajar"]
 categories: ["Matematika"]

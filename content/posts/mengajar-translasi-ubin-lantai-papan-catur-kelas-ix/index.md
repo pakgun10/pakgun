@@ -5,7 +5,7 @@ date: 2026-12-01T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Translasi sering dihafal sebagai 'pergeseran' tetapi gagal dipraktikkan: di tulisan ini saya membagikan cara mengajarkannya dari ubin lantai dan papan catur, lengkap dengan vektor geser, contoh hitung, dan dua kesalahan yang paling sering muncul."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Translasi", "Transformasi", "Kelas IX", "Ide Mengajar"]
 categories: ["Matematika"]

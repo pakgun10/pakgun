@@ -4,7 +4,7 @@ date: 2026-11-26T16:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kalau √10 ditaruh di garis bilangan, di mana dia berdiri? Cerita dari kelas tentang segitiga siku-siku kecil yang membuat bilangan irasional punya alamat yang jujur."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "garis bilangan", "akar kuadrat", "bilangan irasional"]
 categories: ["Matematika"]
 math:

@@ -4,7 +4,7 @@ date: 2026-11-26T16:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Infografis di majalah, poster di puskesmas, dan grafik di aplikasi cuaca ternyata gudang soal numerasi yang lebih dekat dengan hidup siswa daripada soal buku paket."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["numerasi", "literasi data", "infografis", "pembelajaran matematika"]
 categories: ["Pembelajaran Matematika"]
 math:

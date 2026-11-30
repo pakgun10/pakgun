@@ -4,7 +4,7 @@ date: 2026-11-26T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Satu rumus sederhana yang mengubah luas poligon menjadi soal menghitung titik — dan bagaimana papan paku kelas membuatnya terasa nyata."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "geometri", "luas", "teorema pick"]
 categories: ["Matematika"]
 math:
