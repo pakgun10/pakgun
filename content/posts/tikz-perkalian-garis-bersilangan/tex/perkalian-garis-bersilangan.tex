@@ -1,0 +1,104 @@
+% Perkalian dengan garis bersilangan: 23 x 12 = 276 dan 24 x 13 = 312.
+% Garis biru laut = bilangan pertama (2 garis + 3 garis untuk 23),
+% garis hijau = bilangan kedua (1 garis + 2 garis untuk 12).
+% Titik potong dihitung per jalur miring: biru = ratusan, emas = puluhan,
+% merah bata = satuan. Pemisah putus-putus memisahkan ketiga jalur itu.
+% Kompilasi: pdflatex perkalian-garis-bersilangan.tex (butuh paket tikz).
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{tikz}
+\usepackage{amsmath}
+\definecolor{navy}{RGB}{20,33,61}
+\definecolor{emas}{RGB}{201,162,39}
+\definecolor{bata}{RGB}{178,58,44}
+\definecolor{hijau}{RGB}{0,105,92}
+\definecolor{kelabu}{RGB}{120,120,120}
+\begin{document}
+
+\section*{Gambar 1: $23 \times 12 = 276$}
+
+% Garis biru laut (23): 2 garis puluhan di a = 0,6 dan 1,1; 3 garis satuan
+% di a = 2,6; 3,1; 3,6. Garis hijau (12): 1 garis puluhan di b = 0,6;
+% 2 garis satuan di b = 2,6; 3,1. Setiap garis dari (a,5) ke (a+4,5; 0,5)
+% dan dari (b,0) ke (b+4,5; 4,5). Titik potong (x,y) memenuhi
+% x = (a+b+5)/2 dan y = (a-b+5)/2; ketiganya dihitung dengan rumus itu,
+% bukan digambar kira-kira.
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[scale=1.0]
+  % --- garis bilangan pertama: 23 (biru laut) ---
+  \foreach \a in {0.6,1.1,2.6,3.1,3.6} {
+    \draw[thick, navy] (\a,5) -- (\a+4.5,0.5);
+  }
+  % --- garis bilangan kedua: 12 (hijau) ---
+  \foreach \b in {0.6,2.6,3.1} {
+    \draw[thick, hijau] (\b,0) -- (\b+4.5,4.5);
+  }
+  % --- pemisah jalur: ratusan | puluhan | satuan ---
+  \draw[dashed, kelabu] (3.7,0.9) -- (3.7,4.4);
+  \draw[dashed, kelabu] (4.85,0.9) -- (4.85,4.4);
+  % --- titik ratusan: 2 x 1 = 2 (biru) ---
+  \foreach \p in {(3.1,2.5),(3.35,2.75)} {
+    \fill[navy] \p circle (0.09);
+  }
+  % --- titik puluhan: 2 x 2 + 3 x 1 = 7 (emas) ---
+  \foreach \p in {(4.1,1.5),(4.35,1.25),(4.35,1.75),(4.6,1.5),(4.1,3.5),(4.35,3.75),(4.6,4.0)} {
+    \fill[emas] \p circle (0.09);
+  }
+  % --- titik satuan: 3 x 2 = 6 (merah bata) ---
+  \foreach \p in {(5.1,2.5),(5.35,2.25),(5.35,2.75),(5.6,2.5),(5.6,3.0),(5.85,2.75)} {
+    \fill[bata] \p circle (0.09);
+  }
+  % --- cacah tiap jalur ---
+  \node[navy, font=\large\bfseries] at (3.2,5.45) {2};
+  \node[emas, font=\large\bfseries] at (4.35,5.45) {7};
+  \node[bata, font=\large\bfseries] at (5.5,5.45) {6};
+\end{tikzpicture}
+\caption{$23 \times 12$: garis biru laut $= 23$ (2 garis $+$ 3 garis), garis hijau $= 12$ (1 garis $+$ 2 garis). Titik biru $=$ ratusan, titik emas $=$ puluhan, titik merah $=$ satuan: $2$ ratusan, $7$ puluhan, $6$ satuan, jadi $276$.}
+\end{figure}
+
+\newpage
+
+\section*{Gambar 2: $24 \times 13 = 312$ (ada simpanan)}
+
+% Garis biru laut (24): 2 garis puluhan di a = 0,6 dan 1,1; 4 garis satuan
+% di a = 2,6; 3,1; 3,6; 4,1. Garis hijau (13): 1 garis puluhan di b = 0,6;
+% 3 garis satuan di b = 2,6; 3,1; 3,6. Jalur satuan berisi 12 titik dan
+% jalur puluhan berisi 10 titik, jadi keduanya menyimpan ke jalur di
+% kirinya: $12 \to$ tulis 2 simpan 1; $10+1=11 \to$ tulis 1 simpan 1;
+% $2+1=3$. Hasilnya $312$.
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[scale=1.0]
+  % --- garis bilangan pertama: 24 (biru laut) ---
+  \foreach \a in {0.6,1.1,2.6,3.1,3.6,4.1} {
+    \draw[thick, navy] (\a,5) -- (\a+4.5,0.5);
+  }
+  % --- garis bilangan kedua: 13 (hijau) ---
+  \foreach \b in {0.6,2.6,3.1,3.6} {
+    \draw[thick, hijau] (\b,0) -- (\b+4.5,4.5);
+  }
+  % --- pemisah jalur: ratusan | puluhan | satuan ---
+  \draw[dashed, kelabu] (3.7,0.9) -- (3.7,4.5);
+  \draw[dashed, kelabu] (4.95,0.9) -- (4.95,4.5);
+  % --- titik ratusan: 2 x 1 = 2 (biru) ---
+  \foreach \p in {(3.1,2.5),(3.35,2.75)} {
+    \fill[navy] \p circle (0.09);
+  }
+  % --- titik puluhan: 2 x 3 + 4 x 1 = 10 (emas) ---
+  \foreach \p in {(4.1,1.5),(4.35,1.25),(4.6,1.0),(4.35,1.75),(4.6,1.5),(4.85,1.25),(4.1,3.5),(4.35,3.75),(4.6,4.0),(4.85,4.25)} {
+    \fill[emas] \p circle (0.09);
+  }
+  % --- titik satuan: 4 x 3 = 12 (merah bata) ---
+  \foreach \p in {(5.1,2.5),(5.35,2.25),(5.6,2.0),(5.35,2.75),(5.6,2.5),(5.85,2.25),(5.6,3.0),(5.85,2.75),(6.1,2.5),(5.85,3.25),(6.1,3.0),(6.35,2.75)} {
+    \fill[bata] \p circle (0.09);
+  }
+  % --- cacah tiap jalur ---
+  \node[navy, font=\large\bfseries] at (3.2,5.45) {2};
+  \node[emas, font=\large\bfseries] at (4.5,5.45) {10};
+  \node[bata, font=\large\bfseries] at (5.7,5.45) {12};
+\end{tikzpicture}
+\caption{$24 \times 13$: $2$ ratusan, $10$ puluhan, $12$ satuan. Satuan menyimpan 1 ke puluhan ($12 \to$ tulis 2, simpan 1), puluhan menjadi $11$ lalu menyimpan 1 ke ratusan ($11 \to$ tulis 1, simpan 1), ratusan menjadi $3$. Hasilnya $312$.}
+\end{figure}
+
+\end{document}
