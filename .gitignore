@@ -5,3 +5,4 @@ tex/*.aux
 tex/*.log
 tex/*.pdf
 content/posts/*/tex/*-*.png
+content/posts/*/tex/*.aux
