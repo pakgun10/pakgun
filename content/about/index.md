@@ -7,6 +7,8 @@ math:
   enable: true
 ---
 
+<img src="/images/avatar.jpg" alt="Gunanto, S.Pd." style="width: 200px; border-radius: 50%;">
+
 Assalamu'alaikum, selamat datang di blog pribadi saya.
 
 Saya **Gunanto, S.Pd.**, guru Matematika di **SMPN 1 Punggur, Kabupaten Lampung Tengah**. Saya menamatkan S1 Pendidikan Matematika di Universitas Muhammadiyah Metro pada tahun 1999, mengajar di SMP Satya Dharma Sudjana (2000–2020), dan sejak 2020 mengabdi di SMPN 1 Punggur Kabupaten Lampung Tengah.
@@ -27,5 +29,6 @@ Semua tulisan di blog ini boleh dibaca dan dibagikan untuk keperluan pendidikan 
 
 ## Kontak
 
+* Email: [gunanto1010@gmail.com](mailto:gunanto1010@gmail.com)
 * GitHub: [pakgun10](https://github.com/pakgun10)
 * Portal aplikasi: [pakgun.web.id](https://pakgun.web.id/)
