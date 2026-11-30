@@ -1,0 +1,40 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{bgdark}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{kuning}{HTML}{F7B538}
+\definecolor{merah}{HTML}{E86A6A}
+\definecolor{hijau}{HTML}{7BC47F}
+\definecolor{biru}{HTML}{6FA8DC}
+\definecolor{garis}{HTML}{171D2B}
+\begin{document}
+\begin{tikzpicture}[line width=2pt, text=white]
+\pagecolor{bgdark}
+% Empat daerah saling bertetangga, tiap pasangan tetangga berbeda warna
+% titik pusat peta
+\coordinate (P) at (5.6,3.5);
+% Daerah 1 (merah): kiri-atas
+\fill[merah] (0,0) -- (0,7) -- (2.5,7) -- (3.4,4.6) -- (P) -- (2.2,0) -- cycle;
+% Daerah 2 (kuning): atas-kanan
+\fill[kuning] (2.5,7) -- (11,7) -- (11,5.2) -- (7.6,4.3) -- (P) -- (3.4,4.6) -- cycle;
+% Daerah 3 (biru): bawah-kiri
+\fill[biru] (0,0) -- (2.2,0) -- (P) -- (6.4,2.2) -- (5.2,0) -- cycle;
+% Daerah 4 (hijau): kanan-bawah
+\fill[hijau] (5.2,0) -- (6.4,2.2) -- (P) -- (7.6,4.3) -- (11,5.2) -- (11,0) -- cycle;
+% garis batas
+\draw[garis] (0,0) -- (0,7) -- (2.5,7) -- (3.4,4.6) -- (P) -- (2.2,0) -- cycle;
+\draw[garis] (2.5,7) -- (11,7) -- (11,5.2) -- (7.6,4.3) -- (P);
+\draw[garis] (2.2,0) -- (P) -- (6.4,2.2) -- (5.2,0) -- (0,0);
+\draw[garis] (5.2,0) -- (6.4,2.2) -- (P) -- (7.6,4.3) -- (11,5.2) -- (11,0) -- cycle;
+\draw[garis] (11,0) -- (11,5.2) -- (2.5,7);
+% label daerah
+\node at (1.6,4.4) {\LARGE\bfseries 1};
+\node at (7.3,6.1) {\LARGE\bfseries 2};
+\node at (3.6,1.6) {\LARGE\bfseries 3};
+\node at (8.8,2.4) {\LARGE\bfseries 4};
+% keterangan di bawah (di luar peta)
+\begin{scope}[yshift=-1.9cm]
+\node at (5.5,0) {\normalsize Empat warna sudah cukup: tak ada dua daerah bertetangga yang senada};
+\end{scope}
+\end{tikzpicture}
+\end{document}
