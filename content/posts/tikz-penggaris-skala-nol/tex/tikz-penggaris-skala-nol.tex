@@ -1,0 +1,50 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{latar}{HTML}{171D2B}
+\pagecolor{latar}
+\begin{document}
+\begin{tikzpicture}[x=1cm, y=1cm, text=white]
+  % ---------- penggaris utuh ----------
+  \fill[latar!60!black, rounded corners=2pt] (-0.4,-0.3) rectangle (11.6,1.1);
+  \draw[white!60!black, rounded corners=2pt] (-0.4,-0.3) rectangle (11.6,1.1);
+  \draw[aksen, thick] (0,0) -- (11,0);
+  \draw[white, thick] (0,0) -- (0,0.9) node[above]{\small 0};
+  \draw[white, thick] (11,0) -- (11,0.9) node[above]{\small 10};
+  \foreach \cm in {0.1,0.2,...,10.9} {
+    \draw[white!60!black] (\cm,0) -- (\cm,0.3);
+  }
+  \foreach \cm in {0.5,1.5,...,10.5} {
+    \draw[white] (\cm,0) -- (\cm,0.55);
+  }
+  \foreach \cm in {1,2,...,9} {
+    \draw[white, thick] (\cm,0) -- (\cm,0.8) node[above]{\small \pgfmathprintnumber[fixed,precision=0]{\cm}};
+  }
+  \node[white, anchor=west] at (11.05,0.55) {\small cm};
+
+  % ---------- penggaris rusak ----------
+  \begin{scope}[yshift=-2.2cm]
+    \fill[latar!60!black, rounded corners=2pt] (-0.4,-0.3) rectangle (11.6,1.1);
+    \draw[white!60!black, rounded corners=2pt] (-0.4,-0.3) rectangle (11.6,1.1);
+    \fill[aksen!25!latar, rounded corners=2pt] (-0.4,-0.3) rectangle (0.7,1.1);
+    \node[white, font=\small, align=center] at (0.15,0.4) {tergerus};
+    \draw[aksen, thick] (0.7,0) -- (11,0);
+    \draw[white, thick] (0.7,0) -- (0.7,0.9) node[above]{\small 0};
+    \draw[white, thick] (11,0) -- (11,0.9) node[above]{\small 10};
+    \foreach \cm in {0.8,0.9,...,10.9} {
+      \draw[white!60!black] (\cm,0) -- (\cm,0.3);
+    }
+    \foreach \cm in {1.5,2.5,...,10.5} {
+      \draw[white] (\cm,0) -- (\cm,0.55);
+    }
+    \foreach \cm in {1,2,...,9} {
+      \draw[white, thick] (\cm,0) -- (\cm,0.8) node[above]{\small \pgfmathprintnumber[fixed,precision=0]{\cm}};
+    }
+    \node[white, anchor=west] at (11.05,0.55) {\small cm};
+    % objek: dari tepi nol tergerus (0.7) sampai 5.7 => panjang 5 cm
+    \draw[aksen, very thick, |<->|] (0.7,-0.55) -- (5.7,-0.55)
+      node[midway, below]{\small selisih skala $5{,}7-0{,}7=5$ cm};
+    \fill[aksen] (0.7,-0.62) rectangle (5.7,-0.75);
+  \end{scope}
+\end{tikzpicture}
+\end{document}
