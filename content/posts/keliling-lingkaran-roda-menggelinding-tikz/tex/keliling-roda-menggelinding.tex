@@ -1,0 +1,16 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{latar}{HTML}{171D2B}
+\begin{document}
+\pagecolor{latar}
+\begin{tikzpicture}[scale=1]
+  \draw[thick, gray!70] (-1,0) -- (9,0);
+  \draw[thick, aksen] (0,1.2) circle (1.2);
+  \fill[aksen] (0,0) circle (2.5pt);
+  \draw[thick, aksen] (7.54,1.2) circle (1.2);
+  \fill[aksen] (7.54,0) circle (2.5pt);
+  \draw[<->, white] (0,-0.45) -- node[below]{$K = 2\pi r$} (7.54,-0.45);
+  \draw[<->, white] (0,2.75) -- node[above]{$r$} (0,1.2);
+\end{tikzpicture}
+\end{document}
