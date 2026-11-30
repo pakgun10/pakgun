@@ -5,7 +5,7 @@ date: 2026-11-25T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Di Hari Guru ini, saya membalik arah ucapan terima kasih: sebuah pesan untuk murid-murid saya, tentang apa yang sebenarnya paling berarti bagi seorang guru."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Guru"]
 categories: ["Refleksi"]

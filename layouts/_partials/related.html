@@ -1,0 +1,52 @@
+{{- /* Override tema DoIt: layouts/_partials/related.html
+  Perbaikan #1:
+  - Alt text memakai deskripsi/judul ARTIKEL TERKAIT (.Description/.Title),
+    bukan deskripsi artikel yang sedang dibuka ($.Description). Bug lama:
+    semua thumbnail mendapat alt artikel saat ini.
+  - Tambah Loading "lazy" supaya gambar related tidak berebut dengan sampul.
+*/ -}}
+{{- $params := .Scratch.Get "params" -}}
+
+{{ $related := first $params.related.count (where (where .Site.Pages ".Params.tags" "intersect" .Params.tags) "Permalink" "!=" .Permalink) }}
+{{ with $related }}
+
+<h2>{{- T "relatedContent" -}}</h2>
+<div class="related-container">
+    {{ range . }}
+        {{- $params := .Params | merge .Site.Params.page -}}
+        <div class="related-item-container">
+            {{ $relPermalink := .RelPermalink}}
+            {{- $image := $params.featuredImagePreview | default $params.featuredImage -}}
+            {{- $height := "auto" -}}
+            {{- $width := "auto" -}}
+            {{- with .Resources.GetMatch (printf "%s" ($image)) -}}
+                {{- $image = .RelPermalink -}}
+                {{- $height = .Height -}}
+                {{- $width = .Width -}}
+            {{- end -}}
+            {{- with .Resources.GetMatch "featured-image" -}}
+                {{- $image = .RelPermalink -}}
+                {{- $height = .Height -}}
+                {{- $width = .Width -}}
+            {{- end -}}
+            {{- with .Resources.GetMatch "featured-image-preview" -}}
+                {{- $image = .RelPermalink -}}
+                {{- $height = .Height -}}
+                {{- $width = .Width -}}
+            {{- end -}}
+            {{- $alt := .Description | default .Title -}}
+            {{- with $image -}}
+            <div class="related-image">
+                <a href="{{ $relPermalink }}">
+                    {{- dict "Src" $image "Height" "200" "Width" "400" "Alt" $alt "Loading" "lazy" | partial "plugin/image.html" -}}
+                </a>
+            </div>
+            {{- end -}}
+            <h2 class="related-title">
+                <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            </h2>
+        </div>
+    {{ end }}
+
+</div>
+{{ end }}

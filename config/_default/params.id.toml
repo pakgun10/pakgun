@@ -11,7 +11,7 @@ keywords = ["Matematika", "LaTeX", "TikZ", "Pembelajaran", "GezyTech"]
 [search]
   enable = true
   type = "fuse"
-  contentLength = 4000
+  contentLength = 800
   placeholder = "Cari judul atau konten ..."
   maxResultLength = 10
   snippetLength = 40

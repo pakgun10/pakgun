@@ -1,0 +1,38 @@
+{{- /* Override tema DoIt: layouts/index.json
+  Perbaikan #3 — pencarian Fuse.js:
+  - SATU entri per artikel (bukan satu entri per subjudul), jadi artikel
+    yang sama tidak muncul berkali-kali. URI tanpa #anchor.
+  - Hapus LaTeX mentah ($...$, $$...$$, \perintah, \begin{...}/\end{...})
+    supaya snippet tidak menampilkan $F_n = ...$ atau \begin{tikzpicture}.
+  - Ratakan whitespace supaya judul dan isi tidak menempel
+    ("...DirabaAda barisan..." -> "...Diraba Ada barisan...").
+  - Potong isi ke 800 karakter (lihat juga params.toml: contentLength 4000 -> 800),
+    supaya index.json jauh lebih kecil dan pencarian tidak lama loading.
+  Fuse di tema memakai keys ["content", "title"], jadi field itu dipertahankan.
+*/ -}}
+{{- if .Site.Params.search -}}
+    {{- $index := slice -}}
+    {{- $pages := where .Site.RegularPages "Params.hiddenfromsearch" "!=" true -}}
+    {{- range $pages -}}
+        {{- $meta := dict "title" .Title "tags" .Params.tags "categories" .Params.categories "series" .Params.series -}}
+        {{- $meta = $.Site.Params.dateFormat | default "2006-01-02" | .PublishDate.Format | dict "date" | merge $meta -}}
+        {{- $text := .Plain -}}
+        {{- $text = $text | replaceRE `\$+[^$]*\$+` " " -}}
+        {{- $text = $text | replaceRE `\\begin\{[^}]*\}` " " -}}
+        {{- $text = $text | replaceRE `\\end\{[^}]*\}` " " -}}
+        {{- $text = $text | replaceRE `\\[a-zA-Z]+\{[^}]*\}` " " -}}
+        {{- $text = $text | replaceRE `\\[a-zA-Z]+` " " -}}
+        {{- $text = $text | replaceRE `[\{\}]` " " -}}
+        {{- $text = $text | replaceRE `[\n\t ]+` " " -}}
+        {{- $text = $text | strings.TrimSpace -}}
+        {{- $content := printf "%s %s %s" .Title (.Description | default "") $text -}}
+        {{- $content = $content | replaceRE `[\n\t ]+` " " | strings.TrimSpace -}}
+        {{- if gt (len $content) 800 -}}
+            {{- $content = substr $content 0 800 -}}
+        {{- end -}}
+        {{- $one := dict "content" $content "objectID" .RelPermalink "uri" .RelPermalink | merge $meta -}}
+        {{- $index = $index | append $one -}}
+    {{- end -}}
+
+    {{- $index | jsonify | safeJS -}}
+{{- end -}}

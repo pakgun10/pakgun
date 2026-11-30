@@ -5,7 +5,7 @@ date: 2026-11-19T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Hanya ada satu laptop di kelas saya, tetapi tiga puluh murid ingin bertanya ke AI — sistem giliran sederhana membuat semua kebagian, dan jawaban AI yang sempat salah di depan kelas justru menjadi pelajaran paling berharga hari itu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "AI untuk Guru", "Manajemen Kelas"]
 categories: ["Teknologi Pendidikan"]
 ---

@@ -5,7 +5,7 @@ date: 2026-11-29T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ruang kelas yang saya tempati hari ini pernah menjadi kelas guru lain, dan bekas-bekas kecil yang mereka tinggalkan mengajari saya bahwa mengajar adalah pekerjaan yang diteruskan, bukan dimulai dari nol."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kehidupan Sekolah", "Inspirasi"]
 categories: ["Refleksi"]
 ---

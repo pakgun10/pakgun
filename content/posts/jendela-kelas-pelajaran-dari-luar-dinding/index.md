@@ -5,7 +5,7 @@ date: 2026-11-08T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Jendela kelas saya bukan sekadar lubang angin — dari sanalah hujan, seekor burung, dan seekor kucing pernah mengajari saya dan murid-murid saya hal yang tidak tertulis di buku mana pun."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Guru Matematika", "Kelas"]
 categories: ["Refleksi"]
 ---

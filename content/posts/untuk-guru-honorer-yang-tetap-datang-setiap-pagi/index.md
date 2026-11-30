@@ -5,7 +5,7 @@ date: 2026-11-25T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Di Hari Guru ini, saya menulis untuk rekan saya yang mengajar dengan status yang belum pasti, tetapi datang setiap pagi seperti guru yang paling pasti."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Guru"]
 categories: ["Refleksi"]
