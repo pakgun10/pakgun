@@ -1,0 +1,96 @@
+% Tiga jenis sudut dengan TikZ: lancip (40 derajat), siku-siku (90 derajat),
+% dan tumpul (130 derajat) — plus dua jebakan: panjang kaki tidak menentukan
+% besar sudut, dan sudut siku-siku yang dimiringkan tetap 90 derajat.
+% Kompilasi: pdflatex jenis-sudut-lancip-siku-tumpul.tex (butuh paket tikz).
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage{amsmath}
+\definecolor{navy}{RGB}{20,33,61}
+\definecolor{emas}{RGB}{201,162,39}
+\begin{document}
+
+\section*{Tiga jenis sudut: lancip, siku-siku, tumpul}
+
+% Gambar 1: ketiga sudut berdampingan, masing-masing dengan busur dan label.
+% Sudut 40 derajat (lancip), 90 derajat (siku-siku, tanda kotak kecil),
+% dan 130 derajat (tumpul). Satu kaki selalu mendatar; kaki kedua memakai
+% koordinat kutub supaya besar sudut dan posisi titik lahir dari angka yang sama.
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[scale=1.0]
+  % --- Sudut 40 derajat: lancip ---
+  \begin{scope}
+    \draw[thick, navy] (0,0) -- (3.2,0);
+    \draw[thick, navy] (0,0) -- (40:3.2);
+    \draw[emas, thick] (1.1,0) arc (0:40:1.1);
+    \node at (20:1.7) {$40^\circ$};
+    \node[below] at (1.6,-0.6) {lancip};
+    \fill[navy] (0,0) circle (0.06);
+  \end{scope}
+  % --- Sudut 90 derajat: siku-siku, tanda kotak kecil ---
+  \begin{scope}[xshift=5.5cm]
+    \draw[thick, navy] (0,0) -- (3.2,0);
+    \draw[thick, navy] (0,0) -- (0,3.2);
+    \draw[emas, thick] (0.5,0) -- (0.5,0.5) -- (0,0.5);
+    \node at (45:1.7) {$90^\circ$};
+    \node[below] at (1.6,-0.6) {siku-siku};
+    \fill[navy] (0,0) circle (0.06);
+  \end{scope}
+  % --- Sudut 130 derajat: tumpul ---
+  \begin{scope}[xshift=11cm]
+    \draw[thick, navy] (0,0) -- (3.2,0);
+    \draw[thick, navy] (0,0) -- (130:3.2);
+    \draw[emas, thick] (1.1,0) arc (0:130:1.1);
+    \node at (65:1.8) {$130^\circ$};
+    \node[below] at (1.6,-0.6) {tumpul};
+    \fill[navy] (0,0) circle (0.06);
+  \end{scope}
+\end{tikzpicture}
+\caption{Tiga jenis sudut dengan satu patokan: $90^\circ$. Lancip kurang dari $90^\circ$, siku-siku sama dengan $90^\circ$, tumpul lebih dari $90^\circ$ dan kurang dari $180^\circ$.}
+\end{figure}
+
+\newpage
+
+\section*{Dua jebakan: panjang kaki dan arah hadap}
+
+% Gambar 2: kiri — sudut 40 derajat dengan kaki panjang (4,5 cm);
+% tengah — sudut 130 derajat dengan kaki pendek (2 cm); kanan — sudut
+% siku-siku yang kedua kakinya diputar 30 derajat (kotak kecil ikut berputar).
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[scale=1.0]
+  % --- Sudut 40 derajat, kaki panjang ---
+  \begin{scope}
+    \draw[thick, navy] (0,0) -- (4.5,0);
+    \draw[thick, navy] (0,0) -- (40:4.5);
+    \draw[emas, thick] (1.1,0) arc (0:40:1.1);
+    \node at (20:1.7) {$40^\circ$};
+    \node[below] at (2.2,-0.6) {kaki panjang, tetap lancip};
+    \fill[navy] (0,0) circle (0.06);
+  \end{scope}
+  % --- Sudut 130 derajat, kaki pendek ---
+  \begin{scope}[xshift=6.5cm]
+    \draw[thick, navy] (0,0) -- (2,0);
+    \draw[thick, navy] (0,0) -- (130:2);
+    \draw[emas, thick] (1.1,0) arc (0:130:1.1);
+    \node at (65:1.8) {$130^\circ$};
+    \node[below] at (1.0,-0.6) {kaki pendek, tetap tumpul};
+    \fill[navy] (0,0) circle (0.06);
+  \end{scope}
+  % --- Sudut siku-siku dimiringkan 30 derajat ---
+  \begin{scope}[xshift=11.5cm]
+    \draw[thick, navy] (0,0) -- (30:3.2);
+    \draw[thick, navy] (0,0) -- (120:3.2);
+    % Kotak kecil siku-siku, ikut berputar mengikuti kedua kakinya.
+    \draw[emas, thick] (30:0.5) -- ($(30:0.5)+(120:0.5)$) -- (120:0.5);
+    \node at (75:1.7) {$90^\circ$};
+    \node[below] at (1.0,-0.6) {dimiringkan, tetap $90^\circ$};
+    \fill[navy] (0,0) circle (0.06);
+  \end{scope}
+\end{tikzpicture}
+\caption{Panjang kaki tidak menentukan besar sudut, dan arah hadap pun tidak. Yang menentukan hanyalah lebar bukaannya.}
+\end{figure}
+
+\end{document}
