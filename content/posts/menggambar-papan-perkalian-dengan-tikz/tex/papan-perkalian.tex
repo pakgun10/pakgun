@@ -1,0 +1,32 @@
+% Papan Perkalian 10 x 10 — sel hasil ganjil diarsir kuning
+% Warna tema blog: latar #171D2B, aksen #F7B538
+\documentclass[tikz]{standalone}
+\usepackage{xcolor}
+\definecolor{Latar}{HTML}{171D2B}
+\definecolor{Aksen}{HTML}{F7B538}
+\definecolor{Tepi}{HTML}{4B5563}
+\definecolor{TeksGelap}{HTML}{1F2430}
+\definecolor{TeksPutih}{HTML}{FFFFFF}
+\begin{document}
+\pagecolor{Latar}
+\begin{tikzpicture}[x=0.9cm,y=0.9cm]
+  % Sel: baris i (1..10), kolom j (1..10); hasil ganjil diarsir
+  \foreach \i in {1,...,10}
+    \foreach \j in {1,...,10} {
+      \pgfmathtruncatemacro{\hasil}{\i*\j}
+      \pgfmathtruncatemacro{\sisa}{mod(\hasil,2)}
+      \ifnum\sisa=1
+        \fill[Aksen!85] (\j-1,-\i) rectangle ++(0.9,0.9);
+        \node[TeksGelap,font=\footnotesize] at (\j-0.5,-\i+0.45) {\hasil};
+      \else
+        \node[TeksPutih,font=\footnotesize] at (\j-0.5,-\i+0.45) {\hasil};
+      \fi
+      \draw[Tepi] (\j-1,-\i) rectangle ++(0.9,0.9);
+    }
+  % Header: label kolom di atas, label baris di kiri
+  \foreach \j in {1,...,10}
+    \node[Aksen,font=\footnotesize\bfseries] at (\j-0.5,0.45) {\j};
+  \foreach \i in {1,...,10}
+    \node[Aksen,font=\footnotesize\bfseries] at (-0.45,-\i+0.45) {\i};
+\end{tikzpicture}
+\end{document}
