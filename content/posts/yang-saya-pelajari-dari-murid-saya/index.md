@@ -5,7 +5,7 @@ date: 2026-11-22T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya menulis tentang pelajaran-pelajaran yang justru saya terima dari murid-murid saya — tentang sabar, jujur, dan cara melihat matematika dengan mata yang baru."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Murid"]
 categories: ["Refleksi"]

@@ -5,7 +5,7 @@ date: 2026-11-23T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya menulis tentang hal paling sederhana yang saya jaga selama mengajar: mengingat nama setiap murid — karena nama adalah bukti bahwa seorang anak pernah benar-benar didengar."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Murid"]
 categories: ["Refleksi"]

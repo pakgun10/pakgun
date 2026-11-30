@@ -4,7 +4,7 @@ date: 2026-11-23T16:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Jaring-jaring limas sering digambar asal jadi. Dengan TikZ, saya bisa membuat gambar yang proporsional, menempel pas di titik sudutnya, dan siap dipakai ulang di soal."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "geometri", "bangun ruang sisi datar", "jaring-jaring", "media pembelajaran"]
 categories: ["Matematika"]
 math:

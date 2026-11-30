@@ -5,7 +5,7 @@ date: 2026-11-23T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya bercerita tentang kalimat perbandingan yang pernah saya ucapkan di kelas, dan mengapa saya memutuskan untuk berhenti."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Murid"]
 categories: ["Refleksi"]

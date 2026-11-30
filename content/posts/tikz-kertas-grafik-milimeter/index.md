@@ -4,7 +4,7 @@ date: 2026-11-22T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kertas grafik sekolah kadang kosong di kantin, kadang buluk. Saya akhirnya membuat milimeter blok sendiri dengan TikZ, dan sekali lagi TikZ menuntut saya untuk jujur pada jarak."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "media pembelajaran", "statistika"]
 categories: ["Matematika"]
 math:

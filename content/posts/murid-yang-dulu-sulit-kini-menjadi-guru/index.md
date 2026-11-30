@@ -5,7 +5,7 @@ date: 2026-11-23T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya bercerita tentang Andi — murid yang dulu paling menguji kesabaran saya, dan kini berdiri di depan kelas sebagai guru."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Murid"]
 categories: ["Refleksi"]

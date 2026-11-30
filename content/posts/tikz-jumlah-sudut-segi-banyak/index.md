@@ -4,7 +4,7 @@ date: 2026-11-23T09:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Membantu siswa menemukan rumus jumlah sudut dalam segi banyak lewat segitiga yang digambar jujur dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "geometri", "segi banyak"]
 categories: ["Matematika"]
 math:

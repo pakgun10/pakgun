@@ -4,7 +4,7 @@ date: 2026-11-23T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Jaring-jaring tabung sering digambar asal tempel. Dua lingkaran harus menyinggung sisi panjang persegi panjang tepat di garis singgungnya, dan lebarnya harus 2πr. Catatan kecil tentang menjaga kejujuran gambar."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "geometri", "bangun ruang sisi lengkung"]
 categories: ["Matematika"]
 math:

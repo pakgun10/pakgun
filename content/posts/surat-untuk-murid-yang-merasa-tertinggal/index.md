@@ -5,7 +5,7 @@ date: 2026-11-23T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya menulis surat untuk murid yang merasa tertinggal — bahwa lambat bukan berarti tidak bisa, dan guru yang baik menunggu, bukan meninggalkan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Murid"]
 categories: ["Refleksi"]
