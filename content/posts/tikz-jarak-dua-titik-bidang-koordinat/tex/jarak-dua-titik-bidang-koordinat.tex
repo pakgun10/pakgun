@@ -1,0 +1,92 @@
+% Jarak dua titik di bidang koordinat dengan TikZ: dua titik selalu
+% membentuk segitiga siku-siku — kaki-kakinya selisih absis dan selisih
+% ordinat, sisi miringnya jarak kedua titik (Teorema Pythagoras).
+% Contoh 1: A(1,2) dan B(4,6) -> 3-4-5. Contoh 2: P(-2,1) dan Q(3,-3)
+% -> akar(41) sekitar 6,4 (koordinat negatif, kuadrat menghapus tanda).
+% Kompilasi: pdflatex jarak-dua-titik-bidang-koordinat.tex (butuh paket tikz).
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage{amsmath}
+\definecolor{navy}{RGB}{20,33,61}
+\definecolor{emas}{RGB}{201,162,39}
+\begin{document}
+
+\section*{Jarak dua titik: segitiga siku-siku yang tersembunyi}
+
+% Gambar 1: A(1,2) dan B(4,6). Kaki mendatar 3, kaki tegak 4,
+% sisi miring 5. Tanda siku-siku di sudut (4,2). Semua angka lahir
+% dari \def, jadi mengganti koordinat titik mengubah seluruh gambar.
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[scale=0.85]
+  \def\Ax{1} \def\Ay{2} \def\Bx{4} \def\By{6}
+  % kisi-kisi tipis
+  \draw[step=1, gray!25, very thin] (-0.5,-0.5) grid (5.5,7.5);
+  % sumbu dengan anak panah
+  \draw[->, thick] (-0.5,0) -- (5.5,0) node[below right] {$x$};
+  \draw[->, thick] (0,-0.5) -- (0,7.5) node[above left] {$y$};
+  % angka pada sumbu
+  \foreach \i in {1,2,3,4,5} \node[below, font=\small] at (\i,0) {\i};
+  \foreach \j in {1,2,3,4,5,6,7} \node[left, font=\small] at (0,\j) {\j};
+  % kaki-kaki segitiga (garis putus-putus)
+  \draw[dashed, gray] (\Ax,\Ay) -- (\Bx,\Ay);
+  \draw[dashed, gray] (\Bx,\Ay) -- (\Bx,\By);
+  % sisi miring: jarak kedua titik
+  \draw[thick, navy] (\Ax,\Ay) -- (\Bx,\By);
+  % tanda siku-siku di sudut (4,2)
+  \draw[emas, thick] (3.7,2) -- (3.7,2.3) -- (4,2.3);
+  % label panjang kaki dan jarak
+  \node[below, font=\small] at (2.5,2) {$3$};
+  \node[right, font=\small] at (4,4) {$4$};
+  \node[above left, font=\small] at (2.5,4) {$d = 5$};
+  % titik-titiknya
+  \fill[navy] (\Ax,\Ay) circle (0.07);
+  \fill[navy] (\Bx,\By) circle (0.07);
+  \node[below left, font=\small] at (\Ax,\Ay) {$A(1,2)$};
+  \node[above right, font=\small] at (\Bx,\By) {$B(4,6)$};
+\end{tikzpicture}
+\caption{Dua titik $A(1,2)$ dan $B(4,6)$ membentuk segitiga siku-siku berkaki $3$ dan $4$, sehingga jaraknya $d = \sqrt{3^2+4^2} = 5$.}
+\end{figure}
+
+\newpage
+
+\section*{Koordinat negatif: kuadrat menghapus tanda}
+
+% Gambar 2: P(-2,1) dan Q(3,-3). Selisih absis 5, selisih ordinat -4,
+% jarak akar(41) sekitar 6,4. Tanda siku-siku di sudut (3,1).
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[scale=0.85]
+  \def\Px{-2} \def\Py{1} \def\Qx{3} \def\Qy{-3}
+  % kisi-kisi tipis
+  \draw[step=1, gray!25, very thin] (-3.5,-4.5) grid (4.5,2.5);
+  % sumbu dengan anak panah
+  \draw[->, thick] (-3.5,0) -- (4.5,0) node[below right] {$x$};
+  \draw[->, thick] (0,-4.5) -- (0,2.5) node[above left] {$y$};
+  % angka pada sumbu
+  \foreach \i in {-3,-2,-1,1,2,3,4} \node[below, font=\small] at (\i,0) {\i};
+  \foreach \j in {-4,-3,-2,-1,1,2} \node[left, font=\small] at (0,\j) {\j};
+  \node[below left, font=\small] at (0,0) {$0$};
+  % kaki-kaki segitiga (garis putus-putus)
+  \draw[dashed, gray] (\Px,\Py) -- (\Qx,\Py);
+  \draw[dashed, gray] (\Qx,\Py) -- (\Qx,\Qy);
+  % sisi miring: jarak kedua titik
+  \draw[thick, navy] (\Px,\Py) -- (\Qx,\Qy);
+  % tanda siku-siku di sudut (3,1)
+  \draw[emas, thick] (2.7,1) -- (2.7,0.7) -- (3,0.7);
+  % label panjang kaki dan jarak
+  \node[above, font=\small] at (0.5,1) {$5$};
+  \node[right, font=\small] at (3,-1) {$4$};
+  \node[font=\small] at (1.4,-2.9) {$d = \sqrt{41} \approx 6{,}4$};
+  % titik-titiknya
+  \fill[navy] (\Px,\Py) circle (0.07);
+  \fill[navy] (\Qx,\Qy) circle (0.07);
+  \node[above left, font=\small] at (\Px,\Py) {$P(-2,1)$};
+  \node[below right, font=\small] at (\Qx,\Qy) {$Q(3,-3)$};
+\end{tikzpicture}
+\caption{Dua titik $P(-2,1)$ dan $Q(3,-3)$: selisih absis $5$, selisih ordinat $-4$, sehingga $d = \sqrt{5^2+(-4)^2} = \sqrt{41} \approx 6{,}4$.}
+\end{figure}
+
+\end{document}
