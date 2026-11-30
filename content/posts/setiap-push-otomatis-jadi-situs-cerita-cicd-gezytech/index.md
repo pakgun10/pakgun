@@ -36,7 +36,7 @@ Untuk blog, alurnya seperti ini:
 
 - Saya menulis artikel sebagai berkas teks biasa (Markdown) di komputer rumah, lengkap dengan gambar di folder yang sama.
 - Saya menjalankan `git push` — semua berkas terkirim ke repositori GitHub.
-- Cloudflare Pages mendeteksi adanya perubahan, menjalankan Hugo untuk merakit semua berkas menjadi situs web utuh, lalu menayangkannya di pakgun.gezytech.web.id.
+- Cloudflare Pages mendeteksi adanya perubahan, menjalankan Hugo untuk merakit semua berkas menjadi situs web utuh, lalu menayangkannya di site.pakgun.web.id.
 
 Tidak ada langkah yang bisa saya lupakan, karena tidak ada langkah yang perlu saya ingat. Satu-satunya kewajiban saya adalah menulis. Selebihnya adalah urusan mesin.
 

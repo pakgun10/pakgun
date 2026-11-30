@@ -49,7 +49,7 @@ Tinggi menara dari tanah adalah tinggi segitiga ditambah tinggi mata pengamat:
 
 $$h = BD + h_m = 22 + 1{,}6 = 23{,}6 \text{ m}$$
 
-Soal ini saya sengaja pilih karena angkanya bersahabat — 45° membuat segitiganya sama kaki, sehingga siswa bisa menebak dulu jawabannya sebelum menghitung. Justru di titik itulah gambar berperan: kalau gambar tidak jujur, murid yang menaksir dari gambar akan mendapat tebakan yang salah, dan kepercayaan pada gambar itu hancur. Kalau gambar jujur, menaksir menjadi kebiasaan yang sehat — seperti yang sering saya tuliskan di [artikel tentang menaksir sebelum menghitung](https://pakgun.gezytech.web.id/menaksir-sebelum-menghitung-kebiasaan-kecil-yang-menyelamatkan-jawaban/).
+Soal ini saya sengaja pilih karena angkanya bersahabat — 45° membuat segitiganya sama kaki, sehingga siswa bisa menebak dulu jawabannya sebelum menghitung. Justru di titik itulah gambar berperan: kalau gambar tidak jujur, murid yang menaksir dari gambar akan mendapat tebakan yang salah, dan kepercayaan pada gambar itu hancur. Kalau gambar jujur, menaksir menjadi kebiasaan yang sehat — seperti yang sering saya tuliskan di [artikel tentang menaksir sebelum menghitung](https://site.pakgun.web.id/menaksir-sebelum-menghitung-kebiasaan-kecil-yang-menyelamatkan-jawaban/).
 
 ## Kesalahan yang Saya Temui di Kelas
 
