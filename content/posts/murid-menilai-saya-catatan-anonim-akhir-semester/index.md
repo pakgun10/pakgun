@@ -5,7 +5,7 @@ date: 2026-11-24T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Di akhir semester saya membagikan kertas kecil tanpa nama dan meminta murid menilai cara saya mengajar — dan jawaban mereka mengubah tiga kebiasaan saya di kelas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Guru"]
 categories: ["Refleksi"]

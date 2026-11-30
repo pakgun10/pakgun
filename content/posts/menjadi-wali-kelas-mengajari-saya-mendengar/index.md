@@ -5,7 +5,7 @@ date: 2026-11-24T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Saya kira tugas wali kelas hanya administrasi, sampai dua murid mengajari saya bahwa mengajar dimulai dari mendengar."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Guru"]
 categories: ["Refleksi"]

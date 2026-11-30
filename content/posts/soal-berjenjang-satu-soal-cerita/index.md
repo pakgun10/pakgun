@@ -5,7 +5,7 @@ date: 2026-11-24T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Satu soal cerita yang sama, lima tingkat kesulitan yang berbeda. Begitulah saya mulai berhenti memilih antara mempersulit anak yang cepat atau mempermudah anak yang masih jalan pelan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Asesmen", "Pembelajaran Matematika", "Soal Berjenjang"]
 categories: ["Pembelajaran Matematika"]
 math:

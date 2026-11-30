@@ -4,7 +4,7 @@ date: 2026-11-24T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Aktivitas memotong jaring-jaring kubus jadi jauh lebih rapi setelah gambarnya saya buat dengan TikZ — dan siswa justru menemukan pola yang saya tidak rencanakan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "geometri", "bangun ruang", "media pembelajaran"]
 categories: ["Matematika"]
 

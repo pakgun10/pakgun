@@ -5,7 +5,7 @@ date: 2026-11-24T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Suatu pagi saya memanggil nama di daftar hadir dan tersadar: ayahnya dulu duduk di bangku yang sama, dua puluh tahun yang lalu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Guru"]
 categories: ["Refleksi"]

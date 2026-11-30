@@ -4,7 +4,7 @@ date: 2026-11-24T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Diagram Venn dua himpunan mudah digambar asal-asalan. Tapi begitu himpunan ketiganya masuk, gambar dari internet sering berbohong tentang daerah mana yang irisan. TikZ memaksa saya jujur pada tujuh daerah itu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "himpunan", "diagram Venn", "media pembelajaran"]
 categories: ["Matematika"]
 

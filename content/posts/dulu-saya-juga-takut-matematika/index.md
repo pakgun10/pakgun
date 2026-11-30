@@ -5,7 +5,7 @@ date: 2026-11-23T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya mengaku terus terang: sebelum menjadi guru matematika, saya dulu takut pada matematika — dan rasa takut itulah yang sampai hari ini membentuk cara saya mengajar."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Matematika"]
 categories: ["Refleksi"]

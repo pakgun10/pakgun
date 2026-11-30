@@ -5,7 +5,7 @@ date: 2026-11-24T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Saya mengajar di kampung tempat saya tinggal — murid-murid saya adalah anak tetangga, dan jarak antara kelas dan rumah ternyata jauh lebih pendek dari yang saya kira."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Guru"]
 categories: ["Refleksi"]
