@@ -4,7 +4,7 @@ date: 2026-11-26T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dari mengetik kalimat terakhir sampai artikel tayang tanpa saya sentuh lagi: cerita kecil tentang alur deploy otomatis yang membuat blog dan aplikasi GezyTech hidup sendiri."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["CI/CD", "Cloudflare Pages", "Git", "GezyTech", "Hugo"]
 categories: ["Teknologi Pendidikan"]
 math:

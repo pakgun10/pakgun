@@ -4,7 +4,7 @@ date: 2026-11-27T16:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Siswa yang lancar menghitung sering kali tidak menyadari bahwa angka 7 di 375 dan angka 7 di 735 bukan bilangan yang sama. Tabel nilai tempat yang digambar dengan TikZ membuat 'rumah' setiap angka jadi kelihatan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "nilai tempat", "bilangan", "media pembelajaran"]
 categories: ["Pembelajaran Matematika"]
 

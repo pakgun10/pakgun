@@ -5,7 +5,7 @@ date: 2026-11-27T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan sudut pusat dan sudut keliling lingkaran untuk kelas IX: empat soal dengan pembahasan langkah demi langkah, dua jebakan yang paling sering muncul, plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Lingkaran", "Sudut Pusat", "Sudut Keliling", "Kelas IX"]
 categories: ["Matematika"]

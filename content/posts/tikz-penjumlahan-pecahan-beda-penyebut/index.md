@@ -4,7 +4,7 @@ date: 2026-11-27T19:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajar penjumlahan pecahan beda penyebut lewat gambar bar pecahan yang jujur: 2/3 dan 1/2 yang dijomok ke perenam supaya siswa melihat, bukan menebak."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Pecahan", "TikZ", "Media Pembelajaran"]
 categories: ["Matematika"]
 

@@ -5,7 +5,7 @@ date: 2026-11-27T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan membaca diagram batang dan diagram lingkaran untuk kelas VIII: empat soal penjualan buku koperasi dan hobi siswa dengan pembahasan langkah demi langkah, plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Diagram Batang", "Diagram Lingkaran", "Statistika", "Kelas VIII"]
 categories: ["Matematika"]

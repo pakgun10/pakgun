@@ -4,7 +4,7 @@ date: 2026-11-27T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Koreksi lembar ulangan sering gagal bukan karena jawabannya salah, tapi karena tulisannya tidak terbaca. Catatan kecil tentang saya melihat AI sebagai penerjemah, bukan penilai."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["AI dalam pendidikan", "asesmen", "koreksi"]
 categories: ["AI dalam pendidikan"]
 math:

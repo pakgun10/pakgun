@@ -5,7 +5,7 @@ date: 2026-11-27T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan barisan geometri untuk kelas VIII: empat soal suku ke-n, rasio, dan jumlah suku dengan pembahasan langkah demi langkah, plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Barisan Geometri", "Pola Bilangan", "Kelas VIII"]
 categories: ["Matematika"]

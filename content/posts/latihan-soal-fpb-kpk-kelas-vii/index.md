@@ -5,7 +5,7 @@ date: 2026-11-27T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan FPB dan KPK untuk kelas VII: empat soal faktorisasi prima dan soal cerita dengan pembahasan langkah demi langkah, plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["FPB", "KPK", "Faktorisasi Prima", "Kelas VII"]
 categories: ["Matematika"]

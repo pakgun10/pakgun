@@ -5,7 +5,7 @@ date: 2026-11-27T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan operasi pecahan untuk kelas VII: empat soal penjumlahan, pengurangan, perkalian, dan pembagian pecahan dengan pembahasan langkah demi langkah, plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Pecahan", "Operasi Pecahan", "Kelas VII"]
 categories: ["Matematika"]

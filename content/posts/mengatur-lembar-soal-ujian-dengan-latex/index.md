@@ -4,7 +4,7 @@ date: 2026-11-27T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Cerita dari ruang guru: kenapa penyusunan lembar soal ujian akhirnya pindah ke LaTeX — dua kolom yang rapi, nomor yang tidak melompat, dan kertas yang bisa dipercaya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["LaTeX", "Lembar Soal", "Asesmen", "Ujian"]
 categories: ["LaTeX"]
 
