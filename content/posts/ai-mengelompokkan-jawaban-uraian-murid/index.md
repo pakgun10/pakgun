@@ -5,7 +5,7 @@ date: 2026-11-26T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tiga puluh jawaban uraian selalu saya baca satu per satu dari atas. Sekarang saya minta AI mengelompokkannya dulu berdasarkan pola jawaban — bukan menilai — supaya saya tahu harus membaca yang mana lebih dulu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "AI untuk Guru", "Penilaian"]
 categories: ["Teknologi Pendidikan"]
 ---

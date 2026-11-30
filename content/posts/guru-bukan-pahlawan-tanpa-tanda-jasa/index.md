@@ -5,7 +5,7 @@ date: 2026-11-25T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Di Hari Guru ini saya ingin membingkai ulang sebutan 'pahlawan tanpa tanda jasa': guru bukan pahlawan super, melainkan manusia biasa yang memilih bertahan — dan yang ia butuhkan bukan sekadar pujian setahun sekali."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Guru"]
 categories: ["Refleksi"]

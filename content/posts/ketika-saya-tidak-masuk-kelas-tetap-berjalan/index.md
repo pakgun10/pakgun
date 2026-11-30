@@ -5,7 +5,7 @@ date: 2026-11-25T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Suatu pagi saya demam dan tidak bisa masuk kelas, dan saya pulang dengan pelajaran yang tidak saya duga: kelas yang baik adalah kelas yang tetap berjalan meski gurunya tidak ada."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Kepercayaan"]
 categories: ["Refleksi"]

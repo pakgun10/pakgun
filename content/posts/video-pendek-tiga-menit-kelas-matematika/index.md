@@ -5,7 +5,7 @@ date: 2026-11-26T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Video yang bagus untuk kelas bukan yang paling banyak ditonton, melainkan yang lolos tiga saringan saya: durasi, bahasa, dan kebenaran isinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "Video Pembelajaran", "Matematika SMP"]
 categories: ["Teknologi Pendidikan"]
 ---

@@ -5,7 +5,7 @@ date: 2026-11-25T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Di Hari Guru ini saya teringat guru-guru saya yang sudah tiada — nama mereka tidak lagi dipanggil di upacara, tetapi pelajaran mereka masih saya pakai setiap kali masuk kelas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Kenangan Guru"]
 categories: ["Refleksi"]

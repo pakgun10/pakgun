@@ -5,7 +5,7 @@ date: 2026-11-26T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Jawaban AI yang saya salin mentah ke LKPD pernah membuat murid saya bingung. Sejak itu, setiap jawaban AI melewati tiga saringan sebelum sampai ke tangan murid."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "AI untuk Guru", "LKPD"]
 categories: ["Teknologi Pendidikan"]
 math:

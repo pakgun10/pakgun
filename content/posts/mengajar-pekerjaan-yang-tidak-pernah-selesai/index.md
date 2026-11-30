@@ -5,7 +5,7 @@ date: 2026-11-25T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Bel pulang berbunyi, papan tulis sudah bersih, tetapi pekerjaan guru tidak berhenti di situ — ia mengikuti saya pulang, tumbuh di rumah murid, dan berlanjut bertahun-tahun setelahnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Profesi Guru"]
 categories: ["Refleksi"]

@@ -5,7 +5,7 @@ date: 2026-11-26T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tujuh dari tiga puluh murid saya tidak punya HP sendiri — satu HP dipakai bergantian sekeluarga. Sejak tahu itu, saya mengubah cara saya memakai teknologi di kelas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "AI untuk Guru", "Keadilan Digital"]
 categories: ["Teknologi Pendidikan"]
 ---
