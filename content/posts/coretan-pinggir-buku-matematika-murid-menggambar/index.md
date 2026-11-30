@@ -5,7 +5,7 @@ date: 2026-11-29T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pinggir buku seorang murid penuh coretan segitiga dan kubus — saya kira ia tidak mendengarkan, ternyata ia sedang menerjemahkan pelajaran dengan caranya sendiri."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kehidupan Sekolah", "Inspirasi"]
 categories: ["Refleksi"]
 ---

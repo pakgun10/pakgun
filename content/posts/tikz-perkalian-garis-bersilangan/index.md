@@ -4,7 +4,7 @@ date: 2026-11-30T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Perkalian dua digit yang kelihatan: garis bersilangan mengubah 23 × 12 menjadi tiga jalur titik potong — 2 ratusan, 7 puluhan, 6 satuan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "perkalian", "kelas vii", "bahan ajar"]
 categories: ["Matematika"]
 math:

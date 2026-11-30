@@ -4,7 +4,7 @@ date: 2026-11-30T12:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Cerita mengajar jaring-jaring kerucut dengan gabus di kelas, dan bagaimana TikZ membantu menggambar juring serta lingkaran alas dengan ukuran yang jujur."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags:
   - TikZ
   - Geometri

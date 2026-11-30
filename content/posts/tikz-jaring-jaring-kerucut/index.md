@@ -4,7 +4,7 @@ date: 2026-11-30T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Selimut kerucut yang dibuka ternyata hanya sebuah juring — catatan tentang menggambar jaring-jaring kerucut dengan TikZ, dari sudut juring 100,8 derajat sampai 216 derajat."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "kerucut", "jaring-jaring", "bangun ruang sisi lengkung"]
 categories: ["Matematika"]
 math:

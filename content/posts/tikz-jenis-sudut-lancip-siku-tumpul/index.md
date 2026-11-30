@@ -4,7 +4,7 @@ date: 2026-11-30T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Satu patokan, tiga jenis: menggambar sudut lancip, siku-siku, dan tumpul dengan TikZ — supaya gambar dan angkanya tidak pernah bertengkar."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "sudut", "kelas vii", "bahan ajar"]
 categories: ["Matematika"]
 math:

@@ -4,7 +4,7 @@ date: 2026-11-29T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Segitiga Sierpinski terlihat rumit, tapi hanya lahir dari tiga titik dan satu aturan yang diulang. Di artikel ini saya menggambar fraktal itu dengan TikZ — dan memakainya untuk menjelaskan apa itu rekursi kepada murid."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "fraktal", "rekursi", "pola bilangan", "bahan ajar"]
 categories: ["Matematika"]
 math:

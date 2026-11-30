@@ -4,7 +4,7 @@ date: 2026-11-30T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dua titik di bidang koordinat selalu membentuk segitiga siku-siku — menggambar segitiga itu dengan TikZ membuat rumus jarak terlihat, bukan sekadar dihafal."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "koordinat", "pythagoras", "kelas viii", "bahan ajar"]
 categories: ["Matematika"]
 math:

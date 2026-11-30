@@ -4,7 +4,7 @@ date: 2026-11-29T21:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menggambar grafik jarak-waktu dua perjalanan yang berpapasan dengan TikZ — dan kenapa diagram ini jadi pintu masuk terbaik untuk membaca kemiringan garis."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "grafik", "jarak-waktu", "kecepatan", "statistika"]
 categories: ["Matematika"]
 math:

@@ -4,7 +4,7 @@ date: 2026-11-30T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dinding, lantai, dan tangga membentuk segitiga siku-siku yang paling terkenal di matematika — catatan tentang menggambarnya dengan TikZ, lengkap dengan anak tangga dan tripel Pythagoras 3-4-5 dan 5-12-13."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "pythagoras", "segitiga siku-siku"]
 categories: ["Matematika"]
 math:

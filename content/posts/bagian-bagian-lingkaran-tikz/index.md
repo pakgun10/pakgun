@@ -4,7 +4,7 @@ date: 2026-11-29T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Materi lingkaran di kelas VIII selalu diawali bagian-bagiannya: jari-jari, diameter, tali busur, apotema. Dengan TikZ, saya akhirnya bisa menggambar semuanya dalam satu gambar yang tidak saling menyerobot."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "lingkaran", "geometri"]
 categories: ["Matematika"]
 math:
