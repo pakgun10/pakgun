@@ -3,7 +3,7 @@ date: 2026-11-13T11:58:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Di kelas, layang-layang dan belah ketupat hampir selalu tertukar. Catatan tentang cara saya meluruskan bedanya: dua pasang sisi berdekatan sama lawan empat sisi sama, lengkap dengan kode TikZ-nya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["TikZ", "Layang-Layang", "Belah Ketupat", "Geometri", "Bangun Datar"]
 categories: ["Matematika", "TikZ"]

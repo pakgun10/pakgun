@@ -5,7 +5,7 @@ date: 2026-11-12T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tabel nilai ulangan saya dulu hanya diisi lalu disimpan. Sejak saya membacanya dengan spreadsheet, tiga cerita muncul dari angka-angka itu — murid yang diam-diam turun, yang naik pelan-pelan, dan rata-rata kelas yang menipu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "Spreadsheet", "Penilaian"]
 categories: ["Teknologi Pendidikan"]
 math:

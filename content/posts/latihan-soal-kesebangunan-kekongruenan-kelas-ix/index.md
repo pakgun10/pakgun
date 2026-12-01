@@ -5,7 +5,7 @@ date: 2026-11-13T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan kesebangunan dan kekongruenan untuk kelas IX: empat soal tentang sisi bersesuaian, foto diperbesar, dan bayangan dengan pembahasan langkah demi langkah, plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Kesebangunan", "Kekongruenan", "Kelas IX"]
 categories: ["Matematika"]

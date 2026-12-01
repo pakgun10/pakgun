@@ -5,7 +5,7 @@ date: 2026-11-12T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ulangan yang sama untuk dua kelas paralel selalu bocor lewat jam istirahat — sejak saya meminta AI membuat versi kedua dengan indikator dan tingkat kesulitan yang sama, ulangan Selasa pagi kembali tenang."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "AI", "Penilaian"]
 categories: ["Teknologi Pendidikan"]
 math:

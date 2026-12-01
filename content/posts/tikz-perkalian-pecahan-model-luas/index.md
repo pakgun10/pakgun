@@ -4,7 +4,7 @@ date: 2026-11-12T16:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kenapa jawaban perkalian pecahan sering kali lebih kecil dari kedua bilangannya? Cerita dari kelas tentang model luas, kotak yang dibagi dua arah, dan cara menggambarnya dengan TikZ supaya jujur pada ukuran."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Pecahan", "Model Luas", "TikZ"]
 categories: ["Matematika"]

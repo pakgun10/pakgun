@@ -4,7 +4,7 @@ date: 2026-11-12T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Identitas 1 + 3 + 5 + ... + (2n-1) = n^2 yang biasanya cuma dihafal, saya ajak siswa melihatnya sebagai gambar: kotak-kotak ganjil yang menyusun persegi. Diceritakan dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Pola Bilangan", "Bilangan Kuadrat", "Media Pembelajaran"]
 categories: ["Matematika"]
 math:

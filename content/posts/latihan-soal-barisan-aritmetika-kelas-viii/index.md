@@ -5,7 +5,7 @@ date: 2026-11-13T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan barisan aritmetika untuk kelas VIII: empat soal suku ke-n dan jumlah suku dengan pembahasan langkah demi langkah, plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Barisan Aritmetika", "Pola Bilangan", "Kelas VIII"]
 categories: ["Matematika"]

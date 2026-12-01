@@ -4,7 +4,7 @@ date: 2026-11-12T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ulangan pendek di kelas VIII saya penulisnya bukan saya. Siswa membuat soal untuk temannya sendiri — dan ternyata jauh lebih sulit dari yang mereka kira."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["pembelajaran matematika", "asesmen", "soal buatan siswa"]
 categories: ["Pembelajaran Matematika"]
 math:

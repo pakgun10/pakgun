@@ -5,7 +5,7 @@ date: 2026-11-13T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan himpunan untuk kelas VII: empat soal tentang anggota, irisan, gabungan, selisih, dan soal cerita dua ekstrakurikuler dengan pembahasan langkah demi langkah, plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Himpunan", "Kelas VII", "Latihan Soal"]
 categories: ["Matematika"]

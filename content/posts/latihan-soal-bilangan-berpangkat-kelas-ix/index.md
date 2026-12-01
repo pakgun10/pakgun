@@ -5,7 +5,7 @@ date: 2026-11-13T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan bilangan berpangkat untuk kelas IX: empat soal tentang perkalian dan pembagian pangkat, pangkat nol dan negatif, serta soal cerita bakteri yang membelah diri, dengan pembahasan langkah demi langkah, plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Bilangan Berpangkat", "Kelas IX", "Latihan Soal"]
 categories: ["Matematika"]
