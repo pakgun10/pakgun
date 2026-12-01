@@ -5,7 +5,7 @@ date: 2026-11-08T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sebuah kursi kosong di baris ketiga mengajari saya bahwa ketidakhadiran murid bukan sekadar tanda di daftar hadir, melainkan cerita yang pantas ditanyakan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kelas", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

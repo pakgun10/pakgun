@@ -5,7 +5,7 @@ date: 2026-11-07T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman bilangan prima untuk kelas VII: membongkar mengapa 1 bukan bilangan prima meski hanya bisa dibagi 1 dan dirinya sendiri, dan mengapa definisi itu dibuat demi keunikan faktorisasi."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Bilangan Prima", "Pendalaman", "Kelas VII", "Teori Bilangan"]
 categories: ["Matematika"]

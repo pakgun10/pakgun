@@ -4,7 +4,7 @@ date: 2026-11-07T21:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Spiral Theodorus tumbuh dari segitiga siku-siku yang sisi miringnya jadi kaki segitiga berikutnya. Cara menggambarnya dengan TikZ, lengkap dengan pelajaran Pythagoras yang tersembunyi di dalamnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "geometri", "pythagoras", "irasional"]
 categories: ["Matematika"]
 math:

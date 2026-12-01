@@ -4,7 +4,7 @@ date: 2026-11-07T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Siswa sering bisa bercerita panjang lebar tentang situasi soal, tapi tersandung saat harus menuliskannya sebagai kalimat matematika. Saya mencoba memakai AI sebagai penerjemah di tengah — bukan pengganti proses berpikir siswa."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["AI dalam pendidikan", "soal cerita", "literasi matematika", "pemodelan"]
 categories: ["AI dalam Pendidikan"]
 math:

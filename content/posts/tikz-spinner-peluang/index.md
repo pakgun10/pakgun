@@ -4,7 +4,7 @@ date: 2026-11-07T19:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Roda putar dari papan yang dibagi tidak proporsional bisa mengajarkan peluang yang salah. Catatan kelas tentang spinner peluang, sektor yang jujur, dan gambar TikZ yang menghormati derajat."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Peluang", "Lingkaran", "Geometri", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 math:

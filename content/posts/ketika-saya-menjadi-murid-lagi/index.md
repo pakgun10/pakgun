@@ -5,7 +5,7 @@ date: 2026-11-08T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Belajar bermain gitar di usia dewasa mengingatkan saya rasanya menjadi murid yang lambat, dan mengubah cara saya menunggu murid yang belum bisa."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Belajar", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

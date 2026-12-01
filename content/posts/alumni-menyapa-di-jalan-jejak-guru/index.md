@@ -5,7 +5,7 @@ date: 2026-11-08T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Seorang mantan murid menyapa saya di jalan, dan yang ia ingat dari kelas saya ternyata bukan rumus — melainkan hal-hal kecil yang tidak pernah masuk ke dalam nilai."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Guru Matematika", "Alumni"]
 categories: ["Refleksi"]
 ---

@@ -5,7 +5,7 @@ date: 2026-11-07T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman bilangan irasional untuk kelas VIII: membuktikan mengapa √2 tidak akan pernah sama dengan pecahan mana pun, lewat bukti genap dan ganjil yang hanya butuh satu kontradiksi."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Bilangan Irasional", "Pendalaman", "Kelas VIII", "Teori Bilangan"]
 categories: ["Matematika"]

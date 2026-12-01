@@ -5,7 +5,7 @@ date: 2026-11-07T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman bangun ruang sisi lengkung untuk kelas IX: membuktikan lewat percobaan pasir dan hitungan mengapa volume kerucut selalu sepertiga volume tabung yang alas dan tingginya sama."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Volume Kerucut", "Pendalaman", "Kelas IX", "Bangun Ruang Sisi Lengkung"]
 categories: ["Matematika"]
