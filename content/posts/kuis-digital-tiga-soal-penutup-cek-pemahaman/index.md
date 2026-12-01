@@ -5,7 +5,7 @@ date: 2026-11-05T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Di akhir pelajaran saya memberi tiga soal singkat lewat formulir digital, bukan untuk dinilai, melainkan untuk mengetahui bagian mana yang benar-benar dipahami murid sebelum kelas berikutnya dimulai."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "Kelas Matematika", "Tips Guru"]
 categories: ["Teknologi Pendidikan"]
 ---

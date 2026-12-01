@@ -4,7 +4,7 @@ date: 2026-11-05T16:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajari translasi ke siswa SMP dengan gambar TikZ yang jujur — bayangan yang sama persis, hanya bergeser."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "transformasi", "geometri"]
 categories: ["Matematika"]
 math:

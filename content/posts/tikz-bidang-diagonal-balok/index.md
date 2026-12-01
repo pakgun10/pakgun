@@ -4,7 +4,7 @@ date: 2026-11-05T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Bidang diagonal balok sering digambar asal ada garis miring. Padahal menentukan empat titik sudutnya saja sudah menguji pemahaman siswa tentang ruang tiga dimensi."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "geometri", "bangun ruang"]
 categories: ["Matematika"]
 math:

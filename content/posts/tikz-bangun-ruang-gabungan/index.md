@@ -4,7 +4,7 @@ date: 2026-11-05T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajak siswa membaca bangun ruang gabungan lewat gambar TikZ yang jujur pada dimensi, dari kubus di atas balok sampai latihan volume."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "geometri", "bangun ruang", "media pembelajaran"]
 categories: ["Matematika"]
 math:

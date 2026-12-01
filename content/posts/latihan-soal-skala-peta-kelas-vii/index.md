@@ -5,7 +5,7 @@ date: 2026-11-06T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan soal skala untuk kelas VII: empat soal dengan pembahasan langkah demi langkah — jarak di peta, denah rumah, dan jebakan satuan — plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Skala", "Soal Latihan", "Kelas VII"]
 categories: ["Matematika"]

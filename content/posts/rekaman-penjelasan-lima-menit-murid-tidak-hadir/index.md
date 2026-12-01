@@ -5,7 +5,7 @@ date: 2026-11-05T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ketika seorang murid tidak hadir, saya merekam penjelasan lima menit dengan HP dan mengirimkannya lewat grup kelas — supaya ia bisa mengejar pelajaran tanpa saya harus mengulang semuanya di depan kelas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "Kelas Matematika", "Tips Guru"]
 categories: ["Teknologi Pendidikan"]
 ---

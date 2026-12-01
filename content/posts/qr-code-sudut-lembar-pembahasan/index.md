@@ -5,7 +5,7 @@ date: 2026-11-05T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Satu QR code kecil di sudut lembar soal membawa murid langsung ke pembahasan, video singkat, atau latihan tambahan — supaya penjelasan yang sudah saya tulis sekali tidak hilang begitu papan tulis dihapus."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "Kelas Matematika", "Tips Guru"]
 categories: ["Teknologi Pendidikan"]
 ---

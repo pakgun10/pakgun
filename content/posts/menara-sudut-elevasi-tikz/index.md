@@ -4,7 +4,7 @@ date: 2026-11-05T15:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Soal menara dan sudut elevasi sering digambar asal sampai garis pandangnya tidak masuk akal. Cerita menggambar ulang situasi trigonometri dengan TikZ yang jujur pada sudut dan jaraknya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["TikZ", "Trigonometri", "Sudut Elevasi", "Geometri", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]

@@ -5,7 +5,7 @@ date: 2026-11-06T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan soal cerita SPLDV untuk kelas VIII: empat soal dengan pembahasan langkah demi langkah — eliminasi, substitusi, dan satu jebakan umur — plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["SPLDV", "Soal Cerita", "Kelas VIII"]
 categories: ["Matematika"]

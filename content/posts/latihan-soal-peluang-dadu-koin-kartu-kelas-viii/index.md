@@ -5,7 +5,7 @@ date: 2026-11-06T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan soal peluang untuk kelas VIII: empat soal dengan pembahasan langkah demi langkah — satu dadu, dua koin, kartu remi, dan kelereng dalam kantong — plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Peluang", "Soal Latihan", "Kelas VIII"]
 categories: ["Matematika"]
