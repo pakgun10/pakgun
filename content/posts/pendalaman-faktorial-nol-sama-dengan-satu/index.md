@@ -5,7 +5,7 @@ date: 2026-11-14T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman faktorial nol untuk murid yang penasaran: mengikuti pola 4!, 3!, 2!, 1! ke bawah, memahami perkalian kosong, dan melihat mengapa rumus kombinasi mengharuskan 0! sama dengan 1."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Faktorial", "Pendalaman", "Bilangan", "Kelas IX"]
 categories: ["Matematika"]

@@ -4,7 +4,7 @@ date: 2026-11-13T21:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Perkalian bersusun sering gagal bukan karena siswa tidak bisa mengali, tapi karena kolomnya berantakan. TikZ membantu saya menggambar ulang langkah itu dengan jujur."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "perkalian", "operasi hitung", "bahan ajar"]
 categories: ["Matematika", "TikZ"]
 math:

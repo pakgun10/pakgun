@@ -4,7 +4,7 @@ date: 2026-11-13T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menggambar grafik fungsi sinus di papan tulis sering melahirkan kurva yang tidak jujur pada amplitudo dan periodenya. Catatan kelas tentang mengajarkan gelombang sinus lewat roda feris, lalu merendernya dengan TikZ yang dihitung sungguhan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Trigonometri", "Fungsi", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 math:

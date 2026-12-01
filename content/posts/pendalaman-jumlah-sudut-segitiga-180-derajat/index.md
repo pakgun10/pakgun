@@ -5,7 +5,7 @@ date: 2026-11-14T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman jumlah sudut segitiga untuk murid yang penasaran: membuktikan 180° lewat lipatan kertas, garis sejajar, dan sudut sehadap, lalu menggunakannya untuk mencari sudut yang hilang."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Segitiga", "Pendalaman", "Geometri", "Kelas VII"]
 categories: ["Matematika"]

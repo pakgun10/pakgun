@@ -5,7 +5,7 @@ date: 2026-11-13T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan relasi dan fungsi untuk kelas VIII: empat soal tentang domain, kodomain, dan range, relasi faktor dari, rumus fungsi, dan tarif ojek sebagai soal cerita, dengan pembahasan langkah demi langkah, plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Relasi dan Fungsi", "Kelas VIII", "Latihan Soal"]
 categories: ["Matematika"]

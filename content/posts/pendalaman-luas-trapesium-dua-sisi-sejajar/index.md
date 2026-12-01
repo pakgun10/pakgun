@@ -5,7 +5,7 @@ date: 2026-11-14T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman luas trapesium untuk murid yang penasaran: membuktikan rumus (a + b) / 2 × t lewat dua trapesium yang digabung menjadi jajar genjang, lalu menggunakannya untuk mencari sisi dan tinggi yang belum diketahui."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Trapesium", "Pendalaman", "Geometri", "Kelas VIII"]
 categories: ["Matematika"]

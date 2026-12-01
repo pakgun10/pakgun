@@ -4,7 +4,7 @@ date: 2026-11-13T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Konversi suhu Celcius, Reamur, dan Fahrenheit sering diajarkan sebagai tiga rumus yang terpisah. Dengan menggambar tiga termometer sejajar di TikZ, murid bisa melihat bahwa ketiganya sebenarnya cuma satu garis yang dibaca dengan tiga cara."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "latex", "suhu", "konversi", "pengukuran"]
 categories: ["Matematika", "TikZ"]
 math:

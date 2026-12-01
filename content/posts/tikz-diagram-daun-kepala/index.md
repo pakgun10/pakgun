@@ -4,7 +4,7 @@ date: 2026-11-14T09:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Diagram daun-kepala menyimpan data asli siswa, bukan hanya kelompoknya. Catatan kelas tentang membangunnya bareng siswa di papan, lalu menggambarnya ulang dengan TikZ agar selaras dan jujur pada datanya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "statistika", "diagram-daun-kepala"]
 categories: ["Matematika"]
 math:

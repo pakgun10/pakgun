@@ -5,7 +5,7 @@ date: 2026-11-14T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman selisih dua kuadrat untuk kelas IX: membongkar mengapa (a − b)(a + b) sama dengan a² − b² lewat perkalian, potongan persegi kertas, dan tiga jebakan yang paling sering muncul."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Selisih Dua Kuadrat", "Aljabar", "Pendalaman", "Kelas IX"]
 categories: ["Matematika"]

@@ -5,7 +5,7 @@ date: 2026-11-13T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan bentuk aljabar untuk kelas VII: empat soal tentang suku sejenis, substitusi nilai, dan perkalian bentuk aljabar, serta soal cerita umur, dengan pembahasan langkah demi langkah, plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Bentuk Aljabar", "Kelas VII", "Latihan Soal"]
 categories: ["Matematika"]
