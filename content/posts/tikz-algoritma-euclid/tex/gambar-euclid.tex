@@ -1,0 +1,32 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{biru}{HTML}{7FA8D9}
+\definecolor{putih}{HTML}{FFFFFF}
+\begin{document}
+\pagecolor{bg}
+\begin{tikzpicture}[x=0.42cm,y=0.42cm]
+% persegi panjang 21 x 15
+\draw[putih,very thick] (0,0) rectangle (21,15);
+% satu persegi 15x15
+\fill[aksen!35] (0,0) rectangle (15,15);
+\draw[putih] (7.5,7.5) node{\small $15\times15$};
+\draw[putih] (7.5,1.1) node{\footnotesize langkah 1};
+% sisa 6x15 : dua persegi 6x6
+\fill[biru!35] (15,9) rectangle (21,15);
+\fill[biru!35] (15,3) rectangle (21,9);
+\draw[putih] (18,12) node{\footnotesize $6\times6$};
+\draw[putih] (18,6) node{\footnotesize $6\times6$};
+\draw[putih] (22.6,12) node[anchor=west,align=left]{\footnotesize langkah 2};
+% sisa 3x3 : dua persegi 3x3
+\fill[aksen] (15,0) rectangle (18,3);
+\fill[aksen!55] (18,0) rectangle (21,3);
+\draw[bg] (16.5,1.5) node{\footnotesize $3\times3$};
+\draw[bg] (19.5,1.5) node{\footnotesize $3\times3$};
+\draw[putih] (22.6,1.5) node[anchor=west]{\footnotesize langkah 3};
+% label dimensi
+\draw[putih] (10.5,-1.0) node{\footnotesize $21$};
+\draw[putih] (-1.1,7.5) node[rotate=90]{\footnotesize $15$};
+\end{tikzpicture}
+\end{document}
