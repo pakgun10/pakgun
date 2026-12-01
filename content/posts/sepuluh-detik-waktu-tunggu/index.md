@@ -4,7 +4,7 @@ date: 2026-11-06T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Bertanya lalu langsung menjawab sendiri adalah kebiasaan yang menutup ruang berpikir siswa. Catatan kelas saya tentang melatih waktu tunggu — dan betapa sulitnya diam."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["waktu-tunggu", "pembelajaran-aktif", "kebiasaan-mengajar"]
 categories: ["Pembelajaran Matematika"]
 math:

@@ -5,7 +5,7 @@ date: 2026-11-06T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Cerita Pak Gunanto memasang QR Code kunci jawaban di pojok lembar kerja: siswa mengecek sendiri setelah selesai, gosip jawaban mereda, dan kelas jadi lebih tenang."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Asesmen", "Lembar Kerja", "QR Code", "Teknologi Sederhana"]
 categories: ["Teknologi Pendidikan"]

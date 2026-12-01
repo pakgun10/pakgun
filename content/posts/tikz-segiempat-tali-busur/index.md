@@ -4,7 +4,7 @@ date: 2026-11-06T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Catatan mengajar membuat gambar segiempat tali busur yang akurat dengan TikZ, lengkap dengan sifat jumlah sudut berhadapan 180° dan potongan kode yang bisa langsung dicoba."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "matematika SMP"]
 categories: ["Matematika"]
 math:

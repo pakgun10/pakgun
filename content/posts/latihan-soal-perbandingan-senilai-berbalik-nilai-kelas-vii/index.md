@@ -5,7 +5,7 @@ date: 2026-11-06T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan soal perbandingan untuk kelas VII: empat soal dengan pembahasan langkah demi langkah — senilai dan berbalik nilai — plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Perbandingan", "Soal Latihan", "Kelas VII"]
 categories: ["Matematika"]

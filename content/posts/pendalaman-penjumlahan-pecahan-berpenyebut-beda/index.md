@@ -5,7 +5,7 @@ date: 2026-11-07T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman pecahan untuk kelas VII: membongkar mengapa 1/2 + 1/3 bukan 2/5 lewat potongan kue yang dipotong ulang sampai sama besar, memeriksa dengan angka, dan dua jebakan setelah penyebut disamakan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Pecahan", "Penjumlahan Pecahan", "Pendalaman", "Kelas VII"]
 categories: ["Matematika"]

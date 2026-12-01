@@ -5,7 +5,7 @@ date: 2026-11-07T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman aljabar untuk kelas VIII: membongkar mengapa (a + b)² tidak sama dengan a² + b² lewat persegi yang dipotong, memeriksa dengan angka, dan dua jebakan yang paling sering muncul di soal."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Kuadrat Jumlah", "Aljabar", "Pendalaman", "Kelas VIII"]
 categories: ["Matematika"]

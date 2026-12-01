@@ -4,7 +4,7 @@ date: 2026-11-06T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Cara saya mengajarkan bilangan prima lewat saringan Eratosthenes di kelas, kenapa hasil coretan siswa sering tidak rapi, dan bagaimana TikZ menggambar tabel saringan 1–100 secara sistematis."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "matematika SMP"]
 categories: ["Matematika"]
 math:

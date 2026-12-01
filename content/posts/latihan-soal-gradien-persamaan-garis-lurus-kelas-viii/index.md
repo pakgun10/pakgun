@@ -5,7 +5,7 @@ date: 2026-11-06T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan soal gradien dan persamaan garis lurus untuk kelas VIII: empat soal dengan pembahasan langkah demi langkah — gradien dua titik, persamaan garis, garis tegak lurus, dan titik potong sumbu — plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Gradien", "Persamaan Garis Lurus", "Soal Latihan", "Kelas VIII"]
 categories: ["Matematika"]

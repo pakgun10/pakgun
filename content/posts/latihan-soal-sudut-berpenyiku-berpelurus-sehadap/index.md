@@ -5,7 +5,7 @@ date: 2026-11-06T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan soal sudut untuk kelas VII: empat soal dengan pembahasan langkah demi langkah — berpenyiku, berpelurus, dan sehadap pada garis sejajar — plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Sudut", "Soal Latihan", "Kelas VII"]
 categories: ["Matematika"]

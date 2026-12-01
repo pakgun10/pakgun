@@ -5,7 +5,7 @@ date: 2026-11-07T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman rumus luas lingkaran untuk kelas VIII: membongkar mengapa luasnya πr² lewat potongan pizza yang disusun jadi persegi panjang, memeriksa dengan angka, dan tiga jebakan yang paling sering muncul di soal."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Luas Lingkaran", "Lingkaran", "Pendalaman", "Kelas VIII"]
 categories: ["Matematika"]
