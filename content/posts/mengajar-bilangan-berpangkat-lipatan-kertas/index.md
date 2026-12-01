@@ -5,7 +5,7 @@ date: 2026-11-03T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Bilangan berpangkat sering diajarkan sebagai hafalan perkalian berulang, padahal satu lembar kertas yang dilipat berkali-kali sudah cukup untuk membuat murid melihat sendiri mengapa 2 pangkat 10 menjadi 1024."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Bilangan Berpangkat", "Kelas IX", "Ide Mengajar"]
 categories: ["Matematika"]

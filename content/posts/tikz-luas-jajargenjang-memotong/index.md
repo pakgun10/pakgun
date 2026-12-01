@@ -4,7 +4,7 @@ date: 2026-11-03T19:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Rumus luas jajargenjang sering dihafal tanpa cerita. Catatan kelas tentang memotong segitiga sisi, menggesernya, dan menggambar semua tahapnya dengan TikZ agar rumus punya asal-usul yang bisa dilihat."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Jajargenjang", "Luas", "Geometri", "Bangun Datar", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 math:

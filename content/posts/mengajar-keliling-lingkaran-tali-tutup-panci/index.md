@@ -5,7 +5,7 @@ date: 2026-11-03T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Rumus keliling lingkaran mudah dihafal tetapi π sering terasa seperti angka yang jatuh dari langit. Di tulisan ini saya membagikan cara mengajarkannya lewat tali dan benda bundar dari dapur, sampai murid sendiri yang menemukan mengapa keliling dibagi diameter selalu sekitar 3,14."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Lingkaran", "Kelas VIII", "Ide Mengajar"]
 categories: ["Matematika"]

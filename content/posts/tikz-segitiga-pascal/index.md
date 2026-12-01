@@ -4,7 +4,7 @@ date: 2026-11-03T19:40:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajarkan koefisien binomial lewat Segitiga Pascal yang digambar jujur dengan TikZ — setiap angka benar-benar hasil penjumlahan dua angka di atasnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "pola bilangan", "binomial"]
 categories: ["Matematika"]
 math:

@@ -5,7 +5,7 @@ date: 2026-11-03T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kata fungsi sering terdengar abstrak bagi kelas VIII, padahal mereka sudah memakainya setiap hari. Di tulisan ini saya membagikan cara mengajarkannya lewat mesin penjual otomatis: satu input, satu output, lalu barulah rumus."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Fungsi", "Kelas VIII", "Ide Mengajar"]
 categories: ["Matematika"]

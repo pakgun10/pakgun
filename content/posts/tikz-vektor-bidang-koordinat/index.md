@@ -4,7 +4,7 @@ date: 2026-11-03T18:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Memperkenalkan vektor lewat pergeseran yang sudah biasa siswa alami di kelas, lalu menggambarnya dengan TikZ agar komponen-komponennya terlihat jujur di layar."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "vektor", "koordinat", "media pembelajaran"]
 categories: ["Matematika"]
 math:

@@ -5,7 +5,7 @@ date: 2026-11-03T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Rumus luas segitiga mudah dihafal tetapi sering salah dipakai. Di tulisan ini saya membagikan cara mengajarkannya lewat selembar kertas yang digunting menjadi dua segitiga, sampai murid sendiri yang menemukan mengapa rumusnya setengah dari persegi panjang."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Bangun Datar", "Kelas VII", "Ide Mengajar"]
 categories: ["Matematika"]

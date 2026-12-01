@@ -5,7 +5,7 @@ date: 2026-11-03T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Rumus luas permukaan balok sering dihafal tetapi keliru dipakai. Di tulisan ini saya membagikan cara mengajarkannya lewat kardus bekas yang dibongkar bersama di kelas, sampai enam persegi panjangnya terlihat dan rumusnya ditemukan sendiri oleh murid."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Bangun Ruang", "Kelas VIII", "Ide Mengajar"]
 categories: ["Matematika"]

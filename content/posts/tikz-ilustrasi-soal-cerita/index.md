@@ -4,7 +4,7 @@ date: 2026-11-03T14:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Gambar samping soal cerita sering diabaikan, padahal bisa menolong atau menyesatkan. Catatan tentang membuat ilustrasi soal dengan TikZ yang jujur pada ukuran dan informasinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "soal cerita", "asesmen"]
 categories: ["Matematika", "TikZ"]
 math:
