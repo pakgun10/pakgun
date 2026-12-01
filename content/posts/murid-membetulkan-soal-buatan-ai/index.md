@@ -5,7 +5,7 @@ date: 2026-11-22T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sebuah kebiasaan baru di kelas saya: AI diminta membuat soal, lalu murid-murid yang memeriksa dan membetulkannya. Ternyata justru di situlah belajar matematikanya paling kentara."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["AI dalam Pendidikan", "Asesmen", "Berpikir Kritis"]
 categories: ["AI dalam Pendidikan"]

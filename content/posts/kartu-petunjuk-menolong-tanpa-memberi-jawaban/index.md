@@ -4,7 +4,7 @@ date: 2026-11-22T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tiga kartu kecil di meja kelompok yang mengubah cara saya menolong siswa yang macet: tanya balik, bukan kasih jawaban."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["scaffolding", "pembelajaran aktif", "asesmen formatif"]
 categories: ["Pembelajaran Matematika"]
 math:

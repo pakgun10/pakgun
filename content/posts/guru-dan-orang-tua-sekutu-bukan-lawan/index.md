@@ -5,7 +5,7 @@ date: 2026-11-22T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya menulis tentang hubungan guru dan orang tua — dua pihak yang sama-sama mencintai anak yang sama, tetapi sering kali justru saling curiga."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Orang Tua", "Refleksi Guru"]
 categories: ["Refleksi"]

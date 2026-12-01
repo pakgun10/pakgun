@@ -4,7 +4,7 @@ date: 2026-11-30T19:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Papan perkalian 10x10 bukan sekadar tabel hafalan. Digambar dengan TikZ, sel hasil ganjil diarsir dan pola simetrinya langsung terlihat."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "perkalian", "pola bilangan", "media pembelajaran"]
 categories: ["Matematika"]
 math:

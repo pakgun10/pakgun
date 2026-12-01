@@ -5,7 +5,7 @@ date: 2026-11-21T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya menulis jujur soal lelah mengajar — lelah yang tidak kelihatan di absen — dan cara-cara sederhana saya pulih agar esok masih bisa mengajar dengan tenang."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Kesehatan Guru"]
 categories: ["Refleksi"]

@@ -5,7 +5,7 @@ date: 2026-11-22T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya menulis pesan untuk guru muda yang baru mengajar — tentang hari pertama yang tidak harus sempurna, murid yang membaca sikap sebelum materi, dan keberanian bertanya pada guru senior."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Guru Muda", "Refleksi Guru"]
 categories: ["Refleksi"]

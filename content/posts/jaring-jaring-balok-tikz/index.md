@@ -4,7 +4,7 @@ date: 2026-11-22T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajar jaring-jaring balok sering berakhir dengan jaring yang tidak tertutup sempurna. Dengan TikZ, saya bisa menggambar jaring-jaring yang ukurannya benar-benar pas dan bisa dilipat di atas kertas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "balok", "bangun ruang", "jaring-jaring"]
 categories: ["Matematika", "TikZ"]
 math:

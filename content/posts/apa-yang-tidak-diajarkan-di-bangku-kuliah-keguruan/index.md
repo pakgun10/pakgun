@@ -5,7 +5,7 @@ date: 2026-11-22T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya menulis tentang hal-hal yang tidak pernah saya dapatkan di bangku kuliah keguruan — dan baru saya pelajari setelah berdiri di depan kelas sungguhan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Guru Muda"]
 categories: ["Refleksi"]

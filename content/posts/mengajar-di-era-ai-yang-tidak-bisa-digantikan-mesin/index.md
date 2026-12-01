@@ -5,7 +5,7 @@ date: 2026-11-22T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya menulis tentang pertanyaan yang sering ditanyakan kepada saya: di era AI, apa yang tetap tidak bisa digantikan mesin dari seorang guru?"
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "AI", "Refleksi Guru"]
 categories: ["Refleksi"]

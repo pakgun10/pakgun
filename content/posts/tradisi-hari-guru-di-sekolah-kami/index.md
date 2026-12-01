@@ -5,7 +5,7 @@ date: 2026-11-22T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya menulis tentang tradisi kecil di SMPN 1 Punggur — upacara yang berbeda, murid yang mengajar sehari, kartu tulis tangan, dan makan siang bersama di ruang guru."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Tradisi Sekolah", "Refleksi Guru"]
 categories: ["Refleksi"]
