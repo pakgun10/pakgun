@@ -1,0 +1,66 @@
+\documentclass[12pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{tikz}
+\usepackage{xcolor}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{bg}{HTML}{171D2B}
+\title{Posisi Awal Menara Hanoi dengan Empat Cakram}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+Gambar berikut memperlihatkan posisi awal permainan Menara Hanoi dengan empat cakram: semua cakram bertumpuk di tiang A, tiang B dan C masih kosong. Cakram terbesar (cakram 4) berada paling bawah, dan cakram terkecil (cakram 1) paling atas.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+% garis dasar di bawah tiang
+\draw[gray, line width=2pt] (-1.3,0) -- (1.3,0);
+\draw[gray, line width=2pt] (5.7,0) -- (8.3,0);
+\draw[gray, line width=2pt] (12.7,0) -- (15.3,0);
+
+% tiang
+\draw[gray, line width=3pt] (0,0) -- (0,3.2);
+\draw[gray, line width=3pt] (7,0) -- (7,3.2);
+\draw[gray, line width=3pt] (14,0) -- (14,3.2);
+
+% cakram di tiang A
+\foreach \w/\h/\op in {2.4/0/1, 1.8/0.45/0.75, 1.2/0.9/0.55, 0.6/1.35/0.35}{
+  \fill[aksen, opacity=\op, rounded corners=2pt] (-\w/2, \h) rectangle (\w/2, \h+0.4);
+}
+
+% label tiang
+\node at (0,-0.5) {\textbf{A}};
+\node at (7,-0.5) {\textbf{B}};
+\node at (14,-0.5) {\textbf{C}};
+
+% label cakram di sisi kiri tiang A
+\node[anchor=east, font=\small] at (-1.62, 0.2) {cakram 4};
+\node[anchor=east, font=\small] at (-1.62, 0.65) {cakram 3};
+\node[anchor=east, font=\small] at (-1.62, 1.1) {cakram 2};
+\node[anchor=east, font=\small] at (-1.62, 1.55) {cakram 1};
+\end{tikzpicture}
+\end{center}
+
+Kode TikZ yang menghasilkan gambar di atas:
+
+\begin{verbatim}
+\begin{tikzpicture}
+\draw[gray, line width=2pt] (-1.3,0) -- (1.3,0);
+\draw[gray, line width=2pt] (5.7,0) -- (8.3,0);
+\draw[gray, line width=2pt] (12.7,0) -- (15.3,0);
+\draw[gray, line width=3pt] (0,0) -- (0,3.2);
+\draw[gray, line width=3pt] (7,0) -- (7,3.2);
+\draw[gray, line width=3pt] (14,0) -- (14,3.2);
+\foreach \w/\h/\op in {2.4/0/1, 1.8/0.45/0.75,
+                       1.2/0.9/0.55, 0.6/1.35/0.35}{
+  \fill[aksen, opacity=\op, rounded corners=2pt]
+    (-\w/2, \h) rectangle (\w/2, \h+0.4);
+}
+\node at (0,-0.5) {\textbf{A}};
+\node at (7,-0.5) {\textbf{B}};
+\node at (14,-0.5) {\textbf{C}};
+\end{tikzpicture}
+\end{verbatim}
+
+Perhatikan bahwa lebar cakram disusun menurun: 2.4, 1.8, 1.2, dan 0.6 satuan. Selisihnya selalu 0.6, sehingga tumpukan terlihat seperti tangga yang rapi. Kalau Bapak/Ibu ingin mengganti jumlah cakram, tinggal menambah satu baris pada daftar \texttt{\textbackslash foreach} --- misalnya cakram kelima berlebar 3.0 pada ketinggian $-0.45$ (dengan dasar digeser turun).
+\end{document}
