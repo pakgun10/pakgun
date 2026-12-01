@@ -4,7 +4,7 @@ date: 2026-11-09T08:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Notasi |x| sering dihafal tanpa makna. Cerita mengajarkan nilai mutlak sebagai jarak pada garis bilangan, dan menggambarannya dengan TikZ yang jujur pada jarak antartitik."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["TikZ", "Nilai Mutlak", "Garis Bilangan", "Bilangan Bulat", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]

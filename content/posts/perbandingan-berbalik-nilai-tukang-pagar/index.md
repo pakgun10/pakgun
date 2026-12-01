@@ -4,7 +4,7 @@ date: 2026-11-08T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Perbandingan berbalik nilai sering dihafal tanpa dipahami. Dari pekerjaan membangun pagar di depan rumah, siswa saya akhirnya menemukan sendiri kenapa semakin banyak pekerja, semakin cepat selesai."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["perbandingan berbalik nilai", "media pembelajaran", "matematika SMP"]
 categories: ["Pembelajaran Matematika"]
 math:

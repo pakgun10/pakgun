@@ -4,7 +4,7 @@ date: 2026-11-09T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tabung yang saya gambar di papan tulis selalu terlihat miring: elips atas dan bawah tidak sejajar, dan siswa bingung mana alas mana tutup. Di tulisan ini saya menggambar tabung dengan TikZ — dua elips, dua garis tegak, dan satu garis tinggi — supaya gambarnya rapi sebelum soal volumenya dibahas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["TikZ", "Tabung", "Bangun Ruang", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]

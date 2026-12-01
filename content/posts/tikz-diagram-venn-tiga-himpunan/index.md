@@ -4,7 +4,7 @@ date: 2026-11-09T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dua lingkaran hanya memberi empat daerah, padahal survei tiga ekstrakurikuler butuh tujuh. Di tulisan ini saya menggambar diagram Venn tiga himpunan dengan TikZ — tiga lingkaran yang pusatnya membentuk segitiga, irisan bertingkat, dan angka yang jatuh di daerah yang benar."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["TikZ", "Himpunan", "Diagram Venn", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]

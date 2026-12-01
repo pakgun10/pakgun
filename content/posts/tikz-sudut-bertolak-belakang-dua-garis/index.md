@@ -4,7 +4,7 @@ date: 2026-11-09T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dua garis berpotongan membentuk empat sudut, tetapi hanya ada dua ukuran: yang berhadapan sama besar. Di tulisan ini saya menggambarnya dengan TikZ — dua garis, empat label, dan tanda busur yang membuat pasangan sudutnya langsung terlihat."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["TikZ", "Garis dan Sudut", "Sudut Bertolak Belakang", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]

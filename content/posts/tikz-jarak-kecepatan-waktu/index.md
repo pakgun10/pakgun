@@ -4,7 +4,7 @@ date: 2026-11-08T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Grafik jarak-waktu sering digambar asal-asalan di lembar soal. Cerita bagaimana saya memperbaikinya dengan TikZ dan menemukan bahwa gradien garis itu sebenarnya kecepatan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "latex", "gerak-lurus", "grafik"]
 categories: ["Matematika"]
 math:
