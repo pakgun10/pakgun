@@ -5,7 +5,7 @@ date: 2026-11-03T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Gradien sering diajarkan langsung sebagai rumus m sama dengan selisih y per selisih x, padahal satu anak tangga di sekolah sudah cukup untuk membuat murid merasakan sendiri apa artinya curam."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Gradien", "Kelas VIII", "Ide Mengajar"]
 categories: ["Matematika"]

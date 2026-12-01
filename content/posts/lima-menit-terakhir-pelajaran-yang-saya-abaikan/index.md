@@ -5,7 +5,7 @@ date: 2026-11-04T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Selama bertahun-tahun saya menganggap lima menit terakhir pelajaran sebagai sisa waktu, sampai saya menyadari bahwa justru di menit-menit itulah murid memutuskan apa yang akan mereka ingat dari pelajaran hari itu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

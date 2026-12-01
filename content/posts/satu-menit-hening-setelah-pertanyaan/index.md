@@ -5,7 +5,7 @@ date: 2026-11-04T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Saya mengajukan satu pertanyaan sederhana tentang pecahan, lalu kelas mendadak hening — dan dari hening yang terasa sangat lama itu saya belajar bahwa diam murid belum tentu berarti mereka tidak berpikir."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

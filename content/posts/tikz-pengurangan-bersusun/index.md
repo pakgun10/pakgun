@@ -4,7 +4,7 @@ date: 2026-11-03T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Langkah meminjam pada pengurangan bersusun sering hilang di kepala siswa. Catatan kelas tentang memindahkan langkah itu ke kertas dengan TikZ, dari pengurangan satu kolom sampai dua kolom yang butuh pinjaman."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Pengurangan Bersusun", "Bilangan", "Operasi Hitung", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 math:

@@ -4,7 +4,7 @@ date: 2026-11-03T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Balok terlihat sederhana, tapi menggambarnya jujur di TikZ menuntut keputusan soal rusuk tersembunyi, titik belakang, dan sisi mana yang boleh terlihat."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "geometri", "bangun ruang"]
 categories: ["Matematika"]
 math:

@@ -5,7 +5,7 @@ date: 2026-11-04T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Seorang murid di kelas saya menghapus jawabannya berkali-kali sampai kertasnya nyaris sobek — dan dari bunyi penghapus itu saya belajar bahwa yang ia takuti bukan soal yang sulit, melainkan jejak salah yang terlihat."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

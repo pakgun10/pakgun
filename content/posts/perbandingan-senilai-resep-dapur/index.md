@@ -4,7 +4,7 @@ date: 2026-11-04T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Perbandingan senilai sering diajarkan lewat rumus proporsi. Saya mencoba jalan lain: membawa resep nasi uduk ke kelas dan meminta siswa menghitung sendiri untuk separuh porsi."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["perbandingan senilai", "proporsi", "matematika kontekstual", "SMP"]
 categories: ["Pembelajaran Matematika"]
 math:

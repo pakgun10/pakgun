@@ -5,7 +5,7 @@ date: 2026-11-04T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Rencana mengajar yang sama persis saya bawakan ke dua kelas pada hari yang sama — di kelas pertama ia berjalan mulus, di kelas kedua ia tersendat — dan dari situlah saya belajar bahwa mengajar bukan memutar ulang rekaman, melainkan membaca ruangan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

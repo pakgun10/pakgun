@@ -5,7 +5,7 @@ date: 2026-11-04T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Penjelasan saya tentang skala sudah rapi di papan tulis, tetapi kelas baru benar-benar paham ketika seorang murid menjelaskannya dengan bahasanya sendiri — dan hari itu saya belajar memberi ruang, bukan sekadar memberi jawaban."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

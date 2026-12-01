@@ -5,7 +5,7 @@ date: 2026-12-01T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Rotasi sering dihafal sebagai 'perputaran' tetapi gagal dipraktikkan karena pusat dan arahnya tertinggal: di tulisan ini saya membagikan cara mengajarkannya dari jarum jam dinding dan pintu kelas, lengkap dengan aturan bayangan, contoh hitung, dan dua kesalahan yang paling sering muncul."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Rotasi", "Transformasi", "Kelas IX", "Ide Mengajar"]
 categories: ["Matematika"]
