@@ -5,7 +5,7 @@ date: 2026-11-18T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Seorang murid menyelesaikan soal sistem persamaan dengan cara coba-coba yang masuk akal, bukan eliminasi seperti yang saya ajarkan. Saya hampir menyalahkannya — padahal jawabannya benar dan penalarannya sah."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 

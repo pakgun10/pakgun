@@ -5,7 +5,7 @@ date: 2026-11-17T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pecahan, desimal, dan persen saya ajarkan sebagai tiga wajah dari satu bilangan yang sama — dari sepotong kue, sampai murid bisa mengurutkan 35%, 3/8, dan 0,4 tanpa ragu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Pecahan", "Desimal", "Persen", "Kelas VII", "Ide Mengajar"]
 categories: ["Matematika"]

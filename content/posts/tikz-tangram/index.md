@@ -5,7 +5,7 @@ date: 2026-11-17T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tangram klasik ternyata salah satu bahan terbaik untuk mengajarkan kesebangunan dan luas. Ini catatan saya menggambar tujuh potongannya dengan TikZ, lengkap dengan koordinat yang bisa dipertanggungjawabkan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Geometri", "Kesebangunan"]
 categories: ["Matematika"]
 math:

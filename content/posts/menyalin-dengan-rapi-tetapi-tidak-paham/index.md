@@ -5,7 +5,7 @@ date: 2026-11-18T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Buku catatannya paling rapi di kelas — tulisan tegak, rumus lengkap, gambar digambar dengan penggaris — tetapi ketika soal diubah sedikit angkanya, jawabannya kosong, dan dari situlah saya belajar bahwa menyalin bukanlah memahami."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 

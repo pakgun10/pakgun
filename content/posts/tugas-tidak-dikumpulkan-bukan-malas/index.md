@@ -5,7 +5,7 @@ date: 2026-11-18T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Setiap minggu ada satu nama yang selalu kosong di daftar pengumpul tugas saya. Selama ini saya mengira ia malas, sampai lima menit percakapan di luar kelas mengubah cara saya membaca kolom kosong itu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

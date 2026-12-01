@@ -5,7 +5,7 @@ date: 2026-11-18T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Seorang murid bertanya buat apa belajar Teorema Pythagoras kalau di pasar tidak ada yang menghitung sisi miring — dan pertanyaan itu terus saya bawa pulang, karena jawaban yang jujur ternyata lebih didengar daripada jawaban yang hafalan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 

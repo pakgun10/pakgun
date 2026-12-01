@@ -4,7 +4,7 @@ date: 2026-11-18T13:51:47+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pola bilangan persegi sering diajarkan sebagai daftar angka yang dihafal. Dengan TikZ, lapisan-lapisan ganjil yang menyusun kuadrat bisa digambar apa adanya, dan pola 1+3+5+7 berhenti jadi hafalan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "pola-bilangan", "aljabar", "barisan"]
 categories: ["Matematika"]
 math:

@@ -5,7 +5,7 @@ date: 2026-11-18T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Silabus saya selesai tepat waktu, tetapi satu pertanyaan murid setelah kelas membuktikan bab itu belum selesai dipelajari — dan sejak hari itu saya belajar membedakan selesai diajarkan dengan selesai dipahami."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 

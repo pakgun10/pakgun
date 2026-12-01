@@ -5,7 +5,7 @@ date: 2026-11-18T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Saya pernah menyusun rencana mengajar yang begitu padat sampai papan tulis penuh dan bel berbunyi sebelum soal terakhir tersentuh. Hari itu saya belajar bahwa rencana yang baik bukan yang paling penuh, melainkan yang menyisakan ruang."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

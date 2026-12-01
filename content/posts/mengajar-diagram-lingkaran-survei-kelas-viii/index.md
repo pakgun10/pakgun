@@ -5,7 +5,7 @@ date: 2026-11-17T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Diagram lingkaran saya ajarkan dari survei cara berangkat ke sekolah di kelas sendiri — sampai murid menghitung sendiri bahwa 16 dari 40 murid berarti sektor 144°."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Diagram Lingkaran", "Statistika", "Kelas VIII", "Ide Mengajar"]
 categories: ["Matematika"]
