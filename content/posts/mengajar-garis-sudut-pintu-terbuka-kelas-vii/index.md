@@ -5,7 +5,7 @@ date: 2026-11-10T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Materi garis dan sudut saya mulai bukan dari definisi di papan tulis, melainkan dari pintu kelas yang terbuka setengah — dan dari situlah murid menemukan sendiri nama sudut, garis sejajar, dan sudut bertolak belakang."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Garis dan Sudut", "Kelas VII", "Ide Mengajar"]
 categories: ["Matematika"]

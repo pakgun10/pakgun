@@ -4,7 +4,7 @@ date: 2026-11-11T12:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sebuah cerita dari ruang guru tentang murid kelas 9 yang tidak bisa menjawab sembilan dibagi dua — dan bagaimana dua puluh satu guru yang mengiyakan sepakat menjadikannya tantangan bersama."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi", "Pembelajaran Matematika", "Numerasi"]
 categories: ["Pembelajaran Matematika"]
 math:

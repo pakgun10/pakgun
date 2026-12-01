@@ -4,7 +4,7 @@ date: 2026-11-11T14:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pembagian bersusun sering gagal bukan karena siswa tidak bisa membagi, tapi karena langkahnya tidak terlihat. Catatan cara saya menggambar porogapit dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "pembagian bersusun", "media pembelajaran"]
 categories: ["Matematika"]
 math:

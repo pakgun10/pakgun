@@ -4,7 +4,7 @@ date: 2026-11-10T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menulis umpan balik individual untuk 32 siswa itu melelahkan. Cerita saya mengajak AI membantu menyusun draf komentar yang kemudian saya sunting satu per satu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["umpan balik", "asesmen formatif", "AI", "penilaian"]
 categories:
   - AI dalam Pendidikan

@@ -4,7 +4,7 @@ date: 2026-11-10T19:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Membandingkan dua kelas dalam satu grafik itu mudah salah baca. Catatan saya menggambar diagram batang berganda dengan TikZ, dan kenapa pasangan batang yang sejajar itu penting."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "statistika", "diagram batang", "bahan ajar"]
 categories: ["Matematika"]
 math:

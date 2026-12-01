@@ -4,7 +4,7 @@ date: 2026-11-11T09:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pecahan, desimal, dan persen sering diajarkan sebagai tiga bab yang terpisah. Dengan satu gambar TikZ, siswa bisa melihat bahwa ketiganya hanya wajah berbeda dari bilangan yang sama."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "pecahan", "desimal", "persen", "reprentasi-bilangan"]
 categories: ["Matematika", "TikZ"]
 math:

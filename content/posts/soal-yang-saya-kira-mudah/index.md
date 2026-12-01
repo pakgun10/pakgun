@@ -5,7 +5,7 @@ date: 2026-11-11T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Satu soal pemanasan yang saya anggap terlalu mudah untuk dijelaskan ternyata dijawab salah oleh lebih dari separuh kelas — dan sejak hari itu saya berhenti menilai sulit-mudahnya soal dari meja guru."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 

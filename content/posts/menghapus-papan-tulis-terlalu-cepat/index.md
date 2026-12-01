@@ -5,7 +5,7 @@ date: 2026-11-11T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Satu kalimat murid — 'Pak, belum selesai nyalin' — membuat saya sadar bahwa papan tulis bukan milik saya sendiri, dan kecepatan menghapus saya bukan kecepatan mencatat mereka."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

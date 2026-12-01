@@ -5,7 +5,7 @@ date: 2026-11-11T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Rapat selesai setengah jam lebih lambat, dan kelas saya menunggu — hari itu saya diingatkan bahwa rapat terpenting seorang guru justru berlangsung di dalam kelas, bukan di ruang rapat."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

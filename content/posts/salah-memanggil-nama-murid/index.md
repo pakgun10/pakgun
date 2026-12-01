@@ -5,7 +5,7 @@ date: 2026-11-11T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Saya memanggil seorang murid dengan nama temannya, dan koreksi pelannya hari itu membuat saya sadar: nama adalah pengakuan paling kecil bahwa seorang anak sungguh dilihat di kelas saya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---
