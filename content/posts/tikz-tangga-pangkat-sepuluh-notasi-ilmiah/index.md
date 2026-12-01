@@ -4,7 +4,7 @@ date: 2026-11-02T20:45:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Notasi ilmiah sering diajarkan sebagai aturan pindah koma. Dengan gambar tangga pangkat sepuluh buatan TikZ, murid bisa melihat bahwa satu pangkat memang satu lompatan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Notasi Ilmiah", "Bilangan"]
 categories: ["Matematika", "TikZ"]
 math:

@@ -4,7 +4,7 @@ date: 2026-11-02T16:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Saling lepas, bersinggungan luar, berpotongan, bersinggungan dalam — empat kedudukan dua lingkaran yang selalu saya gambar dengan jarak yang jujur di TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Geometri", "Lingkaran", "Media Ajar"]
 categories: ["Matematika"]
 math:

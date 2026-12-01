@@ -4,7 +4,7 @@ date: 2026-11-02T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajarkan konstruksi segitiga dengan jangka ternyata punya masalah yang sama dengan menggambarnya di TikZ: siswa harus percaya bahwa lingkaran bantu itu punya makna. Tulisan ini merangkai keduanya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Konstruksi Geometri"]
 categories: ["Matematika"]
 math:

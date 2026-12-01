@@ -4,7 +4,7 @@ date: 2026-11-02T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ketika puncak sudut pindah ke luar lingkaran, rumus sudut keliling tidak lagi berlaku. Catatan kelas tentang sudut antara dua sekanten, selisih busurnya, dan gambar TikZ yang jujur."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Lingkaran", "Sudut", "Geometri", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 math:

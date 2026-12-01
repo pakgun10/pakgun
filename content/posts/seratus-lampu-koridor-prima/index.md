@@ -4,7 +4,7 @@ date: 2026-11-30T18:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sebuah teka-teki lama tentang seratus lampu yang ditekan berulang-ulang ternyata menjadi cara terbaik untuk membuat siswa menemukan sendiri peran bilangan kuadrat dan faktorisasi prima. Catatan dari kelas VII."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["bilangan prima", "faktorisasi", "pola bilangan", "pembelajaran aktif", "Kelas VII"]
 categories: ["Pembelajaran Matematika"]
 math:

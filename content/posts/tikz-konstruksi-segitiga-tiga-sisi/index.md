@@ -5,7 +5,7 @@ date: 2026-11-02T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Segitiga yang digambar kira-kira jarang punya sisi sesuai ukuran; dengan dua busur jangka dari ujung alasnya, titik sudut ketiga ditemukan, bukan ditebak — dan TikZ menggambar langkah itu persis seperti di atas kertas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Segitiga", "Konstruksi", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 math:

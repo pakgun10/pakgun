@@ -4,7 +4,7 @@ date: 2026-11-02T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Metode anak tangga untuk FPB dan KPK sering diajarkan dengan tulisan tangan yang rawan miring dan salah tempat. Dengan TikZ, tangganya bisa digambar rapi — dan ketika siswa menyalinnya, letak setiap faktor tetap jujur."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "FPB", "KPK"]
 categories: ["Matematika"]
 math:

@@ -5,7 +5,7 @@ date: 2026-11-02T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dari satu titik di luar garis, garis tegak lurus bisa ditemukan tanpa mengukur sudut sama sekali: satu busur dari titik itu memotong garis di dua tempat, lalu dua busur dari kedua tempat itu bertemu di titik yang menentukan garisnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Garis Tegak Lurus", "Konstruksi", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 math:

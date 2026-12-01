@@ -5,7 +5,7 @@ date: 2026-11-02T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Membagi sudut menjadi dua sama besar tidak harus dengan mengukur lalu menghitung: dua busur jangka yang berpotongan sudah cukup menemukan garis baginya, dan TikZ bisa menggambar setiap langkah itu persis seperti di atas kertas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Sudut", "Konstruksi", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 math:

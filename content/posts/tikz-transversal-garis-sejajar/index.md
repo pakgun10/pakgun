@@ -4,7 +4,7 @@ date: 2026-11-02T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajari pasangan sudut sehadap, bersudut berhadapan, dan sepihak jadi jauh lebih jelas ketika gambarannya konsisten. Catatan tentang TikZ untuk dua garis sejajar yang dipotong transversal."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "geometri", "media ajar"]
 categories: ["Matematika"]
 math:
