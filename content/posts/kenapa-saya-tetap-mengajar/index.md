@@ -5,7 +5,7 @@ date: 2026-11-21T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya menjawab pertanyaan yang sering saya dengar: setelah lebih dari dua puluh tahun, kenapa saya tetap berdiri di depan kelas?"
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Tetap Mengajar"]
 categories: ["Refleksi"]

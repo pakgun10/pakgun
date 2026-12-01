@@ -4,7 +4,7 @@ date: 2026-11-21T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Banyak siswa menggambar tinggi segitiga miring ke mana-mana. Dengan TikZ, garis tinggi yang tegak lurus alas bisa dibuat jujur dan terlihat sifatnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "geometri", "segitiga", "tinggi segitiga"]
 categories: ["Matematika"]
 math:

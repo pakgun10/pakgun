@@ -4,7 +4,7 @@ date: 2026-11-21T16:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menentukan garis potong dua bidang pada balok ternyata bukan soal menggambar, tapi soal berpikir. TikZ membantu saya memperlihatkan proses berpikirnya, bukan hanya hasil akhirnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "geometri ruang", "bangun ruang", "bidang"]
 categories: ["Matematika"]
 math:

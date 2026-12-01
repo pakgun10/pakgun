@@ -4,7 +4,7 @@ date: 2026-11-21T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Peta konsep sering berantakan karena digambar pakai rasa. Dengan TikZ, posisi node, cabang, dan anak panah hubungan bisa diatur sejajar dan bisa dipertanggungjawabkan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "peta konsep", "bahan ajar"]
 categories: ["Matematika"]
 math:

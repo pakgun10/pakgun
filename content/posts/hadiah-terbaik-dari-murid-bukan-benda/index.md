@@ -5,7 +5,7 @@ date: 2026-11-21T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya menulis tentang hadiah-hadiah kecil dari murid yang tidak bisa dibungkus: keberanian, catatan kecil di ujung semester, dan murid yang mengajari temannya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Hadiah dari Murid"]
 categories: ["Refleksi"]

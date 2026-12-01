@@ -5,7 +5,7 @@ date: 2026-11-20T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan bangun datar untuk kelas VII: luas segitiga, jajar genjang, dan trapesium — empat soal dengan pembahasan langkah demi langkah plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Bangun Datar", "Kelas VII", "Latihan Soal"]
 categories: ["Matematika"]

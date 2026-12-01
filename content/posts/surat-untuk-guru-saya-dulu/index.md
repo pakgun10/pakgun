@@ -5,7 +5,7 @@ date: 2026-11-21T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya menulis surat yang tidak pernah sempat saya kirim — untuk guru matematika saya waktu SMP, yang mengajari saya bahwa mengajar dimulai dari menunggu jawaban murid."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Surat"]
 categories: ["Refleksi"]

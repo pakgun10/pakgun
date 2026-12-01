@@ -5,7 +5,7 @@ date: 2026-11-21T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menjelang Hari Guru Nasional 2026, saya teringat guru kelas satu saya: orang pertama di luar keluarga yang percaya bahwa anak pemalu seperti saya bisa."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Hari Guru", "Refleksi Guru", "Guru Pertama"]
 categories: ["Refleksi"]

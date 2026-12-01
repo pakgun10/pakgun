@@ -5,7 +5,7 @@ date: 2026-11-20T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan bangun ruang sisi lengkung untuk kelas IX: volume dan luas permukaan kerucut serta bola — empat soal dengan pembahasan langkah demi langkah plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Bangun Ruang Sisi Lengkung", "Kelas IX", "Latihan Soal"]
 categories: ["Matematika"]
