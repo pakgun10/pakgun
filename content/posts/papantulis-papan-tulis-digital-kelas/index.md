@@ -5,7 +5,7 @@ date: 2026-11-03T08:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "PapanTulis adalah papan tulis digital di board.pakgun.web.id: bisa ditulis pakai jari, mouse, atau stylus di PID, laptop, tablet, dan HP, dengan halaman dan sesi bernama, bisa dipakai tanpa login, dan tersimpan di server bila sudah login."
-featuredImage: "featured-image.jpg"
+featuredImage: "featured-image.webp"
 
 tags: ["Media Pembelajaran", "Ide Mengajar", "PapanTulis"]
 categories: ["Teknologi Pendidikan"]
