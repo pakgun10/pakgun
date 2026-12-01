@@ -5,7 +5,7 @@ date: 2026-11-10T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "SPLDV terasa abstrak kalau dibuka dengan x dan y; saya memulainya dari dua struk kantin, supaya dua persamaan itu lahir dari pertanyaan yang murid sendiri ingin menjawabnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["SPLDV", "Kelas VIII", "Ide Mengajar"]
 categories: ["Matematika"]

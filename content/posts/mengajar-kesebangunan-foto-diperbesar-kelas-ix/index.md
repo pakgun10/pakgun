@@ -5,7 +5,7 @@ date: 2026-11-10T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Satu foto yang diperbesar di layar HP sudah cukup untuk menjelaskan kesebangunan: bentuknya tetap sama karena setiap sisinya membesar dengan perbandingan yang sama."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Kesebangunan", "Kelas IX", "Ide Mengajar"]
 categories: ["Matematika"]

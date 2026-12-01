@@ -5,7 +5,7 @@ date: 2026-11-10T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sinus, kosinus, dan tangen sering diajarkan sebagai tiga hafalan, padahal satu tangga yang bersandar di dinding dan bayangan tiang bendera sudah cukup untuk membuat ketiganya masuk akal."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Trigonometri", "Kelas IX", "Ide Mengajar"]
 categories: ["Matematika"]

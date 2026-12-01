@@ -4,7 +4,7 @@ date: 2026-11-10T18:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sekantong beras berdiskon 30% lalu 20% tidak berharga separuh. Bersama siswa kelas VII, kami membongkar miskonsepsi diskon bertingkat dan menggambarnya dengan TikZ agar patokan persen terlihat jelas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Persen", "Aritmetika Sosial", "TikZ"]
 categories: ["Matematika"]
 math:

@@ -4,7 +4,7 @@ date: 2026-11-09T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Bangun ruang di kertas sering terlihat datar. Catatan kecil saya mengajak TikZ menggambar perspektif, supaya balok dan rumah di lembar soal benar-benar terlihat punya ruang."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "geometri", "bangun ruang", "latex"]
 categories: ["Matematika"]
 

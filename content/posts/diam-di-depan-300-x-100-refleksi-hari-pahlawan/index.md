@@ -5,7 +5,7 @@ date: 2026-11-10T18:40:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sehabis upacara Hari Pahlawan, kelas VII saya ajak menghitung untung gorengan di kantin: modal Rp700, jual Rp1.000, seratus gorengan. Di depan 300 × 100, kelas mendadak sunyi — lalu satu suara lirih berkata, 'Tiga ribu… Pak?'"
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Guru Matematika", "Kelas", "Hari Pahlawan", "Aritmetika Sosial"]
 categories: ["Refleksi"]
 ---

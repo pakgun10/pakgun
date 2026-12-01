@@ -4,7 +4,7 @@ date: 2026-11-09T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Perpanjang satu sisi segitiga dan lahirlah sudut baru di luarnya: sudut luar sama dengan jumlah dua sudut dalam yang tidak bersisian. Di tulisan ini saya menggambarnya dengan TikZ — segitiga 50, 60, dan 70 derajat, plus perpanjangan putus-putus yang membuat sudut luar 110 derajat langsung terlihat."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["TikZ", "Garis dan Sudut", "Sudut Luar Segitiga", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]

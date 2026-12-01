@@ -4,7 +4,7 @@ date: 2026-11-09T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Panjang busur lingkaran ternyata sebanding dengan sudut pusatnya: seperempat lingkaran berarti seperempat keliling. Di tulisan ini saya menggambar busur 90 derajat berjari-jari 7 cm dengan TikZ — dan hasilnya 11 cm, tanpa penggaris lengkung sama sekali."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["TikZ", "Lingkaran", "Panjang Busur", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]

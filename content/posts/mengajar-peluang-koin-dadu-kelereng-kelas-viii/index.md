@@ -5,7 +5,7 @@ date: 2026-11-10T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Peluang terasa seperti tebak-tebakan kalau langsung diberi rumus; saya mulai dari permainan koin, dadu, dan kelereng, supaya rumusnya lahir dari pengalaman murid sendiri."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Peluang", "Kelas VIII", "Ide Mengajar"]
 categories: ["Matematika"]

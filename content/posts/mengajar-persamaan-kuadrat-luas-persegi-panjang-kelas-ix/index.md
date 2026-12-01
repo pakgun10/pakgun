@@ -5,7 +5,7 @@ date: 2026-11-10T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Persamaan kuadrat terasa abstrak kalau langsung dihafal rumusnya; saya mulai dari luas persegi panjang, supaya memfaktorkan terasa seperti mencari sisi."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Persamaan Kuadrat", "Kelas IX", "Ide Mengajar"]
 categories: ["Matematika"]
