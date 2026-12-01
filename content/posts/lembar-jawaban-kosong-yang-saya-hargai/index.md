@@ -5,7 +5,7 @@ date: 2026-11-15T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Di antara tiga puluh dua lembar ulangan, satu lembar hampir kosong — dan justru lembar itulah yang paling lama saya pikirkan, karena kejujuran di dalamnya lebih berharga daripada nilai sempurna yang tidak jujur."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kejujuran", "Ulangan"]
 categories: ["Refleksi"]
 ---
