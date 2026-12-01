@@ -5,7 +5,7 @@ date: 2026-12-02T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Selama bertahun-tahun saya mengoreksi dengan pulpen merah dan mengira makin banyak coretan makin teliti saya — sampai seorang murid mengajari saya bahwa yang dilihat murid dari tinta merah bukan ketelitian, melainkan vonis."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Asesmen", "Umpan Balik"]
 categories: ["Refleksi"]
 

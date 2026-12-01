@@ -4,7 +4,7 @@ date: 2026-10-31T15:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sumbu simetri sering diajarkan dengan gambar yang asal ditarik garis putus-putus di tengah bangun. Dengan TikZ, garis lipatan itu bisa digambar persis di tempatnya — dan ketelitian itu justru yang mengajarkan konsepnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Simetri"]
 categories: ["Matematika"]
 math:

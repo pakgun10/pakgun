@@ -4,7 +4,7 @@ date: 2026-10-31T19:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Cara saya menggambar perhitungan bersusun dengan TikZ supaya proses menyimpan (carrying) dan pinjam terlihat jujur di lembar soal dan media kelas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "operasi hitung", "sekolah dasar"]
 categories:
   - Matematika

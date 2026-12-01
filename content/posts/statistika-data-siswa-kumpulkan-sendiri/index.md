@@ -4,7 +4,7 @@ date: 2026-12-01T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajar statistika SMP dari data yang siswa ambil sendiri di sekolah — dari jadwal antre kantin sampai tinggi gelas minuman. Cerita pengalaman kelas Pak Gunanto."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags:
   - statistika
   - pembelajaran kontekstual

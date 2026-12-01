@@ -5,7 +5,7 @@ date: 2026-12-02T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Setiap kali saya mengumumkan kerja kelompok, selalu ada satu murid yang tersisa sendirian — dan butuh waktu lama sebelum saya sadar bahwa yang perlu diubah bukan anaknya, melainkan cara saya membentuk kelompok."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kerja Kelompok", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

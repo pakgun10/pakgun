@@ -4,7 +4,7 @@ date: 2026-10-31T16:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pangkat dua dan pangkat tiga pada satuan bukan hiasan. Cerita pendek tentang bagaimana saya akhirnya mengajarkan cm, cm kuadrat, dan cm kubik sebagai tiga hal yang benar-benar berbeda."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Satuan", "Miskonsepsi", "Pengukuran"]
 categories: ["Pembelajaran Matematika"]
 math:

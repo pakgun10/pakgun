@@ -4,7 +4,7 @@ date: 2026-11-01T10:16:26+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Garis bilangan, titik terbuka, dan arah arsiran: bagaimana TikZ memaksa saya jujur soal arah penyelesaian pertidaksamaan linear satu variabel."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Pertidaksamaan", "Garis Bilangan"]
 categories: ["Matematika", "TikZ"]
 math:

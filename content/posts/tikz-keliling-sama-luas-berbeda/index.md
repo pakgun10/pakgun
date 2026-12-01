@@ -4,7 +4,7 @@ date: 2026-11-01T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Soal pagar 24 meter yang saya kira selesai dalam lima menit ternyata menyembunyikan sebuah puncak: keenam kebun berkeliling sama yang digambar TikZ, dan parabola yang menjelaskan kenapa persegi selalu menang."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Keliling", "Luas", "Persegi Panjang", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 math:

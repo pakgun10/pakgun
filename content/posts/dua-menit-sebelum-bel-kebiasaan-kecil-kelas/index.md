@@ -5,7 +5,7 @@ date: 2026-11-01T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dua menit sebelum bel berbunyi saya berhenti memberi perintah dan hanya menulis satu pertanyaan di papan tulis, dan kebiasaan kecil itu mengubah cara kelas saya memulai pelajaran."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kelas", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

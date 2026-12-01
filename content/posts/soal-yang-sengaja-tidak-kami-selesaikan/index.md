@@ -5,7 +5,7 @@ date: 2026-11-01T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Suatu hari saya membiarkan satu soal tetap menggantung di papan tulis sampai besok, dan justru dari soal yang tidak selesai itulah murid-murid saya pulang dengan rasa penasaran."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kelas", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---
