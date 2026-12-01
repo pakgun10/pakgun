@@ -4,7 +4,7 @@ date: 2026-11-15T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajari rotasi terhadap sumbu koordinat membuat murid bingung: titiknya yang diputar atau sumbunya? Di TikZ, sumbu pun bisa dimiringkan — dan di situlah konsepnya jadi kelihatan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "transformasi", "rotasi", "koordinat"]
 categories: ["Matematika"]
 math:

@@ -5,7 +5,7 @@ date: 2026-11-15T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Bel pulang sudah berbunyi dan kelas sudah kosong, tetapi satu murid kelas VIII masih duduk di kursinya — dan pertanyaan yang ia simpan selama satu jam pelajaran itu mengajari saya sesuatu tentang kecepatan dan ketekunan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Murid", "Inspirasi"]
 categories: ["Refleksi"]
 ---

@@ -4,7 +4,7 @@ date: 2026-11-15T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajarkan Segitiga Pascal lewat soal jalur terpendek di peta kelas, lalu menggambarnya jujur dengan TikZ agar siswa melihat dari mana setiap angka datang."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "kombinatorika", "peluang", "media pembelajaran"]
 categories: ["Matematika", "TikZ"]
 math:

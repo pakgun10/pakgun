@@ -4,7 +4,7 @@ date: 2026-11-16T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Satu diagram garis hanya bercerita tentang satu kelas. Dua garis dalam satu gambar bercerita tentang persaingan, persilangan, dan siapa yang menyalip siapa — catatan tentang menggambar diagram garis ganda dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "statistika", "diagram garis"]
 categories: ["Matematika"]
 math:

@@ -4,7 +4,7 @@ date: 2026-11-16T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ketika label kategorinya panjang, diagram batang tegak jadi sesak dan tulisannya harus dimiringkan. Catatan tentang membaringkan batangnya — dan menggambar diagram batang mendatar dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "statistika", "diagram batang"]
 categories: ["Matematika"]
 math:

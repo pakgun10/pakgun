@@ -4,7 +4,7 @@ date: 2026-11-16T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Piktogram mengubah angka menjadi gambar yang bisa dibaca sekilas. Catatan tentang menggambarnya dengan TikZ — satu ikon buku, legenda dua buku, dan trik setengah gambar untuk bilangan ganjil."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "statistika", "piktogram"]
 categories: ["Matematika"]
 math:

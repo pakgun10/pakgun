@@ -4,7 +4,7 @@ date: 2026-11-15T19:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sebuah percobaan kecil dengan jangka dan benang di kelas berakhir dengan penemuan yang mengejutkan siswa: sudut yang menghadap diameter selalu siku-siku. Di artikel ini saya mengajak Bapak/Ibu menggambar teorema Thales dengan TikZ, gambar demi gambar."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Geometri", "Lingkaran", "Sudut Keliling"]
 categories: ["Matematika"]
 math:

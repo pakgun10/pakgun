@@ -4,7 +4,7 @@ date: 2026-11-15T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pembagian pecahan adalah topik yang paling sering diajarkan hanya sebagai 'balikkan dan kalikan'. Catatan tentang menghidupkan maknanya lewat model pita dan model persegi yang digambar jujur dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "pecahan", "pembagian pecahan"]
 categories: ["Matematika"]
 math:

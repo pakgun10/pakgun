@@ -5,7 +5,7 @@ date: 2026-11-15T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Saya sudah mengajar matematika belasan tahun, tetapi sore itu seorang murid kelas VIII mengajari saya cara memotret papan tulis dengan HP — dan tiga puluh detik itu mengubah cara saya memandang siapa yang boleh mengajar di kelas saya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Teknologi", "Murid"]
 categories: ["Refleksi"]
 ---
