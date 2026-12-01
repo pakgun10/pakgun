@@ -5,7 +5,7 @@ date: 2026-11-11T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Raka biasanya paling dulu mengangkat tangan. Suatu hari ia diam sepanjang pelajaran, dan diamnya itu mengajarkan saya bahwa keberanian menjawab di kelas adalah sesuatu yang rapuh dan harus dijaga."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

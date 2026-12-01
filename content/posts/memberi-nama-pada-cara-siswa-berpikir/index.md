@@ -5,7 +5,7 @@ date: 2026-11-11T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ketika saya mulai menuliskan nama siswa di samping strategi yang mereka pakai, kelas berubah: strategi yang tadinya tersembunyi di kepala anak jadi milik bersama, dan anak yang selalu diam pun menemukan cara bicaranya sendiri."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Pembelajaran Matematika", "Strategi Siswa", "Praktik Baik"]
 categories: ["Pembelajaran Matematika"]
 ---

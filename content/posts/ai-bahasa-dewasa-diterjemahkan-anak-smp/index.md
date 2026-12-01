@@ -5,7 +5,7 @@ date: 2026-11-12T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Jawaban AI untuk soal matematika sering benar, tetapi bahasanya terlalu dewasa untuk anak SMP. Di kelas saya, tugas guru bukan sekadar menyalin jawaban itu, melainkan menerjemahkannya sampai murid bisa menjelaskannya kembali."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "AI untuk Guru", "Pembelajaran Matematika"]
 categories: ["Teknologi Pendidikan"]
 math:

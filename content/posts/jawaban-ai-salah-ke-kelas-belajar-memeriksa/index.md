@@ -5,7 +5,7 @@ date: 2026-11-12T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Suatu pagi saya membawa jawaban AI yang salah ke kelas dan meminta murid-murid saya memburunya. Yang mereka pelajari hari itu bukan sekadar rumus, melainkan cara memeriksa sebelum percaya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "AI untuk Guru", "Pembelajaran Matematika"]
 categories: ["Teknologi Pendidikan"]
 math:

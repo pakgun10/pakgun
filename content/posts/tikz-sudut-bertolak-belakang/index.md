@@ -4,7 +4,7 @@ date: 2026-11-12T09:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sudut bertolak belakang sering dihafalkan sebagai 'sudut yang sama' tanpa dibuktikan. Catatan kelas tentang cara membuat siswa melihat sendiri kenapa dua sudut yang saling berhadapan pasti sama besarnya, lengkap dengan gambar TikZ yang konsisten."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "geometri", "sudut"]
 categories: ["Matematika"]
 math:

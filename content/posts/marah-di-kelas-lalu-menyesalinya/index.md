@@ -5,7 +5,7 @@ date: 2026-11-11T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Suatu siang saya meninggikan suara di kelas VIII dan kelas itu langsung diam. Diamnya bukan hormat, melainkan takut — dan keesokan harinya saya harus belajar meminta maaf di depan murid-murid saya sendiri."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

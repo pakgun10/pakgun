@@ -5,7 +5,7 @@ date: 2026-11-12T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pertanyaan pembuka yang saya kira bagus pernah disambut hening satu kelas. Sejak itu saya meminta AI menyiapkan beberapa pemantik dari kehidupan murid, lalu saya sendiri yang memilih dan mengujinya di kelas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "AI untuk Guru", "Pembelajaran Matematika"]
 categories: ["Teknologi Pendidikan"]
 math:

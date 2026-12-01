@@ -4,7 +4,7 @@ date: 2026-11-30T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajarkan FPB lewat algoritma Euclid dan menggambar prosesnya dengan TikZ, supaya siswa melihat dari mana angka terakhir itu datang."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "FPB", "Algoritma Euclid", "Bilangan"]
 categories: ["Matematika"]
 math:

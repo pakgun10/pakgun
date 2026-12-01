@@ -4,7 +4,7 @@ date: 2026-11-11T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kebiasaan memeriksa jawaban sering dianggap bonus, padahal itu keterampilan matematika yang bisa diajarkan. Catatan kecil tentang cara saya menumbuhkannya di kelas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["verifikasi jawaban", "numerasi", "kebiasaan belajar"]
 categories: ["Pembelajaran Matematika"]
 math:

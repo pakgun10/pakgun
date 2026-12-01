@@ -5,7 +5,7 @@ date: 2026-11-12T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pesan singkat di grup kelas pernah membuat seorang orang tua mengira anaknya belum mengerjakan tugas, padahal sudah. Sejak itu saya mengubah cara menulis pengumuman: satu pesan, satu urusan, dan selalu ada apa, kapan, dan bagaimana."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "Komunikasi Guru", "Pembelajaran Matematika"]
 categories: ["Teknologi Pendidikan"]
 ---
