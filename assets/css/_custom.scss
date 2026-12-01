@@ -62,3 +62,10 @@
   width: auto;
   margin: 10px;
 }
+
+// --- Paragraf artikel rata kanan-kiri (justify), global ---
+// Berlaku untuk semua artikel: isi halaman tunggal (.single .content).
+.single .content p {
+  text-align: justify;
+  text-justify: inter-word;
+}
