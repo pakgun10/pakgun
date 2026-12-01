@@ -5,7 +5,7 @@ date: 2026-11-02T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Siswa saya sering menandai pecahan di garis bilangan dengan kira-kira. Dengan TikZ, ruas 0 sampai 1 dibagi menjadi bagian-bagian yang persis sama, sehingga letak pecahan seperti 2/3 dan 4/3 bisa ditunjuk, bukan ditebak."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Pecahan", "Garis Bilangan", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 math:

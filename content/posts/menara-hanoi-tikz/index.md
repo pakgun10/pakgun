@@ -4,7 +4,7 @@ date: 2026-11-30T16:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Permainan Menara Hanoi ternyata hampir tidak pernah muncul di buku paket, padahal melatih pola bilangan dan berpikir rekursif dengan cara yang bisa dilihat mata. Saya menggambarnya dengan TikZ supaya siswa bisa melihat posisi cakram tahap demi tahap."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "pola bilangan", "rekursi", "media pembelajaran"]
 categories: ["Matematika"]
 

@@ -4,7 +4,7 @@ date: 2026-11-01T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kardus soal-soal lama berubah menjadi bank soal digital yang bisa dicari. Cerita bagaimana saya memanfaatkan AI untuk mengetik ulang belasan tahun arsip soal, dan batas-batas yang harus saya jaga."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["AI", "bank soal", "asesmen", "digitalisasi"]
 categories: ["AI dalam Pendidikan"]
 math:

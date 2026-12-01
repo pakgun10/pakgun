@@ -5,7 +5,7 @@ date: 2026-11-02T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Siswa saya hafal bahwa dua kali lipat barang berarti dua kali lipat harga, tetapi grafiknya berantakan: titik tidak segaris dan garisnya mulai dari entah mana. Dengan TikZ, skala sumbu dibuat eksplisit sehingga grafik perbandingan senilai tampil sebagai satu garis lurus yang lewat titik asal."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Perbandingan Senilai", "Grafik", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 math:

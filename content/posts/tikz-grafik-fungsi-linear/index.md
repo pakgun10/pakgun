@@ -4,7 +4,7 @@ date: 2026-11-01T16:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dari dua titik potong sumbu sampai tangga gradien: cara saya menggambar grafik fungsi linear dengan TikZ supaya setiap penampakan di lembar soal bisa dihitung ulang oleh siswa."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ","LaTeX","Fungsi Linear","Media Pembelajaran"]
 categories: ["Matematika"]
 math:

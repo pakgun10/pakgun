@@ -4,7 +4,7 @@ date: 2026-11-02T01:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kenapa seorang guru matematika perlu punya blog sendiri, dan apa saja yang saya pelajari dari membangunnya dari nol sampai punya alamat sendiri."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["blog", "refleksi", "teknologi pendidikan"]
 categories: ["Teknologi Pendidikan"]
 math:

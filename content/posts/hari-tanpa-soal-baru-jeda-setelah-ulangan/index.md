@@ -5,7 +5,7 @@ date: 2026-11-01T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sehari setelah ulangan, saya sengaja tidak memberi soal baru sama sekali, dan dari jeda itu saya justru mendengar hal-hal yang tidak pernah ditunjukkan oleh nilai."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kelas", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

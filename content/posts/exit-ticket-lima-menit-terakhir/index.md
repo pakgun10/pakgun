@@ -4,7 +4,7 @@ date: 2026-11-01T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tiga pertanyaan di kertas separuh, ditulis lima menit sebelum bel, ternyata memberi saya lebih banyak kabar tentang kelas saya daripada sekumpulan ulangan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Asesmen", "Exit Ticket", "Umpan Balik", "Pembelajaran Matematika"]
 categories: ["Pembelajaran Matematika"]
 ---

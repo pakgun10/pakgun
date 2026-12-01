@@ -5,7 +5,7 @@ date: 2026-12-01T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Bentuk akar sering dihafal sebagai rumus tanpa makna: di tulisan ini saya membagikan cara mengajarkannya dari ubin persegi di lantai kelas — menyederhanakan, menjumlahkan, dan dua kesalahan yang paling sering muncul."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Bentuk Akar", "Bilangan", "Kelas IX", "Ide Mengajar"]
 categories: ["Matematika"]

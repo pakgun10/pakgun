@@ -4,7 +4,7 @@ date: 2026-11-01T19:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajari siswa menggambar garis bagi sudut dengan jangka, lalu mempertanggungjawabkannya lagi dengan TikZ — dua konstruksi yang saling menguatkan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Konstruksi", "Geometri"]
 categories: ["Matematika"]
 math:
