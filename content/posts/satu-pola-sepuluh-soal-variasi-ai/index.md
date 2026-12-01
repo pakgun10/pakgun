@@ -5,7 +5,7 @@ date: 2026-11-19T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Latihan yang soalnya sama persis setiap hari melatih hafalan jawaban, bukan cara mengerjakan — saya memakai AI untuk menggandakan satu soal menjadi sepuluh variasi yang polanya sama tetapi angkanya berbeda."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "AI untuk Guru", "Latihan Soal"]
 categories: ["Teknologi Pendidikan"]
 

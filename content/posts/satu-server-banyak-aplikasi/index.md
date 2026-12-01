@@ -4,7 +4,7 @@ date: 2026-11-19T09:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Di balik tumpukan aplikasi GezyTech ada satu VPS kecil di Jakarta yang bekerja diam-diam. Catatan guru tentang cara satu mesin kecil menampung kuis, CBT, multivote, slide, dan blog sekaligus."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["GezyTech", "VPS", "Nginx", "guru-developer"]
 categories: ["Teknologi Pendidikan"]
 math:

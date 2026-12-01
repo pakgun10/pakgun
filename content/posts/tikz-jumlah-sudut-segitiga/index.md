@@ -4,7 +4,7 @@ date: 2026-11-19T13:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajari siswa membuktikan jumlah sudut dalam segitiga dengan memotong sudut dan menggabungkan mereka di satu titik, lalu menggambarnya dengan TikZ agar busurnya jujur pada besarannya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "geometri", "sudut", "media pembelajaran"]
 categories: ["Matematika"]
 math:

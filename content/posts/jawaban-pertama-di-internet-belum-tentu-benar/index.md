@@ -5,7 +5,7 @@ date: 2026-11-19T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Seorang murid datang membawa jawaban dari internet yang salah tetapi diyakini benar — dan sejak hari itu saya mengajarkan tiga pemeriksaan sederhana sebelum jawaban apa pun diterima."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "Literasi Digital", "Pembelajaran Matematika"]
 categories: ["Teknologi Pendidikan"]
 

@@ -4,7 +4,7 @@ date: 2026-11-19T19:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Memotong tiga sudut segitiga dari kertas dan menyusunnya menjadi garis lurus di layar — cara lama yang saya ulang dengan TikZ supaya buktinya bisa dipertanggungjawabkan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Geometri"]
 categories: ["Matematika"]
 math:

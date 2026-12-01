@@ -5,7 +5,7 @@ date: 2026-11-19T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pekerjaan rumah yang jawabannya bisa disalin dari AI dalam tiga puluh detik bukan lagi mengukur belajar — tiga perubahan kecil membuat PR saya kembali memaksa murid berpikir."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "AI untuk Guru", "Pekerjaan Rumah"]
 categories: ["Teknologi Pendidikan"]
 ---

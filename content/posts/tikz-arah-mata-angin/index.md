@@ -4,7 +4,7 @@ date: 2026-11-19T05:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Denah sekolah di buku paket selalu menyertakan kompas, tapi kompasnya sendiri jarang dijelaskan. Catatan kecil tentang menggambar rosa angin delapan arah dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Geometri", "Skala", "Denah"]
 categories: ["Matematika", "TikZ"]
 math: 

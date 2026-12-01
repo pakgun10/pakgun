@@ -5,7 +5,7 @@ date: 2026-11-19T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tidak semua aplikasi yang saya pasang di kelas bertahan — tiga aplikasi saya berhentikan karena justru memperlambat pelajaran, dan tiga pertanyaan sederhana kini menjadi saringan saya sebelum memakai teknologi apa pun."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "AI untuk Guru", "Evaluasi Teknologi"]
 categories: ["Teknologi Pendidikan"]
 ---

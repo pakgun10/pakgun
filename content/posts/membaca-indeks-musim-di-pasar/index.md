@@ -5,7 +5,7 @@ date: 2026-11-19T16:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dari harga cabai di pasar Punggur ke indeks musim: bagaimana saya mengajarkan rata-rata bergerak agar siswa paham bahwa satu angka bisa menceritakan tren, bukan sekadar harga hari ini."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Statistika", "Rata-rata Bergerak", "Kelas VIII"]
 categories: ["Pembelajaran Matematika"]
