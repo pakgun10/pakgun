@@ -4,7 +4,7 @@ date: 2026-11-14T16:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Rumus luas trapesium sering dihafal tanpa ditanya dari mana asalnya. Di kelas saya, rumus itu diturunkan lewat salinan trapesium yang diputar 180 derajat — dan digambar jujur dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "trapesium", "luas bangun datar", "matematika SMP"]
 categories: ["Matematika"]
 math:

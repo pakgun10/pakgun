@@ -5,7 +5,7 @@ date: 2026-11-15T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Berdiri di gerbang sekolah setiap pagi dan menyapa murid satu per satu mengajari saya bahwa pelajaran sering kali dimulai sebelum bel berbunyi — dari wajah, sapaan, dan nama yang diingat."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Sekolah", "Menyapa Murid"]
 categories: ["Refleksi"]
 ---

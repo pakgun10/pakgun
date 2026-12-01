@@ -5,7 +5,7 @@ date: 2026-11-14T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman rumus jumlah bilangan asli 1 + 2 + … + n untuk murid yang penasaran: dari cerita Gauss kecil yang menjumlah 1 sampai 100 dalam sekejap, menuju rumus n(n + 1)/2 lewat pasangan ujung."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Pola Bilangan", "Pendalaman", "Barisan", "Kelas VIII"]
 categories: ["Matematika"]

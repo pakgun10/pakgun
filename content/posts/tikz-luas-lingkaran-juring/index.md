@@ -4,7 +4,7 @@ date: 2026-11-14T16:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Rumus luas lingkaran sering diajarkan sebagai hafalan mati. Dengan memotong lingkaran menjadi juring-juring kecil dan menyusunnya menjadi kipas mendekati persegi panjang, murid bisa melihat sendiri dari mana πr² berasal — dan saya gambar ulang prosesnya dengan TikZ supaya jujur pada bentuknya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "latex", "lingkaran", "luas", "bangun-datar"]
 categories: ["Matematika", "TikZ"]
 math:

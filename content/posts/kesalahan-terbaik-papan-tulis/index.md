@@ -4,7 +4,7 @@ date: 2026-11-14T19:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengubah kebiasaan menampar kesalahan siswa menjadi kebiasaan merayakannya: catatan penerapan My Favorite No di kelas matematika."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["asesmen formatif", "kesalahan siswa", "diskusi kelas"]
 categories: ["Pembelajaran Matematika"]
 

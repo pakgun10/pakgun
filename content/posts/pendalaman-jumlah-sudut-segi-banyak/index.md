@@ -5,7 +5,7 @@ date: 2026-11-14T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman jumlah sudut segi banyak untuk murid yang penasaran: dari segitiga 180° menuju rumus (n − 2) × 180° lewat satu trik sederhana — memotong segi banyak menjadi segitiga-segitiga."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Segi Banyak", "Pendalaman", "Geometri", "Kelas VIII"]
 categories: ["Matematika"]

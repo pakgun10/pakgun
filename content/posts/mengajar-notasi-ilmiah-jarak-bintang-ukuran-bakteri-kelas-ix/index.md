@@ -5,7 +5,7 @@ date: 2026-12-01T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Angka yang terlalu besar atau terlalu kecil membuat murid kehilangan maknanya, jadi saya mengajarkan notasi ilmiah lewat jarak bintang dan ukuran bakteri: geser koma, bandingkan pangkatnya, dan biarkan skalanya yang bercerita."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Notasi Ilmiah", "Bilangan Berpangkat", "Kelas IX", "Ide Mengajar"]
 categories: ["Matematika"]

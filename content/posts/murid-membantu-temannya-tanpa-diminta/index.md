@@ -5,7 +5,7 @@ date: 2026-11-15T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Seorang murid yang diam-diam membantu teman sebangkunya memahami pecahan mengingatkan saya bahwa belajar paling dalam sering terjadi ketika seseorang menjelaskan, bukan ketika ia mendengarkan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Gotong Royong", "Belajar Bersama"]
 categories: ["Refleksi"]
 ---

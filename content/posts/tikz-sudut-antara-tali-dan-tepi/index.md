@@ -4,7 +4,7 @@ date: 2026-11-14T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sudut antara tali dan garis singgung sering dianggap 'tinggal setengah sudut pusat'. Isu kelas VIII kemarin mengajari saya bahwa klaim geometri harus dibuktikan, bukan ditelan mentah-mentah."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Geometri", "Lingkaran", "Pembuktian"]
 categories: ["Matematika"]
 math:

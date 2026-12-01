@@ -5,7 +5,7 @@ date: 2026-11-15T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pertanyaan 'Untuk apa belajar matematika?' pernah membuat saya menjawab dengan daftar profesi; kini saya menjawabnya dengan cerita kecil tentang diskon, cicilan, dan keberanian memeriksa angka."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Matematika Sehari-hari", "Motivasi Belajar"]
 categories: ["Refleksi"]
 ---
