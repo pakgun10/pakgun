@@ -5,7 +5,7 @@ date: 2026-11-17T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Barisan aritmetika saya ajarkan dari segitiga lidi di meja murid dan tabungan mingguan — sampai mereka sendiri yang menemukan bahwa suku ke-n selalu memakai (n − 1), bukan n."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Barisan Aritmetika", "Kelas VIII", "Ide Mengajar"]
 categories: ["Matematika"]

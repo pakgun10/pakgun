@@ -5,7 +5,7 @@ date: 2026-11-17T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sebuah soal jalan semut di permukaan kubus membuat kelas VIII ramai, lalu diam. Di tulisan ini saya ceritakan bagaimana TikZ membantu menjelaskan kenapa jalur terpendek justru baru kelihatan benar ketika kubus dibuka menjadi jaring."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Geometri Bangun Ruang", "Kelas VIII", "TikZ"]
 categories: ["Matematika"]

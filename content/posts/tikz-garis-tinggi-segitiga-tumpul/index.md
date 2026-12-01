@@ -4,7 +4,7 @@ date: 2026-11-16T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pada segitiga tumpul, dua dari tiga garis tinggi jatuh di luar segitiga — catatan tentang menggambarnya dengan TikZ, lengkap dengan alas yang diperpanjang dan titik tinggi di luar."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "segitiga", "garis tinggi"]
 categories: ["Matematika"]
 math:

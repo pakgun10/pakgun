@@ -4,7 +4,7 @@ date: 2026-11-16T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Bangun gabungan sering digambar asal tempel sehingga siswa menghitung sisi yang salah. Catatan kelas tentang menggambar bangun gabungan yang jujur dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "geometri", "bangun gabungan", "media pembelajaran"]
 categories: ["Matematika"]
 math:

@@ -4,7 +4,7 @@ date: 2026-11-16T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Teorema Thales: sudut keliling yang menghadap diameter selalu siku-siku. Bagaimana saya mengajarnya lewat gambar TikZ yang jujur pada posisi titiknya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "lingkaran", "sudut keliling", "teorema thales", "geometri"]
 categories: ["Matematika"]
 math:

@@ -4,7 +4,7 @@ date: 2026-11-16T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sudut refleks lebih dari 180 derajat tetapi kurang dari 360 derajat — catatan tentang menggambarnya dengan TikZ, lengkap dengan trik busur besar dan contoh jam dinding."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "sudut", "sudut refleks"]
 categories: ["Matematika"]
 math:

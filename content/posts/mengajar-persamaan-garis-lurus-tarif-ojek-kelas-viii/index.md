@@ -5,7 +5,7 @@ date: 2026-11-17T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Persamaan garis lurus saya ajarkan bukan dari rumus di papan tulis, melainkan dari tarif ojek: tarif awal ditambah tarif per kilometer, sampai murid sendiri yang menemukan bentuk y = mx + c."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Persamaan Garis Lurus", "Kelas VIII", "Ide Mengajar"]
 categories: ["Matematika"]

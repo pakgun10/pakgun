@@ -5,7 +5,7 @@ date: 2026-11-17T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Jumlah sudut segitiga tidak saya berikan sebagai rumus di papan tulis, melainkan saya biarkan murid menemukannya sendiri dengan merobek tiga sudut segitiga kertas lalu menjejernya menjadi satu garis lurus."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Segitiga", "Kelas VII", "Ide Mengajar"]
 categories: ["Matematika"]

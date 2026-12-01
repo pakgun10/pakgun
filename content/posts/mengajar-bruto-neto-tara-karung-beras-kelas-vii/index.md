@@ -5,7 +5,7 @@ date: 2026-11-17T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Bruto, neto, dan tara saya ajarkan bukan dari definisi di buku, melainkan dari karung beras 50 kg dan kaleng biskuit — sampai murid sendiri yang sadar bahwa angka di kemasan belum tentu isi di dalamnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Aritmetika Sosial", "Bruto Neto Tara", "Kelas VII", "Ide Mengajar"]
 categories: ["Matematika"]

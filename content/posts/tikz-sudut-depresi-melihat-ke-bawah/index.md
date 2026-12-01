@@ -4,7 +4,7 @@ date: 2026-11-16T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sudut depresi adalah sudut antara garis mendatar dari mata pengamat dan garis pandang ke benda di bawahnya — catatan tentang menggambarnya dengan TikZ, lengkap dengan pola Z yang membuktikan ia sama besar dengan sudut elevasi."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "trigonometri", "sudut depresi"]
 categories: ["Matematika"]
 math:
