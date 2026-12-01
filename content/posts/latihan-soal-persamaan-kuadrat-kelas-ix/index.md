@@ -5,7 +5,7 @@ date: 2026-11-20T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan persamaan kuadrat untuk kelas IX: memfaktorkan sampai tuntas, mencari akar dari luas persegi panjang, dan menjaga akar negatif — empat soal dengan pembahasan langkah demi langkah plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Persamaan Kuadrat", "Aljabar", "Kelas IX", "Latihan Soal"]
 categories: ["Matematika"]

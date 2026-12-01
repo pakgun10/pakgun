@@ -4,7 +4,7 @@ date: 2026-11-20T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Cara sederhana yang mengubah suasana kelas: menulis jawaban salah di papan dan membiarkan siswa menjadi penemu kesalahannya sendiri."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["pembelajaran aktif", "miskonsepsi", "evaluasi"]
 categories: ["Pembelajaran Matematika"]
 math:

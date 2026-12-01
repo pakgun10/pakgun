@@ -4,7 +4,7 @@ date: 2026-11-19T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tabel frekuensi dan diagram garis dua wajah dari satu data. Bagaimana saya menggambarnya dengan TikZ supaya tally, frekuensi, dan posisi titik benar-benar konsisten."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "statistika", "tabel frekuensi", "data"]
 categories: ["Matematika"]
 math:

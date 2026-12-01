@@ -5,7 +5,7 @@ date: 2026-11-19T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sebelum masuk kelas, saya meminta AI berperan sebagai murid yang yakin jawabannya benar — dan berlatih menjawab keberatannya sampai saya siap mendengar miskonsepsi yang sama dari murid sungguhan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "AI untuk Guru", "Miskonsepsi"]
 categories: ["Teknologi Pendidikan"]
 

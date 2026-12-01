@@ -4,7 +4,7 @@ date: 2026-11-19T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tanda koma di bilangan desimal sering dibaca sebagai pemisah kosong. Di artikel ini saya menggambar nilai tempat desimal dengan TikZ supaya tiap angka punya alamat yang jelas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "desimal", "nilai tempat", "media ajar"]
 categories: ["Matematika"]
 math:

@@ -4,7 +4,7 @@ date: 2026-11-20T09:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tahun ini saya mulai menyimpan soal-soal yang gagal di kelas — yang membingungkan, yang terlalu mudah, yang pengecohnya meleset — di satu arsip khusus. Ternyata arsip kegagalan itu justru menjadi aset paling berharga untuk menyusun soal berikutnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Asesmen", "Bank Soal", "Evaluasi", "Praktik Reflektif", "SMP"]
 categories: ["Pembelajaran Matematika"]
 math:

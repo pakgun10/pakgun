@@ -5,7 +5,7 @@ date: 2026-11-20T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan aritmetika sosial untuk kelas VII: menghitung untung, rugi, diskon, dan neto dari bruto — empat soal dengan pembahasan langkah demi langkah plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Aritmetika Sosial", "Kelas VII", "Latihan Soal"]
 categories: ["Matematika"]

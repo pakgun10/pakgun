@@ -4,7 +4,7 @@ date: 2026-11-20T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajar piktogram di kelas dengan TikZ: satu gambar mewakili beberapa data, dan gambar yang tidak boleh mengarang frekuensinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "statistika", "piktogram", "bahan ajar"]
 categories: ["Matematika"]
 math:

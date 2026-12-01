@@ -5,7 +5,7 @@ date: 2026-11-20T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan transformasi geometri untuk kelas IX: translasi, refleksi, rotasi, dan dilatasi, masing-masing satu soal dengan pembahasan yang menunjukkan gerakannya, plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Transformasi Geometri", "Kelas IX", "Latihan Soal"]
 categories: ["Matematika"]
