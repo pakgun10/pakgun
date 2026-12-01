@@ -4,7 +4,7 @@ date: "2026-11-25T20:30:00+07:00"
 draft: false
 authors: ["Gunanto"]
 description: Grafik y = |x| sering digambar asal jadi huruf V yang miring. Dengan TikZ, kemiringan kakinya bisa dihitung dan dibuktikan sama.
-featuredImage: featured-image.png
+featuredImage: "featured-image.webp"
 tags: ["tikz", "fungsi mutlak", "grafik fungsi", "media pembelajaran"]
 categories: ["Matematika"]
 math:
