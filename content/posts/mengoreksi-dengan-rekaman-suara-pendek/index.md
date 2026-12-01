@@ -5,7 +5,7 @@ date: 2026-11-05T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tanda merah di buku murid hanya berkata salah, tanpa menjelaskan mengapa, sehingga saya mulai mengoreksi dengan rekaman suara pendek yang menceritakan jalan pikiran di balik setiap kesalahan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "Umpan Balik", "Pembelajaran Matematika"]
 categories: ["Teknologi Pendidikan"]
 math:

@@ -5,7 +5,7 @@ date: 2026-11-05T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Papan tulis selalu terhapus sebelum semua murid sempat menyalinnya, sehingga saya mulai memotret, merapikan, dan membagikan catatan kelas dengan kamera HP sebagai arsip yang bisa dibuka lagi kapan pun."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "Kelas Matematika", "Tips Guru"]
 categories: ["Teknologi Pendidikan"]
 ---

@@ -4,7 +4,7 @@ date: 2026-11-04T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Juring dan tembereng dua potongan lingkaran yang sering tertukar di kelas. Bagaimana menggambarnya dengan TikZ supaya luas, busur, dan tali busurnya jujur."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "geometri", "lingkaran", "statistika"]
 categories: ["Matematika"]
 math:

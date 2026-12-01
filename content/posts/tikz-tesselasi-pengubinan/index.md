@@ -4,7 +4,7 @@ date: 2026-11-04T18:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tesselasi heksagon adalah cara paling enak membicarakan sudut dan pola sekaligus — dari lantai masjid sampai sarang lebah, lalu digambar dengan TikZ yang bisa dihitung siswa."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "tesselasi", "heksagon", "geometri"]
 categories: ["Matematika"]
 math:

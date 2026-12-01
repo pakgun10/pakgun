@@ -5,7 +5,7 @@ date: 2026-11-04T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dulu saya selalu mencoret jawaban salah murid secepat mungkin, sampai saya menyadari bahwa di balik setiap jawaban yang keliru ada jalan pikiran yang justru paling berharga untuk dibahas bersama."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

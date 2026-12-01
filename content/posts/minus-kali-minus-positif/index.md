@@ -4,7 +4,7 @@ date: 2026-11-04T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Aturan minus kali minus sering dihafal tanpa dipahami. Catatan kecil dari kelas tentang bagaimana saya akhirnya menemukan cara menjelaskannya dengan pola, utang, dan bantuan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["miskonsepsi", "bilangan bulat", "aljabar", "TikZ"]
 categories: ["Pembelajaran Matematika"]
 math:

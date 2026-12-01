@@ -4,7 +4,7 @@ date: 2026-11-05T07:15:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dari kursi kayu tua di kelas yang selalu goyang karena kakinya empat, saya mengajak siswa menemukan kenapa segitiga justru bangun yang paling tak goyah — dan menggambarnya dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "trigonometri", "konstruksi", "kestabilan"]
 categories: ["Matematika"]
 math:

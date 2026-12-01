@@ -4,7 +4,7 @@ date: 2026-11-30T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Setelah setahun memakai AI untuk membuat soal dan membaca jawaban siswa, saya baru sadar ada pertanyaan yang selama ini saya lewatkan: data anak-anak ini sebenarnya sedang ke mana?"
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["AI dalam Pendidikan", "Privasi", "Asesmen"]
 categories: ["AI dalam Pendidikan"]
 math:

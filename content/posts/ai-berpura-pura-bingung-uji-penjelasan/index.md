@@ -5,7 +5,7 @@ date: 2026-11-05T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Penjelasan yang terasa jelas di kepala guru belum tentu jelas di kepala murid, sehingga saya menguji penjelasan saya dengan meminta AI berperan sebagai murid yang bingung sebelum saya membawakannya ke kelas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "AI untuk Guru", "Pembelajaran Matematika"]
 categories: ["Teknologi Pendidikan"]
 math:

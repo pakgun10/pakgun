@@ -5,7 +5,7 @@ date: 2026-12-01T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tanda minus bukan sekadar perintah mengurang: saya mengenalkan bilangan negatif lewat suhu yang turun di bawah nol, hutang di kantin, dan lantai basement — tiga tempat di mana murid sudah lebih dulu paham maknanya sebelum tahu namanya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Bilangan Bulat", "Bilangan Negatif", "Kelas VII", "Ide Mengajar"]
 categories: ["Matematika"]
