@@ -1,0 +1,41 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{acc}{HTML}{F7B538}
+\definecolor{x2c}{HTML}{F7B538}
+\definecolor{xc}{HTML}{60A5FA}
+\definecolor{uc}{HTML}{34D399}
+\begin{document}
+\pagecolor{bg}
+\begin{tikzpicture}[scale=0.9, font=\sffamily\Large]
+  \def\x{2.0} % side of x^2 square
+  % big rectangle frame (x+3) by (x+2), grid
+  % x^2 tile
+  \fill[x2c!85!bg, draw=white, thick] (0,0) rectangle (\x,\x);
+  \node[white] at (\x/2,\x/2) {$x^2$};
+  % three x-strips in top row (width 1, height x)
+  \foreach \i in {0,1,2}{
+    \fill[xc!70!bg, draw=white, thick] (\x+\i,0) rectangle (\x+\i+1,\x);
+    \node[white] at (\x+\i+0.5,\x/2) {$x$};
+  }
+  % two x-strips in middle (width 1, height 2, stacked pairs)
+  \foreach \i in {0,1}{
+    \fill[xc!70!bg, draw=white, thick] (\i,\x) rectangle (\i+1,\x+2);
+    \node[white] at (\i+0.5,\x+1) {$x$};
+  }
+  % six unit squares
+  \foreach \i in {0,1,2}{
+    \foreach \j in {0,1}{
+      \fill[uc!70!bg, draw=white, thick] (\x+\i,\x+\j) rectangle (\x+\i+1,\x+\j+1);
+      \node[white] at (\x+\i+0.5,\x+\j+0.5) {$1$};
+    }
+  }
+  % labels below and left
+  \draw[white, <->] (0,-0.9) -- (\x+3,-0.9);
+  \node[white, fill=bg, inner sep=1pt] at (\x/2,-0.9) {$x$};
+  \node[white, fill=bg, inner sep=1pt] at (\x+1.5,-0.9) {$3$};
+  \draw[white, <->] (-0.9,0) -- (-0.9,\x+2);
+  \node[white, fill=bg, inner sep=1pt] at (-0.9,\x/2) {$x$};
+  \node[white, fill=bg, inner sep=1pt] at (-0.9,\x+1.5) {$2$};
+\end{tikzpicture}
+\end{document}
