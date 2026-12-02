@@ -4,7 +4,7 @@ date: 2026-10-25T09:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lingkaran terlihat mudah digambar, tapi garis singgung dan posisi titik singgung sering jadi kacau di lembar soal. TikZ membuat lingkaran dan garis singgungnya presisi tanpa terkaan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "lingkaran", "garis singgung", "bahan ajar"]
 categories: ["Matematika", "TikZ-Lingkaran"]
 math:

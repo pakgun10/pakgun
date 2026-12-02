@@ -4,7 +4,7 @@ date: 2026-10-25T13:05:41+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Materi skala sering diajarkan lewat soal hitungan saja. Di tulisan ini saya menggambar peta denah dengan TikZ supaya siswa melihat sendiri makna 1 : 50.000."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "skala", "perbandingan", "peta"]
 categories: ["Matematika"]
 math:

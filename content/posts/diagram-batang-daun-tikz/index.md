@@ -4,8 +4,7 @@ date: 2026-10-24T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman seri statistika TikZ: diagram batang-daun menyimpan semua nilai asli di balik bentuknya yang mirip histogram, sehingga median dan sebaran data bisa dibaca tanpa kembali ke daftar nilai."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Statistika", "Diagram Batang-Daun", "Median", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

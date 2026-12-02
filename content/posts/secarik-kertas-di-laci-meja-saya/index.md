@@ -5,7 +5,7 @@ date: 2026-10-25T16:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Saat membereskan laci meja, saya menemukan selembar kertas lipat dari seorang mantan murid — dan kertas kecil itu mengubah cara saya menilai apa itu hari yang baik sebagai guru."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kehidupan Sekolah", "Motivasi Belajar", "Kenangan Mengajar"]
 categories: ["Refleksi"]
 ---

@@ -5,7 +5,7 @@ date: 2026-10-25T12:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Setiap pagi ada satu anak kelas VIII yang sudah duduk di kursinya sebelum bel berbunyi — bukan yang paling cepat menjawab, tapi yang paling ajek — dan dari dialah saya belajar ulang arti konsisten."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Konsistensi", "Motivasi Belajar", "Kehidupan Sekolah"]
 categories: ["Refleksi"]
 ---

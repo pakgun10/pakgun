@@ -4,7 +4,7 @@ date: 2026-10-25T06:49:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sudut terlihat sederhana, tapi pengukurannya mudah salah dibaca. Menggambar sudut dengan TikZ membuat saya bisa mengontrol angka dan busur persis seperti di papan tulis."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "sudut", "pengukuran", "bahan ajar"]
 categories: ["Matematika", "TikZ-Sudut"]
 math:

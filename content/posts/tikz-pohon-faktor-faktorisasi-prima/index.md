@@ -4,7 +4,7 @@ date: 2026-10-25T15:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pohon faktor yang digambar tangan sering miring dan membingungkan. Cerita cara saya membuat faktorisasi prima yang rapi dan konsisten dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "faktorisasi prima"]
 categories: ["Matematika", "TikZ-Faktorisasi"]
 math:

@@ -4,7 +4,7 @@ date: 2026-10-25T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Di kelas saya mengenal mereka sebagai murid. Di pasar pagi, saya bertemu mereka sebagai anak yang membantu orang tua, menawar dengan sopan, dan menghitung kembalian lebih cepat dari saya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["refleksi guru", "murid", "kehidupan sekolah", "Lampung Tengah"]
 categories: ["Refleksi Guru"]
 ---

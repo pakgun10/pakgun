@@ -4,8 +4,7 @@ date: 2026-10-24T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman seri statistika TikZ: dari tabel frekuensi nilai kelas 8C disusun frekuensi kumulatifnya, lalu digambar sebagai ogive — kurva yang menjawab berapa anak di bawah nilai tertentu dan di mana letak mediannya, tanpa rumus."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Statistika", "Ogive", "Frekuensi Kumulatif", "Median", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

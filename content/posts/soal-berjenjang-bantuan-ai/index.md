@@ -4,7 +4,7 @@ date: 2026-10-24T16:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menyusun soal berjenjang itu melelahkan karena harus dirancang dari nol. Catatan saya mencoba urutan kerja baru: satu soal jadi landasan, AI membantu memetakannya menjadi lima tingkat kesulitan yang nyata."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["AI dalam Pendidikan", "Asesmen", "Soal Berjenjang", "Refleksi Guru"]
 categories: ["AI dalam Pendidikan", "Asesmen"]
 math:

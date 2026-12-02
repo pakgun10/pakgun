@@ -4,8 +4,7 @@ date: 2026-10-25T09:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Gradien sering berhenti sebagai rumus m = (y2-y1)/(x2-x1) yang dihafal. Tahun ini saya mencoba mengajarkannya lewat gambar yang jujur pada koordinatnya — dan menggambar segitiga gradiennya sendiri dengan TikZ."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Matematika", "TikZ", "Garis Lurus", "Gradien", "Kelas VIII"]
 categories: ["Matematika"]
 

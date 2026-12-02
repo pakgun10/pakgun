@@ -4,7 +4,7 @@ date: 2026-10-25T07:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Membetulkan pekerjaan orang lain ternyata lebih sulit daripada mengerjakan sendiri. Di kelas saya, kegiatan sederhana ini mengubah cara siswa membaca tulisan, mencari kesalahan, dan memahami matematika."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["pembelajaran matematika", "asesmen", "kerja kelompok", "berpikir kritis"]
 categories: ["Pembelajaran Matematika", "Asesmen-Antarteman"]
 math:

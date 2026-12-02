@@ -4,7 +4,7 @@ date: 2026-10-25T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Di kelas yang ramai, murid yang paling jarang bicara sering saya lewatkan. Sampai satu lembar jawaban ulangan membuat saya berhenti dan belajar mendengarkan dengan cara lain."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["refleksi guru", "murid", "kelas matematika", "mendengarkan"]
 categories: ["Refleksi Guru"]
 ---

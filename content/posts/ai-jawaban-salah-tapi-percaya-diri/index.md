@@ -4,7 +4,7 @@ date: 2026-10-24T19:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "AI bisa menjawab soal matematika dengan tegas lalu ternyata keliru. Di kelas saya, momen itu justru jadi pelajaran paling berharga: cara membaca jawaban mesin secara kritis."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["ai", "literasi-digital", "pembelajaran matematika", "berpikir kritis"]
 categories: ["AI dalam Pendidikan", "Literasi-AI"]
 math:

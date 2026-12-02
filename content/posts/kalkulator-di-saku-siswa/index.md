@@ -4,7 +4,7 @@ date: 2026-10-24T22:40:00+08:00
 draft: false
 authors: ["Gunanto"]
 description: "Larangan kalkulator di kelas matematika sudah saya jalankan bertahun-tahun. Baru musim ini saya sadar: yang belum dilatih bukan berhitungnya siswa, tapi keputusan kapan alat dipakai dan kapan tidak."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["kalkulator", "numerasi", "asesmen", "media pembelajaran"]
 categories: ["Pembelajaran Matematika"]
 math:

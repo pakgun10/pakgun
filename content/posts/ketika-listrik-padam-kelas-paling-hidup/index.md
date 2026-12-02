@@ -5,7 +5,7 @@ date: 2026-10-25T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Suatu siang listrik padam di tengah jam pelajaran, layar proyektor mati, dan saya terpaksa kembali ke papan tulis — ternyata kelas justru menjadi paling hidup hari itu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kehidupan Sekolah", "Pembelajaran Matematika", "Teknologi Pendidikan"]
 categories: ["Refleksi"]
 ---

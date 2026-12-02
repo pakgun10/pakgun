@@ -4,7 +4,7 @@ date: 2026-10-25T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Seorang murid kelas delapan pernah berkata bahwa ia takut bertanya karena takut salah. Kalimat itu mengubah cara saya membuka setiap pelajaran sejak hari itu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["refleksi guru", "inspirasi", "kelas matematika", "keberanian bertanya"]
 categories: ["Refleksi Guru"]
 ---

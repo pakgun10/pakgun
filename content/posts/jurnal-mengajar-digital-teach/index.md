@@ -4,7 +4,7 @@ date: 2026-10-25T06:45:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kenapa saya berhenti mencatat jurnal mengajar di kertas dan membangun aplikasi jurnal digital sendiri, dan apa yang berubah setelahnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["jurnal mengajar", "refleksi", "aplikasi web"]
 categories: ["Teknologi Pendidikan"]
 math:
