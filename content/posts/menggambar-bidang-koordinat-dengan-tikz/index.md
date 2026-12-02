@@ -5,8 +5,7 @@ date: 2026-10-21T07:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pengalaman menyusun gambar bidang koordinat untuk soal persamaan garis lurus memakai TikZ: kanvas, sumbu berangka, titik, dan garis — semua diketik sebagai kode, bukan digeser dengan tetikus."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["LaTeX", "TikZ"]
 categories: ["Matematika"]
 

@@ -4,8 +4,7 @@ date: 2026-10-22T19:15:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ketika murid saya mulai membawa jawaban dari AI ke kelas, saya sadar masalahnya bukan teknologinya, melainkan cara mereka bertanya. Refleksi tentang mengajarkan prompting sebagai keterampilan berpikir."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["AI dalam Pendidikan", "Prompting", "Literasi Digital", "Pembelajaran Matematika"]
 categories: ["AI dalam Pendidikan"]
 

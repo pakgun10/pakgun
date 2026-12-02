@@ -4,8 +4,7 @@ date: 2026-10-22T11:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Siswa bisa lancar menghitung 5 - 8, tetapi tersandung di -3 + 5. Sebuah refleksi tentang miskonsepsi bilangan bulat, garis bilangan, dan apa yang saya ubah di kelas setelah kesalahan yang sama muncul bertahun-tahun."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Miskonsepsi", "Bilangan Bulat", "Pembelajaran Matematika"]
 categories: ["Pembelajaran Matematika"]
 

@@ -4,8 +4,7 @@ date: 2026-10-23T01:14:41+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kenapa saya membuat soal kuis yang teracak untuk setiap siswa, dan apa yang berubah di kelas setelah jawaban bisa dinilai detik itu juga."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["GezyTech", "Kuis Interaktif", "Asesmen", "Randomisasi"]
 categories: ["Teknologi Pendidikan"]
 

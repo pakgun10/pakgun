@@ -4,8 +4,7 @@ date: 2026-10-22T15:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Melanjutkan petualangan TikZ: kali ini menggambar bangun datar untuk soal geometri — segitiga, trapesium, dan lingkaran yang sudutnya persis sesuai data soal, plus pelajaran penting soal konsistensi gambar."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["LaTeX", "TikZ", "Geometri", "Bahan Ajar"]
 categories: ["Matematika"]
 

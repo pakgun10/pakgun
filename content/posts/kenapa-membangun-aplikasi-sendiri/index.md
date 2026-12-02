@@ -4,8 +4,7 @@ date: 2026-10-21T09:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Aplikasi pembelajaran siap pakai banyak tersedia, tetapi saya memilih membangun sendiri — dari kuis, CBT, sampai pemilih suara kelas. Ini cerita alasan di balik portal GezyTech."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["GezyTech", "Teknologi Pendidikan"]
 categories: ["Teknologi Pendidikan"]
 

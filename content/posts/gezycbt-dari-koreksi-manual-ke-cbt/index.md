@@ -4,8 +4,7 @@ date: 2026-10-22T23:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ulangan tengah semester dua kelas berarti 64 lembar jawaban menunggu dikoreksi sampai larut. Cerita panjang jadi pendek: bagaimana saya membangun GezyCBT, apa yang berubah, dan apa yang sengaja tidak saya serahkan ke sistem."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["CBT", "Penilaian", "Teknologi Pendidikan", "GezyTech"]
 categories: ["Teknologi Pendidikan"]
 

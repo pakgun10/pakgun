@@ -1,3 +1,7 @@
+---
+title: "Pohon Peluang Dua Lemparan Koin"
+featuredImage: "featured-image.webp"
+---
 Ada satu momen yang hampir selalu terulang setiap kali saya mengajar bab peluang di kelas VIII. Saya tanyakan soal sederhana: "Sebuah koin dilempar dua kali. Berapa peluang muncul satu gambar dan satu angka?" Hampir pasti, sebagian kelas menjawab sepertiga.
 
 Alasannya bisa ditebak: "Kan cuma ada tiga kemungkinan, Pak. Dua gambar, campuran, dua angka." Jawaban itu terdengar sangat masuk akal — dan justru karena terdengar masuk akal, miskonsepsi ini susah diluruskan dengan sekadar berkata "salah". Tiga kejadian itu memang ada, tapi mereka tidak sama ringannya. Sejak saya punya cara menggambarkan hal ini dengan jujur — lewat pohon peluang yang saya gambar rapi dengan TikZ — momen koreksi di kelas saya berubah menjadi lebih tenang.

@@ -4,8 +4,7 @@ date: 2026-10-22T21:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pecahan selalu jadi batu sandungan di kelas VII. Cerita tentang bagaimana kertas origami seadanya dan satu jam pelajaran yang berbeda membuat beberapa murid akhirnya bilang, 'Oh, gitu toh, Pak.'"
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Pembelajaran Matematika", "Pecahan", "Media Pembelajaran", "Pengalaman Mengajar"]
 categories: ["Pembelajaran Matematika"]
 

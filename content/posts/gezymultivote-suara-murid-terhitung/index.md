@@ -4,8 +4,7 @@ date: 2026-10-22T13:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pemilihan ketua OSIS di sekolah saya dulu ditentukan oleh kertas dan karton yang dihitung sampai larut malam. Tahun ini kita pindah ke Multivote — dan yang menarik bukan hanya kecepatannya, tapi berubahnya cara murid melihat suara mereka."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Multivote", "Pemilihan OSIS", "Teknologi Pendidikan", "GezyTech"]
 categories: ["Teknologi Pendidikan"]
 

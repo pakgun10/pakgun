@@ -5,8 +5,7 @@ date: 2026-10-22T04:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Soal yang menurut guru sudah jelas belum tentu jelas bagi murid. Saya memakai AI sebagai murid pertama untuk menemukan kalimat soal yang ambigu, soal yang bisa ditebak tanpa paham konsep, dan soal yang kelewat sulit — sebelum lembar ulangannya dicetak."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["AI", "Asesmen"]
 categories: ["Teknologi Pendidikan"]
 

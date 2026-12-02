@@ -4,8 +4,7 @@ date: 2026-10-22T11:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ada siswa yang paham materi tetapi beku saat ulangan. Refleksi tentang kecemasan matematika, bagaimana ia menyamar jadi 'tidak bisa', dan beberapa hal kecil yang saya ubah di kelas."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Kecemasan Matematika", "Pembelajaran Matematika", "Asesmen"]
 categories: ["Pembelajaran Matematika"]
 

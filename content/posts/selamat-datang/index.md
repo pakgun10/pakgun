@@ -5,8 +5,7 @@ date: 2026-10-21T07:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Blog ini resmi dibuka: catatan seorang guru matematika tentang pembelajaran, LaTeX, dan teknologi pendidikan."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Pengumuman"]
 categories: ["Umum"]
 ---
