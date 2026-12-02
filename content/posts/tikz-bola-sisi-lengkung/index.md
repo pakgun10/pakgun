@@ -4,7 +4,7 @@ date: 2026-10-27T09:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kerucut dan silinder sudah, sekarang giliran bola. Kisah saya mencari cara menggambar bola di TikZ yang jujur: kenapa lingkaran besarnya sering salah, dan bagaimana elips miring menyelesaikannya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "media pembelajaran"]
 categories: ["Matematika"]
 math:

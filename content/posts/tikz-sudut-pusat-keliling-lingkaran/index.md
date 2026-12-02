@@ -4,7 +4,7 @@ date: 2026-10-27T10:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Siswa saya sering menganggap sudut pusat dan sudut keliling sebagai dua rumus terpisah. Dengan menggambar keduanya dalam satu lingkaran TikZ yang jujur pada busurnya, hubungan 'dua kali lebih besar' itu akhirnya terlihat mata, bukan sekadar dihafal."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["TikZ", "Lingkaran", "Sudut Pusat", "Sudut Keliling", "Geometri", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]

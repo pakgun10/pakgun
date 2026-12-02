@@ -4,7 +4,7 @@ date: 2026-10-26T23:36:33+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dua persegi panjang dengan luas 40 cm persegi bisa punya keliling berbeda. Catatan kelas tentang miskonsepsi klasik keliling dan luas, dan bagaimana TikZ membantu saya menggambarnya dengan jujur."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Geometri", "Keliling", "Luas"]
 categories: ["Matematika", "TikZ"]
 math: 

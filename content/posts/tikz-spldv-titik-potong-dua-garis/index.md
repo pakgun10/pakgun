@@ -4,7 +4,7 @@ date: 2026-10-27T09:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "SPLDV sering diajarkan sebagai rutinitas eliminasi-substitusi. Dengan gambar dua garis yang benar-benar bertemu, siswa bisa melihat bahwa solusi itu adalah sebuah titik, bukan sekadar hasil hitung."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "SPLDV", "Aljabar", "Grafik Fungsi"]
 categories: ["Matematika", "TikZ"]
 math:

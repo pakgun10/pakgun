@@ -5,7 +5,7 @@ date: 2026-10-27T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Perbandingan senilai dan berbalik nilai sering tertukar di kelas VII: satu naik ikut naik, satu naik malah turun. Di tulisan ini saya membagikan cara mengajarkannya lewat dapur dan perjalanan, lengkap dengan contoh hitung dan kesalahan yang paling sering muncul."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Perbandingan", "Kelas VII", "Ide Mengajar"]
 categories: ["Matematika"]

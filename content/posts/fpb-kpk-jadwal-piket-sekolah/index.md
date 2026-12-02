@@ -5,7 +5,7 @@ date: 2026-10-27T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Anak-anak kelas VII sering bisa menghitung pohon faktor tetapi tertukar memakai FPB atau KPK. Di tulisan ini saya membagikan cara membedakannya lewat dua kata kunci: FPB untuk membagi, KPK untuk bertemu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["FPB dan KPK", "Kelas VII", "Ide Mengajar"]
 categories: ["Matematika"]

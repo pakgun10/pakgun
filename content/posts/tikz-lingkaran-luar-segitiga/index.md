@@ -4,7 +4,7 @@ date: 2026-10-27T17:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kalau lingkaran dalam berjarak sama dari ketiga sisi, lingkaran luar berjarak sama dari ketiga sudut. TikZ memaksa saya jujur pada jarak yang tidak terlihat ini."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "lingkaran", "segitiga", "bahan ajar"]
 categories: ["Matematika", "TikZ-Lingkaran-Luar"]
 math:

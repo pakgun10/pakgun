@@ -4,7 +4,7 @@ date: 2026-10-27T15:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lingkaran dalam segitiga sering digambar asal lewat di lembar soal — menyentuh dua sisi, menembus satu sisi lain. TikZ memaksa kita jujur pada jarak yang sama dari setiap sisi."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "lingkaran", "segitiga", "bahan ajar"]
 categories: ["Matematika", "TikZ-Lingkaran-Dalam"]
 math:

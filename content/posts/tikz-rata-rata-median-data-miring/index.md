@@ -4,7 +4,7 @@ date: 2026-10-27T10:55:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ketika satu nilai ulangan 100 mengubah rata-rata kelas, murid bertanya mana yang jujur. Menggambar distribusi miring dengan TikZ supaya perbedaan rata-rata dan median terlihat, bukan sekadar dihafal."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "statistika", "rata-rata", "median"]
 categories: ["Matematika", "TikZ"]
 math:

@@ -5,7 +5,7 @@ date: 2026-10-27T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Aritmetika sosial terasa abstrak sampai anak menghitung untung warung dan diskon sepatu dengan uangnya sendiri. Di tulisan ini saya membagikan cara mengajarnya dari kantin sekolah."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Aritmetika Sosial", "Kelas VII", "Ide Mengajar"]
 categories: ["Matematika"]
