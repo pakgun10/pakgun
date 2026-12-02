@@ -4,7 +4,7 @@ date: 2026-10-28T04:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Game edukasi mudah dibuat asal jadi, tapi sulit dibuat bermakna. Cerita panjang saya merancang GezyGames — kumpulan permainan matematika yang menolak memberi hadiah untuk tebakan acak."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["gezytech", "game edukasi", "matematika", "motivasi"]
 categories: ["Teknologi Pendidikan", "GezyTech-Games"]
 math:

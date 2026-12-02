@@ -4,8 +4,7 @@ date: 2026-10-28T16:20:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dilatasi adalah materi transformasi yang gambarnya paling sering berbohong: faktor skalanya tidak terbaca, garis penyinar tidak digambar, dan siswa mengira membesar itu cuma soal menggambar lebih besar. Di tulisan ini saya menggambar dilatasi dengan TikZ — pusatnya jelas, faktor skalanya terukur, dan bayangannya memang 1,5 kali."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Transformasi Geometri", "Dilatasi"]
 categories: ["Matematika", "TikZ"]
 

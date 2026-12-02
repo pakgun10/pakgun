@@ -4,7 +4,7 @@ date: 2026-10-28T10:05:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Siswa sering menulis jawaban tanpa pernah menunjukkan jalan pikirannya. Tahun ini saya menggambar diagram alur penyelesaian soal dengan TikZ dan menempelnya di kelas — dan kertas pekerjaan siswa perlahan berubah."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Matematika", "TikZ", "Pemecahan Masalah", "Kelas VII", "Kelas VIII"]
 categories: ["Matematika"]
 

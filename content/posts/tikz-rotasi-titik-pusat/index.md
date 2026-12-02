@@ -4,8 +4,7 @@ date: 2026-10-28T14:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dari semua transformasi, rotasi paling sering saya gambar salah: jari-jari tidak sama panjang, arah putar tidak jelas, dan bayangannya ditebak. Di tulisan ini saya menggambar rotasi 90 derajat dengan TikZ — pusatnya tetap, jari-jarinya dihitung, dan busur putarnya jujur pada sudutnya."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Transformasi Geometri", "Rotasi"]
 categories: ["Matematika", "TikZ"]
 

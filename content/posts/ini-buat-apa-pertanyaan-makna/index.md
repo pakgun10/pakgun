@@ -5,8 +5,7 @@ date: 2026-10-28T09:20:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pertanyaan 'Ini buat apa, Pak Gun?' sering saya anggap penantang. Ternyata itu pertanyaan paling jujur tentang makna belajar matematika, dan layak dijawab dengan sungguh-sungguh."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Makna Belajar", "Ide Mengajar", "Refleksi"]
 categories: ["Pembelajaran Matematika"]
 

@@ -5,7 +5,7 @@ date: 2026-10-28T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sehari saya duduk di bangku paling belakang saat mengamati kelas teman sejawat, dan dari sana saya melihat hal-hal yang tidak pernah terlihat dari depan papan tulis."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kehidupan Sekolah", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

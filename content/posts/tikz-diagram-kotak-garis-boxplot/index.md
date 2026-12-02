@@ -4,7 +4,7 @@ date: 2026-10-29T05:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Boxplot sering digambar asal-asalan sehingga justru menyesatkan. Cerita cara saya menggambar diagram kotak-garis lima ringkasan data yang jujur dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "boxplot", "statistika"]
 categories: ["Matematika", "TikZ-Statistika-Boxplot"]
 math:

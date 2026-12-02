@@ -4,7 +4,7 @@ date: 2026-10-28T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Biasanya siswa bertanya dan AI menjawab. Tahun ini saya mencoba membalik arahnya: AI yang saya instruksikan untuk hanya bertanya, tidak pernah menjawab. Ternyata sulit juga membuat mesin diam."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["ai", "tutor socratic", "pembelajaran matematika", "Kelas VII", "berpikir kritis"]
 categories: ["AI dalam Pendidikan", "Tutor-Socratic"]
 

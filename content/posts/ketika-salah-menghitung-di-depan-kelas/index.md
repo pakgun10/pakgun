@@ -4,7 +4,7 @@ date: 2026-10-29T09:24:44+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sebuah kesalahan hitung sederhana di papan tulis yang hampir saya tutup-tutupi, dan kenapa sekarang saya justru bersyukur pernah melakukannya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi", "Praktik Mengajar", "Growth Mindset"]
 categories: ["Pembelajaran Matematika"]
 

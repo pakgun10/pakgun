@@ -4,7 +4,7 @@ date: 2026-10-28T08:31:41+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Murid saya hafal luas permukaan balok, tapi bingung saat kotaknya diganti. Kisah kelas ketika saya menahan diri untuk tidak memberi rumus lebih dulu, dan apa yang terjadi setelahnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["pembelajaran matematika", "pemahaman konseptual", "rumus"]
 categories: ["Pembelajaran Matematika"]
 math:

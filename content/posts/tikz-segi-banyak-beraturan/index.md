@@ -4,8 +4,7 @@ date: 2026-10-28T06:05:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Siswa sering menggambar 'segi enam beraturan' yang sebenarnya timpang. Dengan jangka, lingkaran bantu, dan TikZ, mereka bisa melihat bahwa segi banyak beraturan itu lahir dari lingkaran yang dibagi sama rata — bukan dari kira-kira mata."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Geometri", "Segi Banyak", "Bangun Datar", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

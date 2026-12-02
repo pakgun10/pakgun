@@ -4,8 +4,7 @@ date: 2026-10-29T03:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Jam analog di dinding kelas ternyata gudang soal sudut. Cerita mengajarkan besar sudut dari jarum jam, dan menggambarnya dengan jujur memakai TikZ."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Sudut", "Geometri", "Pengukuran", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

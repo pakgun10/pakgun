@@ -5,7 +5,7 @@ date: 2026-10-28T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Malam mengoreksi ulangan membuat saya berhenti melihat angka semata dan mulai membaca cerita di baliknya: terburu-buru, ragu, jujur, dan usaha yang tidak sempat terlihat di kelas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Penilaian", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

@@ -4,8 +4,7 @@ date: 2026-10-27T19:20:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Perbandingan dan skala sering berhenti di proporsi yang dihafal. Dengan menggambar garis bilangan ganda di TikZ — dua garis yang segaris tick-nya, jujur pada faktor skalanya — murid saya akhirnya melihat perbandingan sebagai hubungan yang jalan berbarengan, bukan sekadar x = a/b × c."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Perbandingan", "Proporsi", "Skala", "Bilangan", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

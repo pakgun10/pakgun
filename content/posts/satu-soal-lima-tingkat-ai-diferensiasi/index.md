@@ -5,7 +5,7 @@ date: 2026-10-29T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Satu soal induk yang diubah AI menjadi lima tingkat kesulitan membantu saya memberi latihan yang pas untuk tiap murid — tanpa begadang menyiapkan lima perangkat soal yang berbeda."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "Kecerdasan Buatan", "Diferensiasi", "Pembelajaran Matematika"]
 categories: ["Teknologi Pendidikan"]
 ---

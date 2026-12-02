@@ -4,7 +4,7 @@ date: 2026-10-27T19:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Diagram garis sering digambar seolah datanya bergerak mulus. TikZ memaksa saya jujur pada satu hal yang sering dilupakan: antara dua nominal uang jajan tidak ada titik data di tengahnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "statistika", "diagram garis", "bahan ajar"]
 categories: ["Matematika", "TikZ-Statistika-Diagram-Garis"]
 math:

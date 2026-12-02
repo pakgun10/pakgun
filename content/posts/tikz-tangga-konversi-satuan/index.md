@@ -4,7 +4,7 @@ date: 2026-10-27T21:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengubah tangga konversi satuan yang asal digambar menjadi diagram TikZ yang setia pada proporsi: dari km ke cm tanpa menipu mata siswa."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "pengukuran", "satuan", "matematika-smp"]
 categories: ["Matematika", "TikZ-Pengukuran"]
 math:

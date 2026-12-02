@@ -4,8 +4,7 @@ date: 2026-10-29T07:02:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Setiap tahun, sin cos tan datang ke kelas VIII seperti tiga orang asing yang disuruh dihafal. Tahun ini saya mencoba jalan lain: membiarkan TikZ menggambar segitiga yang sama dalam banyak ukuran, sampai siswa sendiri yang curiga bahwa perbandingannya tidak pernah berubah."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Matematika", "TikZ", "Trigonometri", "Segitiga Siku-siku", "Kelas VIII"]
 categories: ["Matematika"]
 

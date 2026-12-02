@@ -5,7 +5,7 @@ date: 2026-10-29T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Di tengah ramainya aplikasi dan perangkat baru, dua alat yang paling sering saya pakai di kelas justru HP dan proyektor: kamera dokumen dadakan, layar diskusi bersama, dan jejak papan tulis yang bisa dipanggil kembali."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "Pembelajaran Matematika", "Praktik Kelas"]
 categories: ["Teknologi Pendidikan"]
 ---

@@ -5,7 +5,7 @@ date: 2026-10-29T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Setelah mendapati pekerjaan rumah yang dijawab rapi tetapi tidak bisa dijelaskan pemiliknya, saya berhenti sekadar melarang AI dan membuat kesepakatan kelas bersama murid: AI boleh dipakai untuk bertanya, bukan untuk menyalin."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["AI untuk Guru", "Teknologi Pendidikan", "Pembelajaran Matematika"]
 categories: ["Teknologi Pendidikan"]
 ---

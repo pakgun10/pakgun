@@ -4,7 +4,7 @@ date: 2026-10-29T09:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kotak tertutup berisi kelereng: siswa tidak boleh membukanya, tapi boleh menimbang dan menalar. Beginilah saya memperkenalkan variabel aljabar tanpa menyebut kata 'variabel' lebih dulu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Aljabar", "Media Pembelajaran", "Kelas VII"]
 categories: ["Pembelajaran Matematika"]
 

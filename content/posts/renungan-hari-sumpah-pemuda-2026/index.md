@@ -4,7 +4,7 @@ date: 2026-10-28T08:57:40+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Hari Sumpah Pemuda bukan hanya seremoni bendera dan pidato. Renungan seorang guru matematika tentang apa arti satu bahasa, satu bangsa, satu nusa di ruang kelas hari ini — dan apa yang bisa kita lakukan bersama, bukan hanya diingat."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Hari Sumpah Pemuda", "Pendidikan Karakter", "Pemuda", "Refleksi"]
 categories: ["Pembelajaran Matematika"]
 

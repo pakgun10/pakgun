@@ -5,7 +5,7 @@ date: 2026-10-28T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Suatu sore saya pulang paling akhir dan mendapati kelas yang sudah sepi bercerita lain tentang murid-murid saya, lewat jejak-jejak kecil yang tertinggal di meja dan papan tulis."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kehidupan Sekolah", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

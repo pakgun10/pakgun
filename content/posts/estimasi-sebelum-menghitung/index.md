@@ -4,8 +4,7 @@ date: 2026-10-29T09:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Siswa saya sering sampai di jawaban mustahil — harga satu buku Rp4.500, tinggi pohon 320 meter — tanpa merasa ada yang ganjil. Tahun ini saya menanamkan satu kebiasaan sebelum menghitung: menaksir dulu."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Matematika", "Numerasi", "Estimasi", "Pembelajaran Matematika", "Kelas VII"]
 categories: ["Pembelajaran Matematika"]
 

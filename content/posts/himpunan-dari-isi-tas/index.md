@@ -4,7 +4,7 @@ date: 2026-10-29T09:19:44+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Irisan dan gabungan tidak perlu dimulai dari diagram Venn kosong. Cukup satu tas berisi barang-barang tidak seragam, dan seluruh kelas menemukan irisan-irisan sendiri."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Himpunan", "Kelas VII", "Media Pembelajaran"]
 categories: ["Pembelajaran Matematika"]
 

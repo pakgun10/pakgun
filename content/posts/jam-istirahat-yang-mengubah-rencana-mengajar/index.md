@@ -5,7 +5,7 @@ date: 2026-10-28T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Rencana mengajar saya hari itu sudah rapi di atas kertas, sampai percakapan dua murid di jam istirahat membuat saya melipatnya kembali dan memulai pelajaran dari hitungan ubin lantai kelas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Kehidupan Sekolah", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 ---

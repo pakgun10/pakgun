@@ -4,7 +4,7 @@ date: 2026-12-01T19:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Saya pasang kertas plano kosong di dinding kelas, lalu kami isi bersama setiap kali muncul istilah baru. Perubahan kecil itu ternyata menggeser cara siswa saya berbicara soal matematika."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["pembelajaran matematika", "literasi", "kamus istilah"]
 categories: ["Pembelajaran Matematika"]
 math:

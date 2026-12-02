@@ -4,7 +4,7 @@ date: 2026-10-29T00:55:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Statistika sering berhenti di satu variabel: satu kolom, satu gambar. Diagram pencar melangkah lebih jauh — mempertanyakan hubungan dua hal sekaligus. Catatan kelas tentang korelasi, titik yang menentang, dan TikZ yang jujur pada datanya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Statistika", "Diagram Pencar", "Korelasi", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 math:

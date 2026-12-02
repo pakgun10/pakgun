@@ -4,8 +4,7 @@ date: 2026-10-28T18:40:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dari transformasi yang saya ajarkan, refleksi adalah yang paling terasa mudah — dan paling sering digambar sembarangan. Garis cerminnya miring sedikit, jarak titik ke bayangannya tidak sama, dan sisanya jadi tebakan. Tulisan ini tentang menggambar refleksi dengan TikZ yang jujur pada jarak dan sudutnya."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Transformasi Geometri", "Refleksi"]
 categories: ["Matematika", "TikZ"]
 

@@ -4,7 +4,7 @@ date: 2026-10-28T22:55:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sebuah koreksi kecil pada gambar limas di lembar soal membuat kelas saya berdiskusi tentang titik proyeksi: mengapa tinggi limas harus jatuh tepat di pusat alas, bukan di tengah rusuk."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Geometri Ruang", "Media Pembelajaran"]
 categories: ["Matematika"]
 math:
