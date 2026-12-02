@@ -5,8 +5,7 @@ date: 2026-10-30T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lima soal Teorema Pythagoras untuk kelas VIII lengkap dengan pembahasan dan jebakan yang paling sering membuat siswa salah langkah."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Teorema Pythagoras", "Latihan Soal", "Kelas VIII"]
 categories: ["Matematika"]
 

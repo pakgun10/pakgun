@@ -4,7 +4,7 @@ date: 2026-10-29T23:29:22+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajarkan komposisi dua transformasi (translasi lalu refleksi, dan urutannya yang dibalik) dengan gambar TikZ yang menunjukkan perbedaannya secara jujur."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "transformasi", "komposisi", "media pembelajaran"]
 categories: ["Matematika"]
 math:

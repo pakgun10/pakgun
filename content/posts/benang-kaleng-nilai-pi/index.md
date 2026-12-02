@@ -4,8 +4,7 @@ date: 2026-10-30T01:40:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Keliling lingkaran dibagi diameternya selalu menghasilkan angka yang sama. Kegiatan sederhana dengan benang, kaleng bekas, dan penggaris yang mengubah cara siswa melihat rumus keliling."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Pengukuran", "Lingkaran", "Aktivitas Kelas", "Keliling dan Luas"]
 categories: ["Pembelajaran Matematika", "Aktivitas"]
 

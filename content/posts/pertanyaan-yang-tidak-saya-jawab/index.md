@@ -4,7 +4,7 @@ date: 2026-10-29T09:29:44+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Seorang siswa bertanya sesuatu yang tidak saya tahu jawabannya. Dulu itu akan memalukan. Tapi hari itu saya memilih berkata jujur — dan kelasnya berubah sejak saat itu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi", "Budaya Kelas", "Kejujuran"]
 categories: ["Pembelajaran Matematika"]
 

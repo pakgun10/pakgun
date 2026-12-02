@@ -4,7 +4,7 @@ date: 2026-10-29T19:15:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kenapa saya membuat aplikasi prompter sendiri untuk tampil di depan kelas dan merekam video pembelajaran — dan apa yang saya pelajari soal kecepatan bicara seorang guru."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["GezyTech", "prompter", "media pembelajaran", "cerita pengembangan"]
 categories: ["Teknologi Pendidikan"]
 math:

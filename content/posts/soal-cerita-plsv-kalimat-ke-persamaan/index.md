@@ -5,8 +5,7 @@ date: 2026-10-30T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Latihan soal cerita persamaan linear satu variabel untuk kelas VII: cara mengubah kalimat menjadi persamaan, lengkap dengan pembahasan empat soal dan dua latihan mandiri."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Persamaan Linear Satu Variabel", "Soal Cerita", "Kelas VII"]
 categories: ["Matematika"]
 

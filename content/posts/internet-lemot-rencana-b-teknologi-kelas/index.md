@@ -5,7 +5,7 @@ date: 2026-10-29T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Internet sekolah yang lemot pernah menggagalkan rencana mengajar saya, sampai saya menyusun rencana B berlapis: materi yang sudah tersimpan luring, tugas yang bisa dikerjakan tanpa sinyal, dan pembagian kelompok yang tidak bergantung pada satu perangkat."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "Internet", "Pembelajaran Matematika", "Pengelolaan Kelas"]
 categories: ["Teknologi Pendidikan"]
 ---

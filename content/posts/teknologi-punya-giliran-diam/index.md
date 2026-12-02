@@ -5,7 +5,7 @@ date: 2026-10-29T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Proyektor dan HP sudah sangat membantu saya mengajar, tetapi ada tiga saat di kelas ketika saya sengaja mematikannya: saat konsep baru pertama kali diperkenalkan, saat murid berdiskusi, dan saat mereka berlatih mandiri."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "Proyektor", "Pembelajaran Matematika", "Pengelolaan Kelas"]
 categories: ["Teknologi Pendidikan"]
 ---

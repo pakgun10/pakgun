@@ -4,8 +4,7 @@ date: 2026-10-30T03:45:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Trapesium sering digambar asal, sampai dua sisinya tidak sejajar lagi. Cerita mengajarkan sifat trapesium lewat gambar TikZ yang jujur pada garis sejajarnya."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Trapesium", "Geometri", "Bangun Datar", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

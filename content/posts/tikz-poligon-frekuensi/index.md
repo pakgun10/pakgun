@@ -4,7 +4,7 @@ date: 2026-10-30T07:55:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kenapa poligon frekuensi sering digambar mengambang di buku pelajaran, dan bagaimana TikZ membantu saya mengajarkannya sebagai satu kesatuan dengan histogram."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "statistika", "histogram", "poligon frekuensi"]
 categories: ["Matematika"]
 math:

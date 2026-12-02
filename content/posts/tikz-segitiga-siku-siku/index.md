@@ -4,7 +4,7 @@ date: 2026-10-30T04:46:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Segitiga siku-siku terlihat sepele untuk digambar, tapi justru di situlah jebakannya. Catatan kecil soal TikZ, proporsi, dan kejujuran gambar soal."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Media Pembelajaran", "Geometri"]
 categories: ["Matematika"]
 math:

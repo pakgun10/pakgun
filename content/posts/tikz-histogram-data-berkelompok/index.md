@@ -4,7 +4,7 @@ date: 2026-10-29T16:12:57+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Anak-anak sering menggambar histogram seperti diagram batang yang digabung Paksa. Tulisan ini bercerita tentang mengajarkan data berkelompok lewat gambar TikZ yang jujur pada batangnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "statistika", "data berkelompok", "bahan ajar"]
 categories: ["Matematika", "TikZ-Statistika"]
 math:

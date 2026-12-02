@@ -5,7 +5,7 @@ date: 2026-10-29T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Jawaban AI yang berubah-ubah membuat saya berhenti mengandalkan ingatan dan mulai menyimpan prompt yang terbukti berhasil dalam satu arsip kecil, lengkap dengan catatan kapan prompt itu dipakai dan kapan tidak."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "AI untuk Guru", "Pembelajaran Matematika", "Pengelolaan Kelas"]
 categories: ["Teknologi Pendidikan"]
 ---

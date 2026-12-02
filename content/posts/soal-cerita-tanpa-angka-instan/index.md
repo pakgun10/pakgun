@@ -4,7 +4,7 @@ date: 2026-10-29T14:45:06+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ketika saya mulai menyembunyikan angka di soal cerita matematika, siswa akhirnya belajar membaca — bukan mencari."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["pembelajaran matematika", "literasi numerasi", "soal cerita", "AKM"]
 categories: ["Pembelajaran Matematika"]
 math:

@@ -4,7 +4,7 @@ date: 2026-10-29T21:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ketika papan paku dan karet gelang mengajarkan rumus luas yang tidak ada di buku paket — dan bagaimana siswa menemukan pola luas sebelum saya menyebut kata shoelace."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["geoboard", "luas bangun datar", "TikZ", "media pembelajaran"]
 categories: ["Matematika"]
 math:

@@ -4,7 +4,7 @@ date: 2026-10-29T11:25:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Melempar koin seratus kali di kelas dan menggambar grafik frekuensi relatifnya dengan TikZ — tentang bagaimana peluang akhirnya terlihat, bukan sekadar dihitung."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Peluang", "Statistika", "Frekuensi Relatif"]
 categories: ["Matematika"]
 math:
