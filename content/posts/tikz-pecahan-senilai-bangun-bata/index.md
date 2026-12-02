@@ -4,8 +4,7 @@ date: 2026-10-30T17:05:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dua pecahan yang berbeda angkanya bisa berarti porsi yang sama persis. Cerita mengajarkan pecahan senilai lewat gambar batang cokelat yang dibagi jujur oleh TikZ."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Pecahan", "Pecahan Senilai", "Bahan Ajar", "Kelas VII"]
 categories: ["Matematika", "TikZ"]
 

@@ -4,7 +4,7 @@ date: 2026-10-30T16:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Setelah histogram, ogif sering digambar sembarangan: garis yang melompat antar batang. Catatan kecil tentang menggambar ogif yang jujur pada interval kelasnya dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Statistika", "Data Berkelompok"]
 categories: ["Matematika"]
 math:

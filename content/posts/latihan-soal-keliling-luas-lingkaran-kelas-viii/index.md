@@ -5,8 +5,7 @@ date: 2026-10-30T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan lingkaran untuk kelas VIII: empat soal keliling dan luas dengan pembahasan langkah demi langkah, termasuk jebakan diameter dan jari-jari, plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Lingkaran", "Keliling dan Luas", "Kelas VIII"]
 categories: ["Matematika"]
 

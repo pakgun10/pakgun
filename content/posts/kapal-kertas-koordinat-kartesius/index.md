@@ -5,8 +5,7 @@ date: 2026-10-30T18:58:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Permainan kapal-kertas ternyata salah satu cara paling jujur untuk mengajarkan koordinat Kartesius di kelas VII: murid yang selalu tertukar urutan x dan y akhirnya belajar karena kalah, bukan karena dihukum."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Koordinat Kartesius", "Permainan", "Kelas VII"]
 categories: ["Pembelajaran Matematika"]
 

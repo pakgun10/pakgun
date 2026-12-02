@@ -5,8 +5,7 @@ date: 2026-10-30T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan volume kubus dan balok untuk kelas VIII: empat soal dengan pembahasan langkah demi langkah, termasuk mencari tinggi dari volume dan mengubah sentimeter kubik menjadi liter, plus dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Volume", "Kubus dan Balok", "Kelas VIII"]
 categories: ["Matematika"]
 

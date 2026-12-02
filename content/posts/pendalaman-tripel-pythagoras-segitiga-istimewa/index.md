@@ -5,8 +5,7 @@ date: 2026-10-31T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman Teorema Pythagoras untuk kelas VIII: mengapa tripel 3-4-5 selalu bekerja, cara mengenali tripel lain, dua segitiga siku-siku istimewa, dan kegiatan tali dua belas ruas yang membuat sudut siku-siku bisa diperiksa tanpa busur."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Teorema Pythagoras", "Tripel Pythagoras", "Segitiga Siku-siku", "Kelas VIII"]
 categories: ["Matematika"]
 

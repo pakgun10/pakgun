@@ -5,8 +5,7 @@ date: 2026-10-30T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lembar latihan operasi hitung campuran untuk kelas VII: urutan operasi yang mudah diingat, empat soal dengan pembahasan langkah demi langkah, dan dua latihan mandiri beserta kuncinya."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Operasi Hitung Campuran", "Bilangan Bulat", "Kelas VII"]
 categories: ["Matematika"]
 

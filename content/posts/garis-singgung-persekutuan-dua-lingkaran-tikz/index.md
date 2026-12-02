@@ -4,7 +4,7 @@ date: 2026-10-30T09:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengapa garis singgung persekutuan dua lingkaran begitu mudah digambar asal-asalan di papan tulis, dan bagaimana TikZ memaksa saya jujur pada geometrinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "geometri", "lingkaran", "bangun datar"]
 categories: ["Matematika"]
 math:

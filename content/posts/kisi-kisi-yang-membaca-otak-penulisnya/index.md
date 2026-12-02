@@ -5,7 +5,7 @@ date: 2026-10-30T23:20:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menyusun kisi-kisi penilaian sumatif biasanya pekerjaan akhir pekan yang menyiksa. Ternyata AI bisa membantu, asalkan saya yang tetap pegang peta kompetensi dan AI yang duduk di kursi asisten, bukan pengarang."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Kisi-Kisi", "Asesmen", "AI"]
 categories: ["AI dalam Pendidikan"]
 math:

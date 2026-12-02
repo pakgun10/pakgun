@@ -4,7 +4,7 @@ date: 2026-10-30T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Seorang siswa menyembunyikan jarinya di bawah meja saat berhitung. Cerita tentang kenapa menghitung dengan jari bukan tanda kemampuan yang buruk, tapi metode yang perlu dikembangkan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["numerasi", "jari", "hitung cepat", "matematika dasar"]
 categories: ["Pembelajaran Matematika"]
 math:

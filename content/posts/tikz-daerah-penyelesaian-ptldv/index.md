@@ -4,7 +4,7 @@ date: 2026-10-30T21:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Garis batas, arsiran, dan titik uji: bagaimana TikZ memaksa saya jujur soal daerah penyelesaian pertidaksamaan linear dua variabel."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Pertidaksamaan", "Program Linear"]
 categories: ["Matematika", "TikZ"]
 math:

@@ -4,8 +4,7 @@ date: 2026-10-30T14:35:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sudut berpelurus dan berpenyiku sering tertukar di kepala siswa. Cerita mengajarkan bedanya lewat gambar TikZ yang jujur pada garis lurus dan jumlah sudutnya."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Sudut", "Berpelurus", "Berpenyiku", "Geometri", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

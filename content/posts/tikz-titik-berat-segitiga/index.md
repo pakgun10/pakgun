@@ -4,7 +4,7 @@ date: 2026-10-30T20:59:22+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tiga garis tinggi yang wajib tepat bertemu di satu titik, dan bagaimana TikZ memaksa saya jujur tentang posisi titik berat segitiga."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Geometri", "Segitiga"]
 categories: ["Matematika", "TikZ"]
 math:

@@ -4,7 +4,7 @@ date: 2026-10-30T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sebelum siswa saya duduk di depan komputer ANBK, kami berlatih dulu lewat simulasi CBT sederhana buatan sendiri. Cerita kenapa kebiasaan klik ternyata lebih menentukan daripada hafalan rumus."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["ANBK", "CBT", "asesmen", "teknologi pendidikan"]
 categories: ["Teknologi Pendidikan"]
 math:

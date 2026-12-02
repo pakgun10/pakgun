@@ -4,8 +4,7 @@ date: 2026-10-30T12:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Jajargenjang sering digambar miring sembarangan sampai sisi-sisinya tidak lagi sama panjang. Cerita mengajarkan sifat jajargenjang lewat gambar TikZ yang jujur pada koordinatnya."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Jajargenjang", "Geometri", "Bangun Datar", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 
