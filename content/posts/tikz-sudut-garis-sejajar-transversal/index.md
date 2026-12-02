@@ -4,8 +4,7 @@ date: 2026-10-26T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Siswa saya hafal nama pasangan sudut pada garis sejajar, tapi salah menunjuk pasangannya di gambar. Di tulisan ini saya menggambar satu transversal memotong dua garis sejajar dengan TikZ, lengkap dengan busur dan warna yang membedakan sehadap, berseberangan, dan sepihak."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Garis Sejajar", "Sudut", "Geometri", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

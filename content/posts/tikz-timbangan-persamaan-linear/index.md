@@ -4,7 +4,7 @@ date: 2026-10-25T23:40:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Model timbangan dua lengan adalah cara klasik menjelaskan persamaan linear. Tapi timbangan yang digambar asal-asalan justru merusak logikanya. Begini cara saya menggambarnya dengan TikZ agar keseimbangannya jujur."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "persamaan-linear", "aljabar", "bahan ajar"]
 categories: ["Matematika", "TikZ-Persamaan-Linear"]
 math:

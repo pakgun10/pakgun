@@ -4,7 +4,7 @@ date: 2026-10-26T14:05:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Barisan aritmetika lebih mudah dipahami siswa ketika pola pertambahannya terlihat. Cerita menggambar tangga titik barisan dengan TikZ yang jujur pada jarak antar titiknya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Barisan dan Deret", "Media Pembelajaran"]
 categories: ["Matematika", "TikZ"]
 math: 

@@ -4,8 +4,7 @@ date: 2026-10-26T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Siswa saya menggambar balok seperti kotak pipih karena semua rusuk digambar sama tebal. Di tulisan ini saya membedakan rusuk yang terlihat dan yang tersembunyi dengan garis putus-putus di TikZ, supaya gambar baloknya jujur dan bisa dipakai menghitung."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Balok", "Bangun Ruang", "Garis Putus-putus", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

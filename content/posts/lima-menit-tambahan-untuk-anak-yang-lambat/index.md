@@ -4,8 +4,7 @@ date: 2026-10-26T20:20:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ada murid yang selalu paling akhir selesai, tapi tidak pernah berhenti melangkah. Refleksi tentang kecepatan, diferensiasi sederhana, dan soal yang akhirnya saya beri waktu sendiri."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Diferensiasi", "Pembelajaran Matematika", "Kecepatan Belajar"]
 categories: ["Pembelajaran Matematika"]
 

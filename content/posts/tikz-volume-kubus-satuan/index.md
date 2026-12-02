@@ -4,7 +4,7 @@ date: 2026-10-26T22:32:07+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sebelum siswa hafal rumus volume balok, mereka perlu melihat dulu bahwa volume hanyalah menghitung kubus satuan. Catatan kecil tentang menggambar susunan kubus dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Geometri", "Bangun Ruang", "Volume"]
 categories: ["Matematika", "TikZ"]
 math: 

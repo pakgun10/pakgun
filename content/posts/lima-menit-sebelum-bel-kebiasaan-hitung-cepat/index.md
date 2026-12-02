@@ -4,7 +4,7 @@ date: 2026-10-26T00:37:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Latihan hitung cepat lima menit setiap hari di kelas saya: dari hasil pretest yang memalukan sampai siswa yang minta tambah soal. Cerita dan cara saya menata rutinitas numerasi sederhana."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["numerasi", "hitung cepat", "kebiasaan", "SMP"]
 categories: ["Pembelajaran Matematika"]
 math:

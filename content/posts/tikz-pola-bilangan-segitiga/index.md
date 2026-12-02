@@ -4,7 +4,7 @@ date: 2026-10-25T21:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengenalkan pola bilangan segitiga lewat susunan titik yang digambar rapi dengan TikZ — supaya rumus $T_n = \frac{n(n+1)}{2}$ lahir dari gambar, bukan dari hafalan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "pola-bilangan", "aritmetika", "bahan ajar"]
 categories: ["Matematika", "TikZ-Pola-Bilangan"]
 math:

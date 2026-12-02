@@ -5,7 +5,7 @@ date: 2026-12-02T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Selama bertahun-tahun saya menutup penjelasan dengan 'Ada yang belum paham?' dan membaca keheningan kelas sebagai tanda semua sudah mengerti — sampai nilai ulangan membuktikan sebaliknya, dan saya belajar bertanya dengan cara yang berbeda."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 

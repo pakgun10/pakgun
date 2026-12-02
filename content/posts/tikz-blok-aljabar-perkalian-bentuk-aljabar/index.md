@@ -4,7 +4,7 @@ date: 2026-10-26T21:15:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Model blok luas adalah cara klasik menjelaskan perkalian (x+2)(x+3). Tapi gambar yang kotak-kotaknya tidak sama besar justru merusak logikanya. Begini cara saya menggambarnya dengan TikZ agar setiap kotak jujur ukurannya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "aljabar", "perkalian", "bahan ajar"]
 categories: ["Matematika", "TikZ-Perkalian-Aljabar"]
 math:

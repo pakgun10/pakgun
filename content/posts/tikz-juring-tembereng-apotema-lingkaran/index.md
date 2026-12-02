@@ -4,8 +4,7 @@ date: 2026-10-26T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Siswa saya menyebut satu daerah arsiran lingkaran dengan tiga nama sekaligus: juring, tembereng, dan apotema. Di tulisan ini saya menggambar ketiganya dengan TikZ — juring sebagai potongan dari pusat, tembereng sebagai daerah antara tali busur dan busur, dan apotema sebagai jarak tegak lurus dari pusat ke tali busur — lengkap dengan angka yang bisa dihitung."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Lingkaran", "Juring", "Tembereng", "Apotema", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

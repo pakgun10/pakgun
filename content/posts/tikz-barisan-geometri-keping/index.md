@@ -4,7 +4,7 @@ date: 2026-10-26T16:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Barisan geometri sering diajarkan hanya sebagai rumus rasio. Dengan TikZ, saya menggambarnya sebagai kepingan yang terus berlipat — supaya siswa melihat $2, 4, 8, 16$ sebagai pertumbuhan nyata, bukan deretan angka yang dihafal."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "barisan geometri", "pola bilangan", "bahan ajar"]
 categories: ["Matematika", "TikZ-Barisan-Geometri"]
 math:

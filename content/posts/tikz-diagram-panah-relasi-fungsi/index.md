@@ -4,8 +4,7 @@ date: 2026-10-26T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Siswa saya sering menggambar diagram panah relasi seperti spaghetti: panahnya bersilangan, arahnya terbalik, dan tidak jelas mana domain dan mana kodomain. Di tulisan ini saya menggambar diagram panah yang rapi dengan TikZ — dua oval, anggota yang sejajar, dan panah yang hanya berjalan satu arah."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Relasi", "Fungsi", "Diagram Panah", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

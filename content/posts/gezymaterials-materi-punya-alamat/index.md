@@ -4,7 +4,7 @@ date: 2026-10-26T07:47:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Soal dan modul yang tersimpan di lima tempat berbeda sama saja dengan tidak tersimpan. Cerita bagaimana GezyMaterials lahir dari satu soal latihan yang lupa dibawa ke kelas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["gezytech", "teknologi pendidikan", "manajemen materi"]
 categories: ["Teknologi Pendidikan", "GezyTech-Materials"]
 math:

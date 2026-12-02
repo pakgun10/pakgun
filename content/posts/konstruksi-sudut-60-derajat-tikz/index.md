@@ -4,7 +4,7 @@ date: 2026-10-26T08:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ketika busur derajat di kelas bacaannya beragam, saya mengajak siswa mengonstruksi sudut 60 derajat dengan jangka — dan mengulang konstruksi yang sama di TikZ supaya gambar soal jujur."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "geometri", "konstruksi sudut", "jangka", "matematika smp"]
 categories: ["Matematika"]
 math:

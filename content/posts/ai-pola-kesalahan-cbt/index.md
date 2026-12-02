@@ -4,7 +4,7 @@ date: 2026-10-26T09:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Setiap jawaban salah di CBT punya pola kalau kita mau membacanya. Di tulisan ini saya cerita bagaimana AI membantu saya mengelompokkan kesalahan siswa menjadi peta kesulitan belajar yang bisa ditindaklanjuti."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["AI", "CBT", "asesmen", "diagnosis", "GezyTech"]
 categories: ["AI dalam Pendidikan"]
 math:

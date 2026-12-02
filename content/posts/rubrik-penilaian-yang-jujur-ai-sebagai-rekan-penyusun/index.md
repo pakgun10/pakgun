@@ -4,7 +4,7 @@ date: 2026-10-26T06:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Bertahun-tahun saya menilai jawaban uraian dengan perasaan: yang rapi dapat nilai bagus, yang coret-coret dikurangi. Rubrik saya cuma formalitas. Baru ketika AI membantu menyusun kriteria yang operasional, saya sadar rubrik lama saya tidak pernah benar-benar jujur."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Penilaian", "Rubrik", "AI dalam Pendidikan"]
 categories: ["AI dalam Pendidikan"]
 math:

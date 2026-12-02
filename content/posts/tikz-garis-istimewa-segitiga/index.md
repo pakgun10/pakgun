@@ -4,8 +4,7 @@ date: 2026-10-26T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Siswa saya mengira garis tinggi, garis berat, dan garis bagi segitiga itu tiga nama untuk satu garis yang sama. Di tulisan ini saya menggambar ketiganya pada satu segitiga dengan TikZ, lengkap dengan tanda siku, tanda sama panjang, dan busur yang membedakan ketiganya."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Segitiga", "Garis Istimewa", "Geometri", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

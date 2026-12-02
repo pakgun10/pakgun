@@ -3,8 +3,7 @@ date: 2026-10-27T13:15:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dua siswa menjawab benar, tapi satu menulis tiga baris dan satu menulis setengah halaman. Artikel ini bercerita tentang apa yang saya lewatkan bertahun-tahun karena hanya menandai hasil akhir."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Pembelajaran Matematika", "Asesmen", "Penilaian Proses", "Kelas VII"]
 categories: ["Pembelajaran Matematika"]
 

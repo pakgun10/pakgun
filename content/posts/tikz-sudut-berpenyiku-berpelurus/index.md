@@ -4,8 +4,7 @@ date: 2026-10-26T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Di kelas VII, sudut berpenyiku dan berpelurus adalah dua pasangan yang paling sering tertukar: satu berjumlah 90 derajat, satu lagi 180 derajat, tetapi gambarnya di papan tulis sering tampak sama. Di tulisan ini saya menggambar keduanya dengan TikZ — busur yang berbeda, label yang jelas, dan satu contoh hitung untuk masing-masing."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Sudut", "Berpenyiku", "Berpelurus", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 
