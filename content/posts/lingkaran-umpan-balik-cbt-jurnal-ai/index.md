@@ -4,8 +4,7 @@ date: 2026-10-31T01:35:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Hasil CBT bilang materi mana yang gagal, jurnal mengajar saya bilang materi itu diajarkan seperti apa. Minggu lalu saya coba satukan keduanya dan biarkan AI menjadi jembatannya. Ini ceritanya."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["AI dalam Pendidikan", "Asesmen", "Refleksi Mengajar"]
 categories: ["AI dalam Pendidikan"]
 

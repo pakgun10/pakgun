@@ -4,8 +4,7 @@ date: 2026-10-31T09:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Belah ketupat dan layang-layang sering tertukar di gambar soal. Cerita menggambar keduanya dengan TikZ, dengan diagonal yang benar-benar berpotongan tegak lurus."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Belah Ketupat", "Layang-Layang", "Geometri", "Bangun Datar"]
 categories: ["Matematika", "TikZ"]
 

@@ -5,8 +5,7 @@ date: 2026-10-31T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman perkalian bilangan negatif untuk kelas VII: mengapa minus kali minus menghasilkan plus, dibuktikan lewat pola, garis bilangan, dan sifat distributif — bukan sekadar dihafal."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Bilangan Negatif", "Perkalian", "Bilangan Bulat", "Kelas VII"]
 categories: ["Matematika"]
 

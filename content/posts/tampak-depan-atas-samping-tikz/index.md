@@ -4,7 +4,7 @@ date: 2026-10-31T06:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Bagaimana saya mengajarkan tampak bangun ruang lewat kubus susun dan gambar TikZ yang jujur pada posisi pengamat."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "bangun ruang", "geometri", "media pembelajaran"]
 categories: ["Matematika", "TikZ"]
 math:

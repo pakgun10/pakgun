@@ -4,7 +4,7 @@ date: 2026-10-31T08:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Selembar kardus, dua warna spidol, dan magnet kulkas: bagaimana alat manipulatif paling murah di kelas saya akhirnya membuat operasi bilangan bulat terasa seperti permainan yang punya aturan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Bilangan Bulat", "Media Pembelajaran", "Kelas VII"]
 categories: ["Pembelajaran Matematika"]
 math:

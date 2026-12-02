@@ -4,7 +4,7 @@ date: 2026-10-31T05:37:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menulis modul ajar dengan LaTeX ternyata mengajarkan pelajaran pemrograman: kalau satu berkas harus mengerjakan semuanya, ia akan gagal mengerjakan semuanya. Catatan kecil soal bundel, fungsi, dan kelas tujuh."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["LaTeX", "Modul Ajar", "Organisasi Berkas", "Media Pembelajaran"]
 categories: ["LaTeX"]
 math:

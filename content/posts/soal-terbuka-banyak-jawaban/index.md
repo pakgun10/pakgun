@@ -4,8 +4,7 @@ date: 2026-10-31T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Selama bertahun-tahun saya percaya soal matematika harus punya satu jawaban. Sampai sebuah soal keliling bangun datar membuka diskusi yang tidak pernah saya bayangkan."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Soal Terbuka", "Open-Ended", "Pembelajaran Matematika", "Asesmen", "Diskusi Kelas"]
 categories: ["Pembelajaran Matematika"]
 

@@ -5,8 +5,7 @@ date: 2026-10-31T03:45:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajarkan kekongruenan di kelas IX sering berhenti pada hafalan syarat. Dengan menggambar dua segitiga kongruen di TikZ, tanda kaki sisi, busur sudut, dan posisi bangun bisa dibuat jujur — dan miskonsepsi 'sama bentuk berarti kongruen' jadi kepagihan yang bisa didiskusikan."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Kekongruenan", "Segitiga", "TikZ", "Kelas IX"]
 categories: ["Matematika"]
 

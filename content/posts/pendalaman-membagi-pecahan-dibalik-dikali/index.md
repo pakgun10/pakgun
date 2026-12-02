@@ -5,8 +5,7 @@ date: 2026-10-31T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman pembagian pecahan untuk kelas VII: mengapa membagi dengan pecahan sama dengan mengalikan kebalikannya, dibuktikan lewat arti membagi dan cek balik — bukan sekadar hafalan dibalik lalu dikali."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Pecahan", "Pembagian Pecahan", "Bilangan Rasional", "Kelas VII"]
 categories: ["Matematika"]
 
