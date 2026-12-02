@@ -1,0 +1,39 @@
+\documentclass[tikz,border=12pt]{standalone}
+\usepackage{tikz}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{biru}{HTML}{7DD3FC}
+\definecolor{merah}{HTML}{FCA5A5}
+\definecolor{putih}{HTML}{FFFFFF}
+\begin{document}
+\pagecolor{bg}
+\begin{tikzpicture}[scale=1.0]
+% 21 (biru): dua garis puluhan, satu garis satuan -- arah naik ke kanan
+\foreach \x in {0,0.9} {\draw[very thick,biru] (\x,0) -- (\x+6,6);}
+\draw[very thick,biru] (5.2,0) -- (11.2,6);
+% 23 (merah): dua garis puluhan, tiga garis satuan -- arah turun ke kanan
+\foreach \x in {-1.1,-0.2} {\draw[very thick,merah] (\x,6) -- (\x+6,0);}
+\foreach \x in {4.6,5.4,6.2} {\draw[very thick,merah] (\x,6) -- (\x+6,0);}
+% titik potong: dihitung dari persamaan garis, bukan ditebak
+\fill[aksen] (2.450,2.450) circle (3.4pt);
+\fill[aksen] (2.900,2.900) circle (3.4pt);
+\fill[aksen] (2.900,2.000) circle (3.4pt);(3.350,2.450) circle (3.4pt);
+\fill[aksen] (5.300,5.300) circle (3.4pt);
+\fill[aksen] (5.700,5.700) circle (3.4pt);
+\fill[aksen] (6.100,6.100) circle (3.4pt);
+\fill[aksen] (5.750,4.850) circle (3.4pt);
+\fill[aksen] (6.150,5.250) circle (3.4pt);
+\fill[aksen] (6.550,5.650) circle (3.4pt);
+\fill[aksen] (5.050,-0.150) circle (3.4pt);(5.500,0.300) circle (3.4pt);
+\fill[aksen] (7.900,2.700) circle (3.4pt);
+\fill[aksen] (8.300,3.100) circle (3.4pt);(8.700,3.500) circle (3.4pt);
+% label hasil per pita diagonal
+\node[putih,font=\Large\bfseries] at (1.05,4.15) {4};
+\node[putih,font=\Large\bfseries] at (5.05,5.45) {8};
+\node[putih,font=\Large\bfseries] at (8.05,3.15) {3};
+% label faktor dan hasil
+\node[biru,font=\bfseries\large,anchor=east] at (-0.55,-0.15) {21};
+\node[merah,font=\bfseries\large,anchor=west] at (11.35,6.05) {23};
+\node[aksen,font=\bfseries\Large,anchor=west] at (11.3,0.6) {$=483$};
+\end{tikzpicture}
+\end{document}
