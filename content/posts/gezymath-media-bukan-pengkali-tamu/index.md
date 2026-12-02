@@ -4,8 +4,7 @@ date: 2026-10-23T23:50:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ada satu momen di lab komputer yang membuat saya sadar: aplikasi media matematika yang sekadar jadi pengisi waktu tidak akan pernah dipakai siswa dengan sungguh-sungguh. Cerita tentang cara saya merancang GezyMath agar tetangga erat dengan materi kelas."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Media Pembelajaran", "Teknologi Pendidikan", "GezyTech"]
 categories: ["Teknologi Pendidikan"]
 

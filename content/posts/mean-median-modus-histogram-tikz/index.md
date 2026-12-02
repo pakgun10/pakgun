@@ -4,8 +4,7 @@ date: 2026-10-24T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman seri statistika TikZ: menghitung rata-rata, median, dan modus dari data nilai yang sama, lalu menggambar ketiganya sebagai garis tegak di atas histogram — dan membaca apa kata gambarnya."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Statistika", "Mean", "Median", "Modus", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

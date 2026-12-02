@@ -4,8 +4,7 @@ date: 2026-10-23T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Setiap akhir semester saya selalu kewalahan menulis narasi raport dari catatan observasi yang acak-acakan. Semester ini saya coba minta bantuan AI — dengan aturan main yang ketat, supaya yang menulis tetap saya."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["AI dalam Pendidikan", "Asesmen", "Raport", "Pengalaman Mengajar", "Penilaian"]
 categories: ["AI dalam Pendidikan"]
 

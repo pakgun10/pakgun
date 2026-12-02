@@ -4,8 +4,7 @@ date: 2026-10-24T08:05:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Selama bertahun-tahun saya mengajarkan a²+b²=c² sebagai rumus yang dihafal. Tahun ini saya coba hal lain: membiarkan siswa menemukan sendiri bukti Pythagoras lewat gambar persegi di atas sisi segitiga — sebagian saya gambar dengan TikZ."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Matematika", "TikZ", "Geometri", "Teorema Pythagoras", "Bukti Visual", "Kelas VIII"]
 categories: ["Matematika"]
 

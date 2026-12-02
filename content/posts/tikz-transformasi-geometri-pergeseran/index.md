@@ -4,7 +4,7 @@ date: 2026-10-24T06:05:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Materi transformasi sering diajarkan dengan gambar yang asal geser: titik pindah, panah ditempel, selesai. Pakai TikZ, gambar pergeseran bisa dibuat persis sepanjang vektornya — dan justru ketelitian itu yang mengajarkan konsepnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Transformasi Geometri"]
 categories: ["Matematika"]
 math:

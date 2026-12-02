@@ -5,7 +5,7 @@ date: 2026-12-02T16:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Senin pagi saya menulis satu barisan bilangan di sudut papan dan membiarkannya di sana seminggu penuh tanpa jawaban — dan ternyata pertanyaan yang tidak dijawab justru yang paling lama tinggal di kepala murid."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 

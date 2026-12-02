@@ -4,8 +4,7 @@ date: 2026-10-24T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lanjutan seri statistika TikZ: mengubah data nilai berkelompok menjadi histogram dan poligon frekuensi — tanpa celah antar batang, tanpa skala yang menipu."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Statistika", "Histogram", "Poligon Frekuensi", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

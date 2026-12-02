@@ -4,8 +4,7 @@ date: 2026-10-24T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Lanjutan seri statistika TikZ: menggambar diagram batang dan diagram garis dari data kelas yang nyata — dengan skala sumbu yang jujur dan pola kode yang siap pakai ulang."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Statistika", "Diagram Batang", "Diagram Garis", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

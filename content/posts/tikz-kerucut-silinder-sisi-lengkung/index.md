@@ -4,7 +4,7 @@ date: 2026-10-24T09:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Melanjutkan petualangan TikZ di kelas: kali ini giliran kerucut dan silinder, bangun ruang yang sisi lengkungnya bikin garis bantu guru pusing. Cara saya menyusun kodenya, plus trik elips agar gambarnya jujur."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "media pembelajaran"]
 categories: ["Matematika"]
 math:
