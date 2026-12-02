@@ -4,7 +4,7 @@ date: 2026-10-24T09:05:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajarkan peluang lewat ruang sampel dua dadu yang digambar rapi dengan TikZ — supaya siswa melihat kepastian sebelum berbicara kebetulan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "peluang", "statistika", "bahan ajar"]
 categories: ["Matematika", "TikZ-Peluang"]
 math:

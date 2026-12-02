@@ -4,7 +4,7 @@ date: 2026-10-25T17:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Diagram batang yang digambar tangan sering melenceng skalanya. Cerita cara saya membuat diagram batang data nilai ulangan yang jujur dan konsisten dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "diagram batang", "statistika"]
 categories: ["Matematika", "TikZ-Statistika-Diagram-Batang"]
 math:

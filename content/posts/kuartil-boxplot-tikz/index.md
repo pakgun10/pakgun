@@ -4,7 +4,7 @@ date: 2026-10-24T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman seri statistika TikZ: dari 32 nilai mentah kelas 8C dihitung kuartil Q1, Q2, Q3 lalu kelima angka ringkasan digambar sebagai diagram kotak-garis — cara tercepat membaca sebaran data tanpa melihat satu per satu."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["TikZ", "Statistika", "Kuartil", "Box Plot", "Diagram Kotak-Garis", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]

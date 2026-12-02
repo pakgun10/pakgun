@@ -4,7 +4,7 @@ date: 2026-12-01T14:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menggambar papan ular tangga 10x10 dengan TikZ dan memakainya untuk membahas pola bilangan, peluang, dan petak yang bermakna di kelas matematika."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "papan ular tangga", "pola bilangan", "peluang"]
 categories: ["Matematika"]
 math:

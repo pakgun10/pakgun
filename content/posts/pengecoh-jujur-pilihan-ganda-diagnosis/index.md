@@ -4,7 +4,7 @@ date: 2026-10-24T09:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pilihan ganda sering dianggap soal murah yang gampang ditebak. Padahal kalau pengecohnya dirancang dari miskonsepsi nyata siswa, satu soal bisa bercerita panjang tentang apa yang sebenarnya terjadi di kepala anak-anak."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Asesmen", "Pilihan Ganda", "Miskonsepsi"]
 categories: ["Pembelajaran Matematika"]
 math:

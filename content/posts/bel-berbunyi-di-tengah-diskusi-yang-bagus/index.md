@@ -5,7 +5,7 @@ date: 2026-12-02T12:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Bel berbunyi tepat ketika kelas saya sedang berdebat apakah nol itu bilangan genap — dan dari perdebatan yang terpotong itu saya belajar bahwa jam pelajaran boleh berakhir, tetapi pikiran murid tidak harus ikut berhenti."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 

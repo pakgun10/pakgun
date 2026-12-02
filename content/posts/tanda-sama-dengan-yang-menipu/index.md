@@ -4,7 +4,7 @@ date: 2026-10-25T00:38:38+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tanda = ternyata punya banyak arti di kepala siswa SMP. Refleksi dari kelas tentang miskonsepsi tanda sama dengan dan bagaimana saya mencoba memperbaikinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["miskonsepsi", "aljabar", "tanda sama dengan", "kelas 7"]
 categories: ["Pembelajaran Matematika"]
 math:

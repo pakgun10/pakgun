@@ -5,7 +5,7 @@ draft: false
 authors:
 - Gunanto
 description: 'Pengalaman menyunting modul ajar hasil AI: kenapa draf pertama mesin tidak pernah cukup, dan kenapa justru di sanalah peran guru terlihat paling jelas.'
-featuredImage: featured-image.png
+featuredImage: "featured-image.webp"
 tags:
 - AI
 - modul ajar

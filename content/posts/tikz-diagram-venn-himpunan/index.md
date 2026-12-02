@@ -4,7 +4,7 @@ date: 2026-10-24T14:20:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Diagram Venn sering digambar asal: irisan yang tidak benar-benar beririsan, label yang melayang. Dengan TikZ, lingkaran himpunan bisa dibuat jujur secara geometri."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["TikZ", "Himpunan", "Diagram Venn", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]

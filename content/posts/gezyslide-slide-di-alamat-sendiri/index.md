@@ -4,7 +4,7 @@ date: 2026-10-24T09:15:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kenapa saya berhenti memikul laptop dari kelas ke kelas dan akhirnya membangun aplikasi slide sendiri yang bisa dibuka dari mana saja di sekolah."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["GezyTech", "slide", "media pembelajaran", "teknologi pendidikan"]
 categories: ["Teknologi Pendidikan"]
 math:
