@@ -4,7 +4,7 @@ date: 2026-10-23T17:45:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Cerita tentang bagaimana saya mengubah praktik remedial di kelas matematika: dari tanda merah yang membuat siswa malu menjadi kesempatan kedua yang benar-benar mereka manfaatkan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Remedial", "Asesmen", "Praktik Mengajar"]
 categories: ["Pembelajaran Matematika"]
 math:

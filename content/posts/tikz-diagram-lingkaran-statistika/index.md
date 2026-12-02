@@ -4,8 +4,7 @@ date: 2026-10-23T07:25:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Diagram lingkaran hasil gambar tangan sering menyesatkan proporsinya. Catatan Bagaimana saya beralih ke TikZ untuk statistika SMP — dari tabel frekuensi sampai sektor yang sudutnya dihitung sungguhan."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Statistika", "Diagram Lingkaran", "Bahan Ajar"]
 categories: ["Matematika", "TikZ"]
 

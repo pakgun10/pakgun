@@ -4,7 +4,7 @@ date: 2026-10-23T18:45:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Garis bilangan terlihat sederhana, tapi mudah digambar asal-asalan. Catatan kecil tentang cara saya menggambar garis bilangan bilangan bulat dengan TikZ agar jarak antar titiknya benar-benar proporsional."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Bilangan Bulat"]
 categories: ["Matematika", "TikZ"]
 math:

@@ -4,8 +4,7 @@ date: 2026-10-23T08:05:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Soal cerita tentang Doni bersepeda 12 km per jam tidak pernah bikin murid saya berdebat. Tapi begitu saya ganti jadi harga pegesek sigek paket di pasar Kurtu, kelas VII-C ramai seperti warung kopi. Catatan kecil tentang kekuatan konteks lokal dalam soal matematika."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Pembelajaran Matematika", "Soal Cerita", "Konteks Lokal", "Pengalaman Mengajar"]
 categories: ["Pembelajaran Matematika"]
 

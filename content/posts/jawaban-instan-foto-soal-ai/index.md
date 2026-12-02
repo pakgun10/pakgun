@@ -4,8 +4,7 @@ date: 2026-10-23T09:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Aplikasi AI bisa menjawab soal matematika dari satu foto. Catatan saya menghadapi kenyataan itu di kelas: dari marah, melawan, sampai akhirnya mengubah cara saya memberi tugas."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["AI dalam Pendidikan", "Asesmen", "PR Matematika", "Refleksi Guru"]
 categories: ["AI dalam Pendidikan", "Pembelajaran Matematika"]
 

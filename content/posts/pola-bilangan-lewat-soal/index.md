@@ -5,8 +5,7 @@ date: 2026-10-23T04:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Bahan ajar singkat pola bilangan untuk kelas VIII lengkap dengan empat contoh soal berjenjang beserta pembahasannya — dari pola ganjil hingga menentukan rumus suku ke-n."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["Pola Bilangan", "Latihan Soal", "Bahan Ajar"]
 categories: ["Bahan Ajar"]
 

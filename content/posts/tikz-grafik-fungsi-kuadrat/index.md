@@ -4,8 +4,7 @@ date: 2026-10-23T04:25:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Melanjutkan petualangan TikZ: grafik fungsi kuadrat untuk bahan ajar dan soal. Dari masalah titik puncak yang melenceng sampai menemukan trik domain dan titik bantu agar parabola tidak bertentangan dengan pertanyaannya sendiri."
-featuredImage: "featured-image.png"
-
+featuredImage: "featured-image.webp"
 tags: ["LaTeX", "TikZ", "Fungsi Kuadrat", "Bahan Ajar"]
 categories: ["Matematika"]
 

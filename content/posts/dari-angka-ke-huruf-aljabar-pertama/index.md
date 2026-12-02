@@ -4,7 +4,7 @@ date: 2026-10-23T09:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Huruf di matematika bukan sekadar 'angka yang belum diketahui'. Cerita dari kelas saya tentang perjuangan siswa kelas VII saat pertama kali bertemu aljabar — dan cara saya meresponsnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["aljabar", "miskonsepsi", "matematika SMP"]
 categories: ["Pembelajaran Matematika"]
 math:

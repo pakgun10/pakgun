@@ -4,7 +4,7 @@ date: 2026-10-23T08:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Satu papan tulis mini per kelompok membuat siswa yang biasanya diam akhirnya ikut menulis dan menjelaskan. Catatan kecil dari kelas matematika saya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["diskusi kelompok", "papan tulis mini", "pembelajaran aktif"]
 categories: ["Pembelajaran Matematika"]
 math:

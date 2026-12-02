@@ -4,7 +4,7 @@ date: 2026-10-23T15:40:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pengalaman menggambar jaring-jaring kubus, balok, dan limas dengan TikZ supaya siswa bisa melihat sendiri bagaimana bangun ruang terbentuk dari bidang datar."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Geometri", "Bangun Ruang"]
 categories: ["Matematika"]
 math:
