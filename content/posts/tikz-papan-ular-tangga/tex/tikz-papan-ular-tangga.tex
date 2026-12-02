@@ -1,0 +1,41 @@
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\definecolor{bgdark}{HTML}{171D2B}
+\definecolor{acc}{HTML}{F7B538}
+\definecolor{boardcell}{HTML}{232B3E}
+\definecolor{cellline}{HTML}{3D4964}
+\definecolor{ladcol}{HTML}{4ADE80}
+\definecolor{snkcol}{HTML}{F87171}
+\begin{document}
+\begin{tikzpicture}[x=0.78cm,y=0.78cm,text=white,font=\sffamily]
+  \pagecolor{bgdark}
+  % papan 10x10
+  \fill[boardcell] (0,0) rectangle (10,10);
+  \foreach \i in {0,...,10} {
+    \draw[cellline,line width=0.5pt] (\i,0) -- (\i,10);
+    \draw[cellline,line width=0.5pt] (0,\i) -- (10,\i);
+  }
+  % nomor boustrophedon: baris 0 (paling bawah) berisi 1..10 dari kiri
+  \foreach \r in {0,...,9} {
+    \foreach \c in {0,...,9} {
+      \pgfmathtruncatemacro{\n}{\r*10 + ifthenelse(mod(\r,2)==0, \c+1, 10-\c)}
+      \node[font=\sffamily\scriptsize] at (\c+0.5,\r+0.22) {\n};
+    }
+  }
+  % tangga: 4 -> 25 ; posisi 4 = kolom 4 (baris 0, x=4.5,y=0.6), 25 = baris 2 genap? 25: r=2, c genap mod2==0 -> c+1=5 -> c=4 ; x=4.5,y=2.6
+  % tangga dari sel 4 (x=3.5,y=0.5) ke sel 25 (x=4.5,y=2.5)
+  \draw[acc,line width=1.6pt] (3.22,0.42) -- (4.22,2.92);
+  \draw[acc,line width=1.6pt] (3.78,0.42) -- (4.78,2.92);
+  \foreach \t in {0.18,0.42,0.66,0.9} {
+    \draw[acc,line width=1pt] ($(3.22,0.42)!\t!(4.22,2.92)$) -- ($(3.78,0.42)!\t!(4.78,2.92)$);
+  }
+  % ular: 48 -> 16. 48: r=4 genap -> c+1=8 -> c=7, x=7.5 y=4.6 ; 16: r=1 ganjil -> 10-c=6 -> c=4, x=4.5 y=1.6
+  \draw[snkcol,line width=1.8pt] (7.6,4.5) .. controls (8.6,3.6) and (5.4,3.0) .. (4.5,1.7);
+  \fill[snkcol] (4.5,1.7) circle (0.14);
+  % label
+  \node[font=\sffamily\small, text=ladcol] at (7.0,-0.45) {Tangga: 4 $\rightarrow$ 25};
+  \node[font=\sffamily\small, text=snkcol] at (7.0,-0.95) {Ular: 48 $\rightarrow$ 16};
+  \node[font=\sffamily\small, text=acc] at (5,10.45) {Papan Ular Tangga 10 $\times$ 10};
+\end{tikzpicture}
+\end{document}
