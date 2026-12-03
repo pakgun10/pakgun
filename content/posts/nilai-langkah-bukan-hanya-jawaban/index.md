@@ -1,3 +1,4 @@
+---
 title: "Nilai yang Bersembunyi di Balik Tinta Coretan: Menilai Langkah, Bukan Hanya Jawaban"
 date: 2026-10-27T13:15:00+07:00
 draft: false
