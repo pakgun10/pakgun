@@ -5,7 +5,7 @@ date: 2026-12-03T00:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Selama ini saya menggambar lingkaran di papan, menghapusnya, lalu menggambar lagi. Sejak murid menggeser titik sendiri di GeoGebra, gambar itu tidak lagi diam — dan mereka yang menemukan aturannya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "GeoGebra", "Pembelajaran Matematika"]
 categories: ["Teknologi Pendidikan"]
 

@@ -5,7 +5,7 @@ date: 2026-12-03T08:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "AI membuatkan saya soal cerita yang rapi lengkap dengan kunci jawaban — tetapi harganya harga dari entah mana, dan murid saya yang pertama kali menyadarinya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "AI untuk Guru", "Soal Cerita"]
 categories: ["Teknologi Pendidikan"]
 

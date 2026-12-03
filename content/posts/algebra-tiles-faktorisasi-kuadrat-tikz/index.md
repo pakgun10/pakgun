@@ -4,7 +4,7 @@ date: 2026-12-02T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ketika siswa mengalami faktorisasi x² + 5x + 6 sebagai permainan melengkapi persegi panjang, bukan hafalan rumus. Ditambah cara menggambar algebra tiles yang jujur dengan TikZ."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "aljabar", "faktorisasi", "media-pembelajaran"]
 categories: ["Matematika"]
 math:

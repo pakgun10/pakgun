@@ -5,7 +5,7 @@ date: 2026-12-02T20:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Rencana mengajar saya hari itu rapi sekali — tiga halaman, menit demi menit. Sepuluh menit pertama sudah cukup untuk menunjukkan bahwa rencana itu tidak akan jalan, dan saya memutuskan membuangnya di tengah jalan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Refleksi Guru", "Pembelajaran Matematika"]
 categories: ["Refleksi"]
 

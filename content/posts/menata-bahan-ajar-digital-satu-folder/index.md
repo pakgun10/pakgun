@@ -5,7 +5,7 @@ date: 2026-12-03T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dulu saya menghabiskan sepuluh menit sebelum masuk kelas hanya untuk mencari satu lembar kerja di HP saya sendiri. Sejak bahan ajar saya punya satu folder dan satu pola nama, yang hilang tinggal alasan untuk terlambat."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Teknologi Pendidikan", "Bahan Ajar", "Guru Matematika"]
 categories: ["Teknologi Pendidikan"]
 ---

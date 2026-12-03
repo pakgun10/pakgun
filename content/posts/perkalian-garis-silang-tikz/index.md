@@ -4,7 +4,7 @@ date: 2026-12-02T19:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Metode perkalian garis silang sering saya tunjukkan sekilas di papan tulis, dan gambarnya hampir selalu berantakan. Kemarin saya akhirnya duduk dan menggambarnya dengan TikZ — dan ternyata justru di titik perpotongan itulah TikZ paling membantu saya jujur."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "perkalian", "metode alternatif", "media pembelajaran"]
 categories: ["Matematika"]
 
