@@ -1,0 +1,44 @@
+\documentclass{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{tikz}
+\usepackage{amsmath}
+
+\begin{document}
+
+Untuk menggambar bintang lima (pentagram) yang rapi, cukup satu perintah
+\verb|\foreach|: berjalan pada lima titik keliling lingkaran, tetapi melompat
+dua langkah setiap kali (indeks bertambah 2 modulo 5).
+
+\begin{center}
+\begin{tikzpicture}[scale=2.6]
+  % titik-titik keliling: sudut 90 + 72*k
+  \foreach \k in {0,1,2,3,4} {
+    \coordinate (P\k) at ({90 + 72*\k}:1);
+  }
+  % pentagram: 0 -> 2 -> 4 -> 1 -> 3 -> 0
+  \draw[line width=1.1pt, blue!60!black]
+    (P0) -- (P2) -- (P4) -- (P1) -- (P3) -- cycle;
+  \foreach \k in {0,1,2,3,4} {
+    \fill[red] (P\k) circle (1.6pt);
+    \node[anchor=270 + 72*\k] at ({90 + 72*\k}:1.14) {$P_\k$};
+  }
+  \draw[gray, dashed] (0,0) circle (1);
+\end{tikzpicture}
+\end{center}
+
+Penulisan eksplisit dengan koordinat polar, tanpa \verb|\foreach|:
+
+\begin{center}
+\begin{tikzpicture}[scale=2.6]
+  \draw[line width=1.1pt, blue!60!black]
+    (90:1) -- (234:1) -- (18:1) -- (162:1) -- (306:1) -- cycle;
+\end{tikzpicture}
+\end{center}
+
+Perhatikan: sudut-sudutnya berurutan $90^\circ \to 234^\circ \to 18^\circ \to
+162^\circ \to 306^\circ$, yaitu setiap kali melompat $144^\circ = 2 \times
+72^\circ$. Karena $144 \times 5 = 720 = 2 \times 360$, garis tertutup kembali
+ke titik awal setelah lima lompatan. Itulah sebabnya poligon bintang
+\{$5/2$\} bisa digambar dalam satu perintah \verb|-- ... cycle|.
+
+\end{document}
