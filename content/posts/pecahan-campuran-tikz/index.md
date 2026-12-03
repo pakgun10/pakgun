@@ -4,7 +4,7 @@ date: 2026-12-02T20:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajar pecahan campuran bukan soal menghafal cara membagi pembilang dengan penyebut, tapi soal melihat bahwa 7/4 memang lebih dari satu. Model batang TikZ membuat itu kelihatan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["matematika", "tikz", "pecahan", "media pembelajaran"]
 categories: ["Matematika"]
 math:
