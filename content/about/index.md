@@ -30,5 +30,4 @@ Semua tulisan di blog ini boleh dibaca dan dibagikan untuk keperluan pendidikan 
 ## Kontak
 
 * Email: [gunanto1010@gmail.com](mailto:gunanto1010@gmail.com)
-* GitHub: [pakgun10](https://github.com/pakgun10)
 * Portal aplikasi: [pakgun.web.id](https://pakgun.web.id/)
