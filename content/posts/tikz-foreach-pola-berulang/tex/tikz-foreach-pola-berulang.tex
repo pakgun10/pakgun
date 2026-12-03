@@ -1,0 +1,31 @@
+\documentclass[tikz]{standalone}
+\usepackage{xcolor}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{akun}{HTML}{F7B538}
+\definecolor{teks}{HTML}{F8FAFC}
+\definecolor{abu}{HTML}{94A3B8}
+\begin{document}
+\pagecolor{bg}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  % Segitiga titik: satu perintah \foreach, lima belas lingkaran
+  \foreach \k in {0,...,4} {
+    \foreach \j in {0,...,\k} {
+      \fill[akun] ({-4+0.8*\k}, {0.8*\j}) circle (0.16);
+    }
+  }
+  % kode sumber di atas
+  \node[teks, font=\ttfamily\large, anchor=west] at (-4.6, 5.2)
+    {\textbackslash foreach \textbackslash k in \{0,...,4\}};
+  \node[abu, font=\ttfamily\footnotesize, anchor=west] at (-4.6, 4.6)
+    {\textbackslash fill (\{-4+0.8*\textbackslash k\}, \{0.8*\textbackslash j\})};
+  % penjelasan jumlah titik per baris
+  \node[akun, font=\large, anchor=west] at (1.6, 0.0) {1};
+  \node[abu, font=\normalsize, anchor=west] at (2.15, 0.0) {titik di baris terbawah};
+  \node[akun, font=\large, anchor=west] at (1.6, 1.6) {2};
+  \node[abu, font=\normalsize, anchor=west] at (2.15, 1.6) {titik di baris di atasnya};
+  \node[akun, font=\large, anchor=west] at (1.6, 3.2) {5};
+  \node[abu, font=\normalsize, anchor=west] at (2.15, 3.2) {total 1+2+3+4+5 = 15};
+  \draw[abu, thick, ->] (1.45, 0.0) -- (0.1, 0.0);
+  \draw[abu, thick, ->] (1.45, 1.6) -- (0.6, 1.6);
+\end{tikzpicture}
+\end{document}
