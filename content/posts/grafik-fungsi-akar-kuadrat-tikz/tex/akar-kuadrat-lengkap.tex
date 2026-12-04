@@ -1,0 +1,25 @@
+\documentclass{article}
+\usepackage[active,tightpage]{preview}
+\usepackage{tikz}
+\PreviewEnvironment{tikzpicture}
+\usepackage{amsmath}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{ak}{HTML}{F7B538}
+\begin{document}
+\pagecolor{bg}
+\begin{tikzpicture}[scale=1.05,>=stealth]
+  \draw[very thick,->,white] (-0.8,0) -- (8.2,0) node[below,white] {$x$};
+  \draw[very thick,->,white] (0,-0.8) -- (0,4.2) node[left,white] {$y$};
+  \draw[dashed,white!45] (0,0) grid[step=0.5] (4,2);
+  \draw[ultra thick,ak,domain=0:4,samples=200] plot (\x,{sqrt(\x)});
+  \foreach \x/\y in {1/1,4/2} {
+    \fill[ak] (\x,{sqrt(\x)}) circle (2.2pt);
+    \draw[white,thin,dotted] (\x,{sqrt(\x)}) -- (\x,0);
+    \draw[white,thin,dotted] (\x,{sqrt(\x)}) -- (0,{sqrt(\x)});
+    \node[white,below] at (\x,0) {$\x$};
+  }
+  \node[white,below left] at (0,0) {$O$};
+  \node[ak,anchor=south west] at (2.6,3.2) {$y=\sqrt{x}$};
+  \node[white,anchor=south west,font=\footnotesize] at (0.1,4.15) {\phantom{x}};
+\end{tikzpicture}
+\end{document}
