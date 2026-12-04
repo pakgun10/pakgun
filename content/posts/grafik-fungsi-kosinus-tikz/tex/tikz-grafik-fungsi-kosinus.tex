@@ -1,0 +1,31 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{latar}{HTML}{171D2B}
+\begin{document}
+\pagecolor{latar}
+\begin{tikzpicture}[x=0.72cm,y=1.5cm]
+  % sumbu
+  \draw[white!60!latar, thin] (-1.2,-1.6) grid[step=1.5708] (13.6,1.9);
+  \draw[->, white] (-1.2,0) -- (13.6,0) node[below left] {$t$};
+  \draw[->, white] (0,-1.6) -- (0,1.9) node[left] {$h(t)$};
+  % tick periode
+  \foreach \p/\lbl in {1.5708/{$\tfrac14 T$},3.1416/{$\tfrac12 T$},4.7124/{$\tfrac34 T$},6.2832/{$T$},9.4248/{$\tfrac32 T$},12.5664/{$2T$}} {
+    \draw[white, thin] (\p,0.06) -- (\p,-0.06) node[below, yshift=-1pt] {\lbl};
+  }
+  \foreach \y in {-1,1} {
+    \draw[white, thin] (0.06,\y) -- (-0.06,\y) node[left] {\y};
+  }
+  % kurva kosinus
+  \draw[aksen, very thick, domain=0:12.56637, samples=300, smooth]
+    plot (\x, {cos(deg(\x))});
+  % titik kunci
+  \fill[white] (0,1) circle (2.6pt);
+  \fill[white] (3.1416,-1) circle (2.6pt);
+  \fill[white] (6.2832,1) circle (2.6pt);
+  \fill[white] (9.4248,-1) circle (2.6pt);
+  \fill[aksen] (0,1) circle (2pt);
+  \node[white, above right, font=\small] at (0,1.05) {$1$};
+  \node[white, below right, font=\small] at (3.1416,-1.05) {$-1$};
+\end{tikzpicture}
+\end{document}
