@@ -1,0 +1,34 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{BgColor}{HTML}{171D2B}
+\definecolor{Accent}{HTML}{F7B538}
+\definecolor{BoxLine}{HTML}{8892A6}
+\definecolor{Sunday}{HTML}{E26D5C}
+\definecolor{Ink}{HTML}{FFFFFF}
+\pagecolor{BgColor}
+\begin{document}
+\begin{tikzpicture}[x=1.05cm,y=1.05cm]
+  \node[text=Ink,font=\bfseries\Large] at (3.5,6.6) {Desember 2026};
+  \foreach [count=\i] \h in {Sen,Sel,Rab,Kam,Jum,Sab,Ahg}{
+    \ifnum\i=7
+      \node[text=Sunday,font=\bfseries] at (\i-0.5,5.6) {\h};
+    \else
+      \node[text=Accent,font=\bfseries] at (\i-0.5,5.6) {\h};
+    \fi
+  }
+  % Des 1 2026 = Selasa: kolom = mod(n,7) (0=Sen), baris = int((n+5)/7) (0..4), y = 5 - baris
+  \foreach \n in {2,...,31}{
+    \pgfmathtruncatemacro{\col}{mod(\n,7)}
+    \pgfmathtruncatemacro{\row}{int((\n-1)/7)}
+    \pgfmathtruncatemacro{\yy}{5-\row}
+    \ifnum\col=6
+      \node[draw=BoxLine,text=Sunday,font=\normalsize,minimum width=1cm,minimum height=0.9cm,inner sep=0pt] at (\col+0.5,\yy) {\n};
+    \else
+      \node[draw=BoxLine,text=Ink,font=\normalsize,minimum width=1cm,minimum height=0.9cm,inner sep=0pt] at (\col+0.5,\yy) {\n};
+    \fi
+  }
+  \node[draw=BoxLine,text=Ink,font=\normalsize,minimum width=1cm,minimum height=0.9cm,inner sep=0pt] at (1.5,5) {1};
+  \node[circle,draw=Accent,very thick,minimum width=1.1cm,minimum height=1.0cm] at (3.5,3) {};
+  \node[text=Accent,font=\small\itshape] at (3.5,-0.4) {17 Des: ulangan harian trigonometri};
+\end{tikzpicture}
+\end{document}
