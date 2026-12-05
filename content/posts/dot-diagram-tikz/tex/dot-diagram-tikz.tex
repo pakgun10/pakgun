@@ -1,0 +1,36 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\pagecolor{bg}
+\begin{document}
+\begin{tikzpicture}[
+  dot/.style={circle, fill=aksen, minimum size=10pt, inner sep=0pt},
+  skala/.style={circle, draw=white, thick, minimum size=14pt, inner sep=0pt},
+  teks/.style={text=white, font=\sffamily\small},
+  achsnote/.style={text=aksen, font=\sffamily\small}
+]
+% sumbu
+\draw[white, thick, ->] (0,0) -- (10.6,0);
+\draw[white, thick, ->] (0,0) -- (0,5.2);
+\node[teks, anchor=north] at (5.3,-0.45) {Nilai ulangan};
+\node[achsnote, rotate=90, anchor=south] at (-0.45,2.6) {Frekuensi};
+% skala 5..10 pada x (1 unit per nilai)
+\foreach \x in {5,6,7,8,9,10} {
+  \draw[white, thick] (\x-5+1,0) -- ++(0,0.15);
+  \node[teks, anchor=north] at (\x-5+1,-0.2) {\x};
+}
+% frekuensi 1..4 pada y
+\foreach \y in {1,2,3,4} {
+  \draw[white, thick] (0,\y) -- ++(0.15,0);
+  \node[teks, anchor=east] at (-0.2,\y) {\y};
+}
+% titik data: (nilai, frekuensi)
+% 5:1, 6:2, 7:3, 8:4, 9:2, 10:1
+\foreach \x/\y in {1/1, 2/2, 3/3, 4/4, 5/2, 6/1} {
+  \node[dot] at (\x,\y) {};
+}
+% satu titik diberi lingkaran penuh sebagai penjelasan "satu titik = satu siswa"
+\node[skala] at (4,4) {};
+\end{tikzpicture}
+\end{document}
