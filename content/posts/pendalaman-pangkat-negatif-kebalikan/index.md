@@ -5,7 +5,7 @@ date: 2026-12-05T04:01:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Pendalaman pangkat negatif untuk kelas IX: pola menurun yang dibagi dua setiap langkah dan aturan pembagian pangkat menjelaskan mengapa a pangkat negatif berarti kebalikan, lengkap dengan tiga contoh hitung, dua kesalahan yang paling sering saya temukan, dan kegiatan lima menit di kelas."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 
 tags: ["Pangkat Negatif", "Bilangan Berpangkat", "Pendalaman", "Kelas IX"]
 categories: ["Matematika"]
