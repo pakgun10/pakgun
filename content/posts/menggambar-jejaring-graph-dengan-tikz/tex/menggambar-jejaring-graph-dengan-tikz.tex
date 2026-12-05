@@ -1,0 +1,38 @@
+\documentclass[tikz]{standalone}
+\usepackage{xcolor}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\usetikzlibrary{positioning}
+\begin{document}
+\pagecolor{bg}
+\begin{tikzpicture}[
+  teks/.style={text=white, font=\sffamily\small},
+  simpul/.style={circle, draw=aksen, fill=bg, line width=1.2pt, minimum size=22pt, inner sep=0pt},
+  garis/.style={draw=white!60!bg, line width=1pt}
+]
+  % Simpul
+  \node[simpul] (A) at (0,2.6) {};
+  \node[simpul] (B) at (3,3.4) {};
+  \node[simpul] (C) at (6,2.4) {};
+  \node[simpul] (D) at (1.4,0.2) {};
+  \node[simpul] (E) at (4.4,0.8) {};
+  \node[simpul] (F) at (6.8,0) {};
+  % Sisi
+  \draw[garis] (A) -- (B);
+  \draw[garis] (B) -- (C);
+  \draw[garis] (B) -- (D);
+  \draw[garis] (B) -- (E);
+  \draw[garis] (A) -- (D);
+  \draw[garis] (C) -- (E);
+  \draw[garis] (E) -- (D);
+  \draw[garis] (C) -- (F);
+  \draw[garis] (E) -- (F);
+  % Label
+  \node[teks, above=6pt of A] {Sari};
+  \node[teks, above=6pt of B] {Budi};
+  \node[teks, above=6pt of C] {Citra};
+  \node[teks, below=6pt of D] {Danu};
+  \node[teks, below=6pt of E] {Eka};
+  \node[teks, below=6pt of F] {Fajar};
+\end{tikzpicture}
+\end{document}
