@@ -1,0 +1,29 @@
+% Contoh berkas gambar standalone — pola yang saya pakai di folder gambar/ pusat.
+% Kompilasi: pdflatex gambar-contoh.tex
+% Butuh paket: tikz, xcolor
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{xcolor}
+\usetikzlibrary{arrows.meta}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{latar}{HTML}{171D2B}
+\begin{document}
+\begin{tikzpicture}
+  % latar gelap serasi blog
+  \fill[latar] (-0.4,-0.4) rectangle (6.4,2.4);
+  % grid halus
+  \foreach \x in {0,1,...,6} \draw[gray!30] (\x,-0.4) -- (\x,2.4);
+  \foreach \y in {0,1,2} \draw[gray!30] (-0.4,\y) -- (6.4,\y);
+  % jaring-jaring kubus sederhana sebagai contoh isi gambar
+  \draw[white,thick,fill=aksen!25] (0,0) -- (1.2,0) -- (1.2,1.2) -- (0,1.2) -- cycle;
+  \draw[white,thick,fill=aksen!25] (1.2,0) -- (2.0,0.5) -- (2.0,1.7) -- (1.2,1.2) -- cycle;
+  \draw[white,thick,fill=aksen!25] (0,1.2) -- (0.8,1.7) -- (2.0,1.7) -- (1.2,1.2) -- cycle;
+  % garis bilangan pendek sebagai contoh elemen lain
+  \draw[white,thick,-{Latex}] (3.2,0.85) -- (6.0,0.85);
+  \foreach \i in {0,1,2,3,4} {
+    \draw[white,thick] (3.4+0.6*\i,0.75) -- (3.4+0.6*\i,0.95);
+    \node[below,white,font=\small] at (3.4+0.6*\i,0.72) {$\i$};
+  }
+  % penanda aksen
+  \draw[aksen,very thick] (-0.4,-0.4) -- (1.6,-0.4);
+\end{tikzpicture}
+\end{document}
