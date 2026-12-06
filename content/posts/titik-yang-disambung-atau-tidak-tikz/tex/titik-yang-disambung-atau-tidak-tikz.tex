@@ -1,0 +1,34 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{bgdark}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\begin{document}
+\pagecolor{bgdark}
+\begin{tikzpicture}[scale=0.62,>=stealth,
+  axis/.style={->,white,thick},
+  titik/.style={circle,fill=aksen,inner sep=2.2pt},
+  label putih/.style={white,font=\sffamily\small},
+  garis/.style={aksen,very thick}]
+% ---------- panel kiri : data diskret ----------
+\draw[axis] (-0.5,0) -- (7.5,0) node[below right,white,font=\sffamily\small]{jam};
+\draw[axis] (0,-0.5) -- (0,6.5) node[above left,white,font=\sffamily\small]{laju};
+\foreach \x in {1,...,7} \draw[white!60!bgdark] (\x,0.08)--(\x,-0.08) node[below,white,font=\sffamily\scriptsize]{\x};
+\foreach \y in {1,...,5} \draw[white!60!bgdark] (0.08,\y)--(-0.08,\y) node[left,white,font=\sffamily\scriptsize]{\y};
+\foreach \p in {(1,2),(2,3),(3,3.5),(4,3),(5,4.5),(6,5),(7,4.5)}
+  \node[titik] at \p {};
+\node[label putih, anchor=north] at (3.75,-1.1) {Data diskret};
+\node[label putih, anchor=north] at (3.75,-1.6) {di antara titik-titik itu};
+\node[label putih, anchor=north] at (3.75,-2.3) {tidak ada data};
+% ---------- panel kanan : fungsi kontinu ----------
+\begin{scope}[xshift=12.5cm]
+\draw[axis] (-0.5,0) -- (7.5,0) node[below right,white,font=\sffamily\small]{$x$};
+\draw[axis] (0,-0.5) -- (0,6.5) node[above left,white,font=\sffamily\small]{$y$};
+\foreach \x in {1,...,7} \draw[white!60!bgdark] (\x,0.08)--(\x,-0.08) node[below,white,font=\sffamily\scriptsize]{\x};
+\foreach \y in {1,...,5} \draw[white!60!bgdark] (0.08,\y)--(-0.08,\y) node[left,white,font=\sffamily\scriptsize]{\y};
+\draw[garis,smooth,domain=0:7] plot (\x,{0.5*\x+0.5+0.9*sin(deg(\x))});
+\node[label putih, anchor=north] at (3.75,-1.1) {Fungsi kontinu};
+\node[label putih, anchor=north] at (3.75,-1.6) {setiap $x$ antara 0 dan 7};
+\node[label putih, anchor=north] at (3.75,-2.3) {punya satu nilai $y$};
+\end{scope}
+\end{tikzpicture}
+\end{document}
