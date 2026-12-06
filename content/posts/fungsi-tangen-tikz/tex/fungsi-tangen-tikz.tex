@@ -1,0 +1,45 @@
+\documentclass{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{parskip}
+\title{Menggambar Grafik Fungsi Tangen dengan TikZ: Asimtot yang Tidak Boleh Dilanggar}
+\author{Gunanto, S.Pd.}
+\begin{document}
+\maketitle
+
+Grafik $y=\tan x$ pada $-2\pi \le x \le 2\pi$, tiga cabang
+yang berulang setiap $\pi$, dengan asimtot tegak
+$x=-\frac{3\pi}{2}$, $x=-\frac{\pi}{2}$, $x=\frac{\pi}{2}$,
+dan $x=\frac{3\pi}{2}$ digambar putus-putus. Setiap cabang
+memotong sumbu-$x$ di kelipatan $\pi$ dan melebar hingga
+menghampiri asimtot tanpa pernah menyentuhnya.
+
+\begin{center}
+\begin{tikzpicture}[>=stealth, x=1.05cm, y=1.05cm]
+  \draw[gray!25, very thin] (-4.6,-2.6) grid[step=0.5] (4.6,2.6);
+  \foreach \a in {-3.14159,-1.5708,0,1.5708,3.14159}
+    \draw[orange!80!black, thick, dashed] (\a,-2.6) -- (\a,2.6);
+  \draw[thick, ->] (-4.8,0) -- (4.8,0) node[below right] {$x$};
+  \draw[thick, ->] (0,-2.7) -- (0,2.7) node[above left] {$y$};
+  \foreach \x/\l in {-1.5708/$-\frac{\pi}{2}$, 1.5708/$\frac{\pi}{2}$, 3.14159/$\pi$}
+    \node[below] at (\x,0.02) {\l};
+  \node[below left] at (0,0) {$0$};
+  \draw[orange!90!black, very thick, domain=-4.35:-1.62, smooth, samples=80] plot (\x, {tan(\x r)});
+  \draw[orange!90!black, very thick, domain=-1.52:1.52, smooth, samples=80] plot (\x, {tan(\x r)});
+  \draw[orange!90!black, very thick, domain=1.62:4.35, smooth, samples=80] plot (\x, {tan(\x r)});
+  \node[orange!80!black, font=\small] at (1.5708, 2.95) {$x=\frac{\pi}{2}$};
+  \node[font=\small] at (-3.4, 2.3) {$y=\tan x$};
+\end{tikzpicture}
+\end{center}
+
+Perhatikan dua hal yang sering jadi sumber kesalahan saat
+menggambar tangan: (1) cabang tengah memotong sumbu di
+$x=0$, bukan "naik dari nol lalu turun"; grafik tangen
+selalu naik pada setiap cabang. (2) domain segmen TikZ
+harus berhenti \emph{sebelum} asimtot, misalnya sampai
+$1{,}52$ radian saja untuk cabang tengah -- kalau sampai
+$1{,}5708$, nilai $\tan$ meledak dan Ti\emph{k}Z menggambar
+garis vertikal palsu.
+\end{document}

@@ -1,0 +1,29 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{netral}{HTML}{8B9BB4}
+\pagecolor{bg}
+\begin{document}
+\begin{tikzpicture}[>=stealth, x=1.05cm, y=1.05cm]
+  \clip (-4.9,-2.8) rectangle (4.9,3.0);
+  % grid halus
+  \draw[netral!25, very thin] (-4.6,-2.6) grid[step=0.5] (4.6,2.6);
+  % asimtot
+  \foreach \a in {-3.14159,-1.5708,0,1.5708,3.14159}
+    \draw[aksen, thick, dashed] (\a,-2.6) -- (\a,2.6);
+  % sumbu
+  \draw[white, thick, ->] (-4.8,0) -- (4.8,0) node[below right, white] {$x$};
+  \draw[white, thick, ->] (0,-2.7) -- (0,2.7) node[above left, white] {$y$};
+  \foreach \x/\l in {-1.5708/$-\frac{\pi}{2}$, 1.5708/$\frac{\pi}{2}$, 3.14159/$\pi$}
+    \node[white, below] at (\x,0.02) {\l};
+  \node[white, below left] at (0,0) {$0$};
+  % kurva tan
+  \draw[aksen, very thick, domain=-4.35:-1.62, smooth, samples=80] plot (\x, {tan(\x r)});
+  \draw[aksen, very thick, domain=-1.52:1.52, smooth, samples=80] plot (\x, {tan(\x r)});
+  \draw[aksen, very thick, domain=1.62:4.35, smooth, samples=80] plot (\x, {tan(\x r)});
+  % label asimtot
+  \node[aksen, font=\small] at (0.35, 2.75) {$x=\frac{\pi}{2}$};
+  \node[white, font=\small] at (-2.55, -2.4) {$y=\tan x$};
+\end{tikzpicture}
+\end{document}
