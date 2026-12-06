@@ -1,0 +1,50 @@
+\documentclass[tikz,border=10pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\begin{document}
+
+% Gambar 1: kerucut dengan jari-jari r, tinggi t, dan garis pelukis s.
+% Pusat alas O, puncak P, jari-jari 3, tinggi 4, garis pelukis 5.
+\begin{tikzpicture}[scale=1.1]
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (0,4);
+  \coordinate (K) at (-3,0);
+  \coordinate (R) at (3,0);
+  % alas: busur belakang (atas) putus-putus, busur depan (bawah) penuh
+  \draw[dashed] (R) arc (0:180:3 and 1);
+  \draw[thick] (K) arc (180:360:3 and 1);
+  % dua garis pelukis dari puncak ke tepi alas
+  \draw[thick] (P) -- (K);
+  \draw[thick] (P) -- (R);
+  % tinggi: garis putus-putus dari puncak ke pusat alas
+  \draw[dashed, thick, orange!80!black] (P) -- (O);
+  % jari-jari: dari pusat alas ke tepi kanan
+  \draw[thick, blue!70!black] (O) -- (R);
+  % tanda siku di pusat alas: tinggi tegak lurus alas
+  \draw ($(O)+(0.3,0)$) -- ($(O)+(0.3,0.3)$) -- ($(O)+(0,0.3)$);
+  % label
+  \node[above] at (P) {$P$};
+  \node[below] at (O) {$O$};
+  \node[left] at ($(P)!0.5!(O)$) {$t$};
+  \node[below] at ($(O)!0.5!(R)$) {$r$};
+  \node[right] at ($(P)!0.55!(R)$) {$s$};
+\end{tikzpicture}
+
+% Gambar 2: segitiga siku-siku tersembunyi di dalam kerucut,
+% kaki r = 3 dan t = 4, sisi miring s = 5.
+\begin{tikzpicture}[scale=0.9]
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (0,4);
+  \coordinate (R) at (3,0);
+  \draw[thick] (O) -- (P) -- (R) -- cycle;
+  % tanda siku di O
+  \draw ($(O)+(0.35,0)$) -- ($(O)+(0.35,0.35)$) -- ($(O)+(0,0.35)$);
+  \node[below] at (O) {$O$};
+  \node[above] at (P) {$P$};
+  \node[below] at (R) {$R$};
+  \node[left] at ($(O)!0.5!(P)$) {$t = 4$};
+  \node[below] at ($(O)!0.5!(R)$) {$r = 3$};
+  \node[above right] at ($(P)!0.5!(R)$) {$s = 5$};
+\end{tikzpicture}
+
+\end{document}
