@@ -1,0 +1,35 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\pagecolor{bg}
+\begin{document}
+\begin{tikzpicture}[scale=0.55,line width=1pt,
+  every node/.style={color=white,font=\small}]
+  % grid halus
+  \draw[very thin,color=bg!60!black] (-10,-10) grid[step=1] (10,10);
+  % sumbu
+  \draw[->,thick] (-10,0) -- (10,0) node[below left=1pt] {$x$};
+  \draw[->,thick] (0,-10) -- (0,10) node[below left=1pt] {$y$};
+  \foreach \x in {-10,-5,5,10} \node[below,font=\footnotesize] at (\x,0) {$\x$};
+  \foreach \y in {-10,-5,5,10} \node[left,font=\footnotesize] at (0,\y) {$\y$};
+  % lingkaran + titik pusat
+  \draw[white,thick] (0,0) circle (5);
+  \fill[aksen] (0,0) circle (3pt);
+  \node[below right=1pt,font=\small] at (0,0) {$O(0,0)$};
+  % titik P pada lingkaran
+  \fill[aksen] (3,4) circle (3pt);
+  \node[right=2pt,font=\small] at (3,4) {$P(3,4)$};
+  % jari-jari OP
+  \draw[aksen,thick] (0,0) -- (3,4) node[midway,above left=-2pt,font=\footnotesize] {$r=5$};
+  % garis putus-putus koordinat titik P ke sumbu
+  \draw[white!60,thin,dashed] (3,4) -- (3,0);
+  \draw[white!60,thin,dashed] (3,4) -- (0,4);
+  \node[below,font=\footnotesize] at (3,-0.02) {\phantom{$x$}};
+  % garis singgung di P: 3x+4y=25, segmen melalui P(3,4)
+  \draw[aksen,thick] (1.6,{(25-3*1.6)/4}) -- (6.8,{(25-3*6.8)/4});
+  \node[aksen,font=\footnotesize,anchor=south west] at (5.3,3.4) {$3x+4y=25$};
+  % persamaan lingkaran
+  \node[white,font=\normalsize,anchor=north west] at (-9.5,9.5) {$x^2+y^2=25$};
+\end{tikzpicture}
+\end{document}
