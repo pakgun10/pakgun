@@ -1,0 +1,31 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\begin{document}
+\pagecolor{bg}
+\begin{tikzpicture}[x=1.1cm,y=1.1cm,
+  sel/.style={draw=white!70!bg, line width=1pt},
+  angka/.style={text=white, font=\Large},
+  merah/.style={text=aksen, font=\Large}]
+  % grid 3x3, sel 1.1cm, grid berawal (0,0) sampai (3,3)
+  \foreach \i in {0,1,2,3} {
+    \draw[sel] (0,\i) -- (3,\i);
+    \draw[sel] (\i,0) -- (\i,3);
+  }
+  % angka magic square Lo Shu
+  \foreach \r/\a/\b/\c in {2/8/1/6, 1/3/5/7, 0/4/9/2} {
+    \node[angka] at (0.55,\r+0.5) {\a};
+    \node[angka] at (1.55,\r+0.5) {\b};
+    \node[angka] at (2.55,\r+0.5) {\c};
+  }
+  % highlight baris tengah
+  \draw[aksen, line width=2pt, rounded corners=3pt] (-0.12,1.12) rectangle (3.12,2.12);
+  % label jumlah
+  \node[merah] at (3.75,1.5) {$15$};
+  \node[merah] at (1.5,3.45) {$15$};
+  \node[merah] at (1.5,-0.5) {$15$};
+  \node[merah] at (-0.75,1.5) {$15$};
+\end{tikzpicture}
+\end{document}
