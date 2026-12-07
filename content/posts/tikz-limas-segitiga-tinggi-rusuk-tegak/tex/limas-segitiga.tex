@@ -1,0 +1,62 @@
+\documentclass[tikz,border=10pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\begin{document}
+
+% Gambar 1: limas segitiga dengan alas ABC, puncak T, dan kaki tinggi O.
+% A(0,0), B(4,0), C(1.5,2.5), O(2,1) di dalam alas, T(2,4.5) di atas O.
+% Rusuk alas belakang AC putus-putus (tersembunyi); tinggi TO putus-putus.
+\begin{tikzpicture}[scale=1.1]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (4,0);
+  \coordinate (C) at (1.5,2.5);
+  \coordinate (O) at (2,1);
+  \coordinate (T) at (2,4.5);
+  % alas: AB dan BC penuh, AC putus-putus (tersembunyi)
+  \draw[thick] (A) -- (B) -- (C);
+  \draw[dashed, thick] (C) -- (A);
+  % tiga rusuk tegak dari puncak ke titik sudut alas
+  \draw[thick] (T) -- (A);
+  \draw[thick] (T) -- (B);
+  \draw[thick] (T) -- (C);
+  % tinggi limas: putus-putus, dari puncak ke kaki tinggi O
+  \draw[dashed, thick, orange!80!black] (T) -- (O);
+  % tanda siku di O: tinggi tegak lurus alas
+  \draw ($(O)+(0,0.35)$) -- ($(O)+(0.31,0.19)$) -- ($(O)+(0.31,-0.16)$);
+  % label
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above] at (C) {$C$};
+  \node[above] at (T) {$T$};
+  \node[below right] at (O) {$O$};
+  \node[left] at ($(T)!0.5!(O)$) {$t$};
+\end{tikzpicture}
+
+% Gambar 2: alas dilihat dari atas. Segitiga ABC utuh, titik O di dalamnya,
+% garis putus-putus dari O ke ketiga titik sudut (bayangan rusuk tegak),
+% dan tinggi segitiga alas dari C tegak lurus ke AB (kaki D).
+\begin{tikzpicture}[scale=1.1]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (4,0);
+  \coordinate (C) at (1.5,2.5);
+  \coordinate (O) at (2,1);
+  \coordinate (D) at (1.5,0);
+  % alas dilihat dari atas
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  % bayangan rusuk tegak: dari O ke ketiga titik sudut
+  \draw[dashed, gray] (O) -- (A);
+  \draw[dashed, gray] (O) -- (B);
+  \draw[dashed, gray] (O) -- (C);
+  % tinggi segitiga alas: dari C tegak lurus ke AB
+  \draw[thick, blue!70!black] (C) -- (D);
+  % tanda siku di D
+  \draw ($(D)+(0.3,0)$) -- ($(D)+(0.3,0.3)$) -- ($(D)+(0,0.3)$);
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above] at (C) {$C$};
+  \node[right] at (O) {$O$};
+  \node[below] at (D) {$D$};
+  \node[right] at ($(C)!0.5!(D)$) {$t_{\text{alas}}$};
+\end{tikzpicture}
+
+\end{document}
