@@ -1,0 +1,46 @@
+% denah-kursi-kelas-tikz.tex
+% Denah tempat duduk kelas 5x5 dengan beberapa nama
+% Kompilasi: pdflatex denah-kursi-kelas-tikz.tex
+\documentclass[12pt]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage{tikz}
+\usepackage{xcolor}
+
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{gelap}{HTML}{171D2B}
+
+\begin{document}
+\pagecolor{gelap}
+\color{white}
+
+\section*{Denah Tempat Duduk Kelas VII-A}
+
+\begin{center}
+\begin{tikzpicture}[kursi/.style={rectangle, draw=white, line width=0.8pt,
+    fill=aksen!85, minimum width=1.1cm, minimum height=0.85cm},
+  nama/.style={font=\scriptsize}]
+  % kursi kosong
+  \foreach \x in {0,...,4}
+    \foreach \y in {0,...,4}
+      \node[kursi] (k\x\y) at (1.3*\x, 1.1*\y) {};
+  % nama fiktif
+  \node[nama] at (k20) {Rina};
+  \node[nama] at (k42) {Budi};
+  \node[nama] at (k12) {Andi};
+  \node[nama] at (k31) {Sari};
+  \node[nama] at (k03) {Dedi};
+  \node[nama] at (k44) {Wulan};
+  \node[nama] at (k00) {Tono};
+  % label kolom
+  \foreach [count=\i] \x in {A,B,C,D,E}
+    \node at (1.3*\i-2.6, -0.9) {\x};
+  % label baris
+  \foreach [count=\i] \y in {5,...,1}
+    \node at (-1.2, 1.1*\y-2.2) {\y};
+\end{tikzpicture}
+\end{center}
+
+\noindent Kolom dilabeli huruf A--E (dari kiri), baris dilabeli angka 1--5 (dari depan).
+Contoh: kursi Rina ada di kolom C, baris 2, yang pada bidang koordinat ditulis $(3, 2)$.
+
+\end{document}
