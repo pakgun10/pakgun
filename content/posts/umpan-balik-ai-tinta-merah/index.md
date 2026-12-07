@@ -4,7 +4,7 @@ date: 2026-12-07T16:10:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Tinta merah bukan satu-satunya cara memberi tahu anak bahwa mereka berkembang. Saya mencoba memasangkan umpan balik tulisan tangan saya dengan bantuan AI, dan menemukan sesuatu yang tidak saya duga."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["AI dalam Pendidikan", "Umpan Balik", "Asesmen Formatif", "Koreksi"]
 categories: ["AI dalam Pendidikan"]
 math:

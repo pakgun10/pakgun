@@ -4,7 +4,7 @@ date: 2026-12-06T08:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menggambar grafik y = tan x dengan TikZ: tiga cabang yang naik terus, asimtot tegak yang tidak boleh tersentuh, dan domain plot yang harus berhenti sebelum meledak."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "LaTeX", "Fungsi Trigonometri", "Media Ajar"]
 categories: ["Matematika"]
 math:

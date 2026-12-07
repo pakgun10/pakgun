@@ -4,7 +4,7 @@ date: 2026-12-06T21:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Satu siswa menyusulkan ulangan, dan rata-rata kelas ikut berpindah. Bagaimana saya mengubah momen koreksi sederhana menjadi diskusi statistika yang justru berkesan."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags:
   - statistika
   - rata-rata

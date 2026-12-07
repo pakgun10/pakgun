@@ -4,7 +4,7 @@ date: 2026-12-06T11:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kapan titik-titik data boleh disambung dengan garis, dan kapan harus dibiarkan berdiri sendiri? Pengalaman kelas mengajarkan saya bahwa pertanyaan sederhana ini menyimpan pelajaran besar tentang data dan fungsi."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "statistika", "fungsi", "diagram"]
 categories: ["Matematika"]
 math:

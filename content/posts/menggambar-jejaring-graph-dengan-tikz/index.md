@@ -4,7 +4,7 @@ date: 2026-12-05T20:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Mengajar materi jejaring (graph) dengan gambar TikZ yang jujur: simpul, sisi, dan derajat yang bisa dihitung siswa sendiri."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["tikz", "graph", "jejaring", "geometri"]
 categories: ["Matematika"]
 math:

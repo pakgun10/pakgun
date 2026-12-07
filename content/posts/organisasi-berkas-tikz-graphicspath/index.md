@@ -4,7 +4,7 @@ date: 2026-12-05T15:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Ketika gambar TikZ dipakai di modul ajar, kisi-kisi, dan slide sekaligus, berkas yang tercecer jadi masalah. Catatan tentang cara saya akhirnya menata folder gambar dengan graphicspath."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["LaTeX", "TikZ", "organisasi berkas"]
 categories: ["LaTeX"]
 math:

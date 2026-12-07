@@ -4,7 +4,7 @@ date: 2026-12-07T14:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Kisah viral kacamata pintar ber-AI di ujian Korea Selatan membuat saya bertanya: apa artinya bagi ruang ujian di sekolah kami, dan bagaimana mendidik kejujuran di era ketika jawaban bisa tampil di lensa?"
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["AI dalam Pendidikan", "Asesmen", "Kejujuran Akademik", "GezyCBT"]
 categories: ["AI dalam Pendidikan"]
 math:

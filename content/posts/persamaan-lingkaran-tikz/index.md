@@ -4,7 +4,7 @@ date: 2026-12-06T16:30:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Dari titik pusat dan jari-jari ke persamaan x² + y² = r²: bagaimana TikZ membantu saya menggambar lingkaran di bidang koordinat yang jujur pada koordinatnya."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["TikZ", "Geometri", "Aljabar", "Lingkaran"]
 categories: ["Matematika"]
 math:
