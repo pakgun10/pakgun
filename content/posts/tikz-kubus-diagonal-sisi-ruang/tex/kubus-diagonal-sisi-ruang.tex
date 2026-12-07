@@ -1,0 +1,65 @@
+\documentclass[tikz,border=10pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\begin{document}
+
+% Gambar 1: kubus ABCD.EFGH dengan diagonal sisi AC (biru) dan
+% diagonal ruang AG (merah). Sisi depan ABCD utuh; sisi belakang EFGH
+% digeser (1.6, 0.9) -- sengaja tidak (1.3, 1.3) supaya A, C, dan G
+% tidak jatuh pada satu garis lurus di gambar. Tiga rusuk tersembunyi
+% AE, EF, EH (bertemu di E) digambar putus-putus.
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (4,0);
+  \coordinate (C) at (4,4);
+  \coordinate (D) at (0,4);
+  \coordinate (E) at (1.6,0.9);
+  \coordinate (F) at (5.6,0.9);
+  \coordinate (G) at (5.6,4.9);
+  \coordinate (H) at (1.6,4.9);
+  % sisi depan utuh
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  % sisi belakang dan rusuk penghubung yang terlihat
+  \draw[thick] (B) -- (F) -- (G) -- (C);
+  \draw[thick] (D) -- (H) -- (G);
+  % tiga rusuk tersembunyi, bertemu di E
+  \draw[dashed, thick] (A) -- (E);
+  \draw[dashed, thick] (E) -- (F);
+  \draw[dashed, thick] (E) -- (H);
+  % diagonal sisi AC pada sisi depan
+  \draw[thick, blue!70!black] (A) -- (C);
+  % diagonal ruang AG, menembus isi kubus
+  \draw[thick, red!70!black] (A) -- (G);
+  % label titik sudut
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[left] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+  \node[below] at (E) {$E$};
+  \node[below right] at (F) {$F$};
+  \node[above right] at (G) {$G$};
+  \node[above left] at (H) {$H$};
+  % label kedua diagonal
+  \node[blue!70!black] at ($(A)!0.5!(C) + (0,-0.45)$) {diagonal sisi};
+  \node[red!70!black] at ($(A)!0.62!(G) + (0.15,0.45)$) {diagonal ruang};
+\end{tikzpicture}
+
+% Gambar 2: segitiga ACG digambar rebah, untuk contoh rusuk s = 6 cm.
+% AC = 6 akar 2 (digambar sepanjang 5.09 satuan), CG = 6 (3.6 satuan),
+% AG = 6 akar 3. Siku-siku di C: CG tegak lurus sisi depan.
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (A) at (0,0);
+  \coordinate (C) at (5.09,0);
+  \coordinate (G) at (5.09,3.6);
+  \draw[thick] (A) -- (C) -- (G) -- cycle;
+  % tanda siku di C
+  \draw ($(C)+(-0.4,0)$) -- ($(C)+(-0.4,0.4)$) -- ($(C)+(0,0.4)$);
+  \node[below left] at (A) {$A$};
+  \node[below right] at (C) {$C$};
+  \node[above] at (G) {$G$};
+  \node[below] at ($(A)!0.5!(C)$) {$6\sqrt{2}$ cm};
+  \node[right] at ($(C)!0.5!(G)$) {$6$ cm};
+  \node[above left] at ($(A)!0.5!(G)$) {$6\sqrt{3}$ cm};
+\end{tikzpicture}
+
+\end{document}
