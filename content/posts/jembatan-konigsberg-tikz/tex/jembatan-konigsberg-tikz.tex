@@ -1,0 +1,33 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{teks}{HTML}{FFFFFF}
+\definecolor{air}{HTML}{2C3546}
+\begin{document}
+\begin{tikzpicture}[
+  daratan/.style={circle,draw=teks,fill=bg,minimum size=1.6cm,line width=1.4pt,font=\LARGE\bfseries},
+  jembatan/.style={draw=aksen,line width=2.6pt},
+  lbl/.style={font=\small\bfseries,color=teks,fill=air,inner sep=1.5pt}
+]
+\fill[air,rounded corners=18pt] (-6.6,-3.6) rectangle (6.6,3.6);
+\node[daratan] (C) at (0,0) {C};
+\node[daratan] (A) at (-4.6,2.7) {A};
+\node[daratan] (B) at (-4.6,-2.7) {B};
+\node[daratan] (D) at (4.9,0) {D};
+\draw[jembatan] (A.310) to[bend left=24] (C.140);
+\draw[jembatan] (A.230) to[bend right=24] (C.160);
+\draw[jembatan] (B.50) to[bend left=-24] (C.220);
+\draw[jembatan] (B.130) to[bend right=-24] (C.200);
+\draw[jembatan] (A) -- (D);
+\draw[jembatan] (B) -- (D);
+\draw[jembatan] (C) -- (D);
+\node[lbl] at (-3.1,2.5) {$a_1$};
+\node[lbl] at (-3.1,1.5) {$a_2$};
+\node[lbl] at (-3.1,-1.5) {$b_1$};
+\node[lbl] at (-3.1,-2.5) {$b_2$};
+\node[lbl] at (0.35,1.55) {$c$};
+\node[lbl] at (-0.35,-1.55) {$d$};
+\node[lbl] at (2.8,0.5) {$e$};
+\end{tikzpicture}
+\end{document}
