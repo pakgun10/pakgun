@@ -1,0 +1,35 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\begin{document}
+\pagecolor{bg}
+\begin{tikzpicture}[
+  titik/.style={circle, draw=white, fill=bg, line width=1.6pt, minimum size=9mm, inner sep=0pt},
+  label/.style={text=white, font=\large},
+  pasang/.style={draw=aksen, line width=1.4pt, opacity=0.9}
+]
+% empat siswa di baris atas
+\foreach \x/\y/\n in {0/3.4/Ani, 2/2.0/Budi, 4/3.4/Cici, 6/2.0/Dwi} {
+  \node[titik] (s\x) at (\x,\y) {};
+  \node[label] at (\x,\y+0.65) {\n};
+}
+% enam pasangan (kombinasi 2 dari 4)
+\draw[pasang] (s0) -- (s2);
+\draw[pasang] (s0) -- (s4);
+\draw[pasang] (s0) -- (s6);
+\draw[pasang] (s2) -- (s4);
+\draw[pasang] (s2) -- (s6);
+\draw[pasang] (s4) -- (s6);
+% penomoran pasangan
+\node[label, aksen] at (1,2.0)  {1};
+\node[label, aksen] at (1,0.9)  {2};
+\node[label, aksen] at (3,2.0)  {3};
+\node[label, aksen] at (3,0.9)  {4};
+\node[label, aksen] at (5,2.0)  {5};
+\node[label, aksen] at (5,0.9)  {6};
+% rumus
+\node[text=white, font=\Large] at (3,-0.4)
+  {$C_2^4=\dfrac{4!}{2!\,2!}=6$};
+\end{tikzpicture}
+\end{document}
