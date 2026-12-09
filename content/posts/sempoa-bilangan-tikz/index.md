@@ -1,6 +1,6 @@
 ---
 title: "Sempoa di Layar: Menggambar Nilai Tempat dengan TikZ"
-date: 2026-12-09T19:30:00+07:00
+date: 2026-12-09T02:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Sempoa yang sudah langka di kelas justru menjadi cara terbaik untuk menjelaskan nilai tempat. Bagaimana saya menggambarnya dengan TikZ agar jujur pada manik dan tiangnya."
