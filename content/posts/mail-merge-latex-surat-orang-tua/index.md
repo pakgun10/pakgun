@@ -43,7 +43,6 @@ Cara paling ringkas untuk menggabungkannya adalah dengan skrip kecil: baca CSV b
 Alur kerjanya bisa digambarkan sederhana:
 
 ![Diagram alur mail merge: satu file data CSV dan satu template LaTeX digabungkan oleh skrip menjadi banyak PDF, satu per siswa](alur-mail-merge.png)
-
 Yang saya suka dari diagram ini adalah betapa sedikit bagian yang harus berubah antar semester. Data CSV di kiri: tiap semester tinggal mengganti isinya. Template di tengah: kalau kalimat suratnya perlu diperhalus, cukup edit satu file. Hasilnya di kanan: PDF dengan nama file yang rapi, satu per siswa, siap cetak atau siap dikirim.
 
 ## Kenapa Tidak Word?
