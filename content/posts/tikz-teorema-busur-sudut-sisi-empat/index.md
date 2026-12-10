@@ -5,7 +5,7 @@ draft: false
 authors: ["Gunanto"]
 description: "Cerita kelas tentang miskonsepsi 360 derajat, teorema jumlah sudut segi empat, dan bagaimana TikZ membantu saya menggambar busur sudut yang satu simbolnya sudah jujur."
 featuredImage: "featured-image.png"
-tags: ["teorema busat sudut segi empat", "tikz", "geometri", "miskonsepsi"]
+tags: ["teorema busur sudut segi empat", "tikz", "geometri", "miskonsepsi"]
 categories: ["Matematika"]
 math:
   enable: true
@@ -107,4 +107,4 @@ Saya tidak mengganti semua kegiatan gambar tangan di kelas dengan TikZ. Jauh dar
 
 Dan kalau Bapak/Ibu Guru ingin mencoba, mulailah dari satu bangun saja — segi empat dengan empat busurnya. Cukup satu malam untuk membuat berkasnya, dan manfaatnya terasa di beberapa pertemuan berikutnya.
 
-> 📎 **Berkas TikZ lengkap:** [tikz-teorema-busat-sudut-sisi-empat.tex](tex/tikz-teorema-busat-sudut-sisi-empat.tex) — siap kompilasi (butuh paket `tikz`).
+> 📎 **Berkas TikZ lengkap:** [tikz-teorema-busur-sudut-sisi-empat.tex](tex/tikz-teorema-busur-sudut-sisi-empat.tex) — siap kompilasi (butuh paket `tikz`).
