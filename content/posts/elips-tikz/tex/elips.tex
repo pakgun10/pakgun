@@ -1,0 +1,47 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{bgcol}{HTML}{171D2B}
+\definecolor{acc}{HTML}{F7B538}
+\pagecolor{bgcol}
+\begin{document}
+\begin{tikzpicture}[>=stealth, scale=1.05,
+  lbl/.style={text=white, font=\small},
+  acc/.style={color=acc}]
+
+% sumbu koordinat
+\draw[black!40, thin, ->] (-5.6,0) -- (5.6,0) node[below, lbl] {$x$};
+\draw[black!40, thin, ->] (0,-3.4) -- (0,3.4) node[left, lbl] {$y$};
+
+% lingkaran acuan (dashed)
+\draw[black!50, dashed, thin] (0,0) circle (4);
+
+% elips a=4 b=2.5
+\draw[white, very thick] (0,0) ellipse (4 and 2.5);
+
+% fokus
+\fill[acc] (-2.65,0) circle (2.2pt);
+\fill[acc] (2.65,0) circle (2.2pt);
+\node[acc, font=\small, anchor=south east] at (-2.72,0.06) {$F_1$};
+\node[acc, font=\small, anchor=south west] at (2.72,0.06) {$F_2$};
+
+% titik P pada elips (param 50 derajat)
+\coordinate (P) at ({4*cos(50)},{2.5*sin(50)});
+\fill[white] (P) circle (2.4pt);
+\node[lbl, anchor=south west, xshift=1mm] at (P) {$P$};
+
+% segmen ke fokus
+\draw[acc, thick] (P) -- (-2.65,0);
+\draw[acc, thick] (P) -- (2.65,0);
+\node[acc, font=\small, anchor=south east, inner sep=1pt] at ({-0.75},{1.30}) {$r_1$};
+\node[acc, font=\small, anchor=south west, inner sep=1pt] at ({2.85},{1.05}) {$r_2$};
+
+% label a dan b
+\draw[<->, black!45] (0,0.14) -- (4,0.14);
+\node[lbl, font=\small, anchor=north] at (2,0.12) {$a$};
+\draw[<->, black!45] (4.14,0) -- (4.14,2.5);
+\node[lbl, font=\small, anchor=west] at (4.22,1.25) {$b$};
+
+% ketentuan jumlah jarak
+\node[lbl, font=\small] at (0,-3.75) {$r_1 + r_2 = c$ (tetap untuk setiap titik $P$)};
+\end{tikzpicture}
+\end{document}
