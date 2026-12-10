@@ -1,0 +1,26 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{latar}{HTML}{171D2B}
+\pagecolor{latar}
+\color{white}
+\begin{document}
+\begin{tikzpicture}[scale=1.4]
+  \draw[thick, white] (0,0) -- (4,0) -- (4,3) -- (1,3) -- cycle;
+  \draw[white] (0,0) node[below left] {$A$}
+        (4,0) node[below right] {$B$}
+        (4,3) node[above right] {$C$}
+        (1,3) node[above left] {$D$};
+  \draw[fill=aksen!40, draw=aksen] (0.7,0) arc[start angle=0, end angle=36.87, radius=0.7] -- (0,0) -- cycle;
+  \draw[aksen] (4,0) ++(0,0.7) arc[start angle=90, end angle=143.13, radius=0.7];
+  \draw[aksen] (4,0) ++(0,0.55) arc[start angle=90, end angle=143.13, radius=0.55];
+  \draw[aksen] (4,3) ++(0,-0.7) arc[start angle=270, end angle=216.87, radius=0.7];
+  \draw[aksen] (1,3) ++(0,-0.6) arc[start angle=270, end angle=180, radius=0.6];
+  \draw[aksen] (1,3) ++(0,-0.45) arc[start angle=270, end angle=180, radius=0.45];
+  \draw[white] (0.85,0.35) node {$95^\circ$};
+  \draw[white] (3.45,0.35) node {$85^\circ$};
+  \draw[white] (3.45,2.65) node {$100^\circ$};
+  \draw[white] (1.45,2.65) node {$80^\circ$};
+\end{tikzpicture}
+\end{document}
