@@ -1,0 +1,44 @@
+% Kurva bunga polar r = 2,2 cos 5 theta — artikel "Koordinat Kutub dengan TikZ"
+% Kompilasi: pdflatex koordinat-kutub-tikz.tex
+\documentclass[12pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath}
+\usepackage{tikz}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{garis}{HTML}{8FA3C8}
+\usetikzlibrary{backgrounds}
+\begin{document}
+
+\section*{Kurva Bunga Polar $r = 2{,}2\cos 5\theta$}
+
+Gambar berikut mereplikasi persis kurva yang dibahas dalam artikel:
+sumbu polar, garis bantu sudut setiap $45^\circ$, lingkaran jarak maksimum,
+kurva bunga lima kelopak, dan titik puncak setiap kelopak di $(2{,}2;\,72k^\circ)$.
+
+\begin{center}
+\begin{tikzpicture}[background rectangle/.style={fill=bg}, show background rectangle]
+  % sumbu polar
+  \draw[garis, thin] (-2.9,0) -- (2.9,0);
+  \draw[garis, thin] (0,-2.9) -- (0,2.9);
+  \draw[garis, thin] (0,0) circle (2.2);
+  \foreach \s in {0.7,1.4} \draw[garis, very thin, dashed] (0,0) circle (\s);
+  \foreach \a/\l/\p in {45/45^\circ/above right, 90/90^\circ/above, 135/135^\circ/above left, 180/180^\circ/left}{
+    \draw[garis, very thin, dashed] (0,0) -- (\a:2.3);
+    \node[garis, font=\small, \p] at (\a:2.55) {$\l$};
+  }
+  % kurva bunga: r = 2.2 cos(5 theta)
+  \draw[aksen, very thick, samples=500, smooth, domain=0:360, variable=\t]
+    plot ({2.2*cos(\t)*cos(5*\t)}, {2.2*cos(\t)*sin(5*\t)});
+  % titik puncak kelopak
+  \foreach \a in {0,72,144,216,288}{
+    \fill[aksen] (\a:2.2) circle (2.4pt);
+  }
+  % jari-jari ke puncak pertama + label
+  \draw[aksen, thick] (0,0) -- (0:2.2);
+  \node[aksen, font=\small, anchor=west] at (3.0,0) {$(2{,}2;\,0^\circ)$};
+  \node[white, font=\small, anchor=north] at (0,-3.15) {$r = 2{,}2\cos 5\theta$};
+\end{tikzpicture}
+\end{center}
+
+\end{document}
