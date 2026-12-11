@@ -1,0 +1,54 @@
+% Hiperbola x^2/9 - y^2/4 = 1 beserta asimtot dan fokus
+% Kompilasi: pdflatex hiperbola-tikz.tex
+\documentclass[tikz,border=10pt]{standalone}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\definecolor{latar}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\pagecolor{latar}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth,
+  kurva/.style={aksen,very thick},
+  asim/.style={white!60!latar,dashed,thick},
+  sumbu/.style={white!80!latar,thin}]
+
+  % sumbu koordinat
+  \draw[sumbu,->] (-6.5,0) -- (6.5,0) node[below,white] {$x$};
+  \draw[sumbu,->] (0,-4.5) -- (0,4.5) node[left,white] {$y$};
+  \draw[sumbu] (-3,-0.1) -- (-3,0.1) node[below=2pt,white] {$-a$};
+  \draw[sumbu] (3,-0.1) -- (3,0.1) node[below=2pt,white] {$a$};
+  \draw[sumbu] (-0.1,-2) -- (0.1,-2) node[left,white] {$-b$};
+  \draw[sumbu] (-0.1,2) -- (0.1,2) node[left,white] {$b$};
+
+  % kotak asimtot (diketahui a=3, b=2)
+  \draw[white!35!latar,very thin] (-3,-2) rectangle (3,2);
+
+  % asimtot y = (2/3)x dan y = -(2/3)x
+  \draw[asim] (-5.25,-3.5) -- (5.25,3.5);
+  \draw[asim] (-5.25,3.5) -- (5.25,-3.5);
+  \node[white,fill=latar,inner sep=1pt,font=\small] at (4.4,3.35) {$y=\tfrac{b}{a}x$};
+  \node[white,fill=latar,inner sep=1pt,font=\small] at (-4.4,-3.35) {$y=-\tfrac{b}{a}x$};
+
+  % dua cabang hiperbola (a=3, b=2)
+  \draw[kurva,domain=3:5.6,samples=60,smooth] plot ({\x},{2*sqrt((\x*\x)/9-1)});
+  \draw[kurva,domain=3:5.6,samples=60,smooth] plot ({\x},{-2*sqrt((\x*\x)/9-1)});
+  \draw[kurva,domain=3:5.6,samples=60,smooth] plot ({-\x},{2*sqrt((\x*\x)/9-1)});
+  \draw[kurva,domain=3:5.6,samples=60,smooth] plot ({-\x},{-2*sqrt((\x*\x)/9-1)});
+
+  % puncak
+  \fill[aksen] (3,0) circle (2.2pt);
+  \fill[aksen] (-3,0) circle (2.2pt);
+  \node[white,font=\small,above=3pt] at (3,0.1) {$(a,0)$};
+  \node[white,font=\small,above=3pt] at (-3,0.1) {$(-a,0)$};
+
+  % fokus (c^2 = 9+4 = 13, c ~ 3.61)
+  \fill[white] (3.606,0) circle (2.2pt);
+  \fill[white] (-3.606,0) circle (2.2pt);
+  \node[white,font=\small,below=4pt] at (3.606,-0.05) {$F_2(c,0)$};
+  \node[white,font=\small,below=4pt] at (-3.606,-0.05) {$F_1(-c,0)$};
+
+  % persamaan
+  \node[white,font=\normalsize,anchor=south east] at (6.3,4.4)
+    {$\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1,\quad c^2=a^2+b^2$};
+\end{tikzpicture}
+\end{document}
