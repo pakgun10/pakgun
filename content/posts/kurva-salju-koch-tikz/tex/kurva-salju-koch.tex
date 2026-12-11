@@ -1,0 +1,40 @@
+\documentclass[tikz]{standalone}
+\usepackage{xcolor}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\pagecolor{bg}
+\begin{document}
+\begin{tikzpicture}[line width=1pt, scale=0.7]
+  \usetikzlibrary{lindenmayersystems}
+  \tikzset{
+    koch/.style={
+      l-system={rule set={F -> F+F--F+F}, axiom=F, order=#1, angle=60},
+      step=3cm/(3^#1), draw=aksen
+    },
+    snow/.style={
+      l-system={rule set={F -> F+F--F+F}, axiom=F++F++F, order=#1, angle=60},
+      step=3cm/(3^#1), draw=aksen
+    }
+  }
+  \useasboundingbox (-2.2,-8.0) rectangle (11.6,1.2);
+  % kolom kiri: iterasi
+  \begin{scope}[yshift=0cm]
+    \draw[koch=0] l-system;
+    \node[white,font=\sffamily\small] at (1.5,0.75) {iterasi 0};
+  \end{scope}
+  \begin{scope}[yshift=-2.4cm]
+    \draw[koch=1] l-system;
+    \node[white,font=\sffamily\small] at (1.5,-0.4) {iterasi 1};
+  \end{scope}
+  \begin{scope}[yshift=-5.0cm]
+    \draw[koch=2] l-system;
+    \node[white,font=\sffamily\small] at (1.5,-2.0) {iterasi 2};
+  \end{scope}
+  % kolom kanan: puncak salju
+  \begin{scope}[xshift=6.6cm, yshift=-3.4cm]
+    \draw[snow=2] l-system;
+    \node[white,font=\sffamily\small] at (1.5,2.6) {puncak salju: axiom $F{+}{+}F{+}{+}F$};
+    \node[white,font=\sffamily\small] at (1.5,-2.6) {tiga sisi, digambar serentak};
+  \end{scope}
+\end{tikzpicture}
+\end{document}
