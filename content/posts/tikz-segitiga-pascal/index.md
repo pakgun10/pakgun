@@ -11,11 +11,11 @@ math:
   enable: true
 ---
 
-Di kelas VIII, topik pola bilangan biasanya saya tutup dengan satu pertanyaan yang suka membuat kelas hening: "Kalau saya tuliskan angka satu di puncak, terus di bawahnya dua angka satu lagi, dan seterusnya — angka di dalam segitiga ini berasal dari mana?" Ada yang menjawab "pola, Bu", ada yang bilang "dikalikan dua", dan ada yang sengaja diam karena tidak yakin. Diamnya itu justru kesempatan. Karena segitiga Pascal memang bukan soal menghafal baris berikutnya, tapi soal melihat bahwa setiap angka adalah **hasil penjumlahan dua angka tepat di atasnya**.
+Di kelas VIII, topik pola bilangan biasanya saya tutup dengan satu pertanyaan yang suka membuat kelas hening: "Kalau saya tuliskan angka satu di puncak, terus di bawahnya dua angka satu lagi, dan seterusnya — angka di dalam segitiga ini berasal dari mana?" Ada yang menjawab "pola, Pak", ada yang bilang "dikalikan dua", dan ada yang sengaja diam karena tidak yakin. Diamnya itu justru kesempatan. Karena segitiga Pascal memang bukan soal menghafal baris berikutnya, tapi soal melihat bahwa setiap angka adalah **hasil penjumlahan dua angka tepat di atasnya**.
 
 <!--more-->
 
-Masalahnya, gambar segitiga Pascal di papan tulis itu melelahkan. Barisnya makin panjang, angkanya makin besar, dan kalau saya salah menambah satu angka di baris kelima, siswa akan menemukannya — biasanya tepat saat saya sedang paling percaya diri. Pernah sekali saya menulis 15 di posisi yang seharusnya 10, dan satu anak dengan sopan berkata, "Bu, sepuluh plus lima itu lima belas, tapi yang di atasnya sepuluh dan lima posisinya geser." Dia benar, dan saya belajar: gambar soal semacam ini harus jujur secara aritmetika, bukan sekadar rapi.
+Masalahnya, gambar segitiga Pascal di papan tulis itu melelahkan. Barisnya makin panjang, angkanya makin besar, dan kalau saya salah menambah satu angka di baris kelima, siswa akan menemukannya — biasanya tepat saat saya sedang paling percaya diri. Pernah sekali saya menulis 15 di posisi yang seharusnya 10, dan satu anak dengan sopan berkata, "Pak, sepuluh plus lima itu lima belas, tapi yang di atasnya sepuluh dan lima posisinya geser." Dia benar, dan saya belajar: gambar soal semacam ini harus jujur secara aritmetika, bukan sekadar rapi.
 
 Karena itu untuk bahan ajar dan lembar latihan, saya sekarang menggambar segitiga Pascal dengan TikZ. Selain bisa dipakai ulang, cara menggambarnya memaksa saya memikirkan struktur: baris ke-$n$ punya $n+1$ angka, dan setiap angka memang menempel di antara dua angka baris di atasnya.
 

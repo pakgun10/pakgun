@@ -34,7 +34,7 @@ Sebelum bicara indeks musim, saya selalu mulai dari masalah yang lebih sederhana
 
 Di pasar saat musim kemarau, harga cabai melonjak jadi Rp45.000 sementara bawang dan tomat stabil. Rata-ratanya Rp31.667 — terlihat "mahal". Di musim hujan, semua harga merata Rp28.000 dan rata-ratanya Rp28.000 — terlihat "murah". Padahal kalau diteliti, yang membuat rata-rata kemarau tampak mahal bukanlah harga bawang atau tomat, melainkan satu nilai ekstrem: cabai. Rata-rata itu ditarik ke atas oleh satu angka saja.
 
-Murid-murid saya cepat menangkap ini kalau diceritakan lewat harga jualan, jauh lebih cepat daripada lewat deret angka abstrak $\{20, 22, 24, ...\}$ di papan tulis. Ada satu anak, Maisa, yang spontan bilang, "Berarti rata-rata itu bisa bohong, Bu?" Saya jawab, "Tidak bohong. Dia hanya jujur tapi tidak bercerita lengkap."
+Murid-murid saya cepat menangkap ini kalau diceritakan lewat harga jualan, jauh lebih cepat daripada lewat deret angka abstrak $\{20, 22, 24, ...\}$ di papan tulis. Ada satu anak, Maisa, yang spontan bilang, "Berarti rata-rata itu bisa bohong, Pak?" Saya jawab, "Tidak bohong. Dia hanya jujur tapi tidak bercerita lengkap."
 
 ## Apa Itu Indeks Musim?
 

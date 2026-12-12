@@ -28,7 +28,7 @@ Perbedaannya dengan papan koordinat biasa, denah kursi punya "isi" yang mereka k
 
 Di denah, saya sengaja memakai huruf A, B, C, D, E untuk kolom dan angka 1 sampai 5 untuk baris. Ada dua alasan. Pertama, itu kebiasaan yang mereka temui di denah tempat duduk bioskop dan stadion, jadi konteksnya jujur. Kedua, dan ini yang lebih penting, ketika saya lalu menggeser mereka ke bidang koordinat Kartesius, pergantian dari "kolom C, baris 3" ke $(3, 3)$ menjadi momen diskusi yang berharga: bukankah itu sama saja? Hanya saja sekarang ditulis dengan angka dua-duanya.
 
-Miskonsepsi klasik pun muncul di titik ini, dan justru itu yang saya cari. Sebagian siswa menulis $(3, 2)$ sebagai "baris 3, kolom 2" — terbalik. Di denah kursi, kesalahan ini langsung berakibat: mereka menunjuk kursi orang lain. Ada anak yang berkata, "Bu, kok yang saya tunjuk bukan kursi saya?" Saya cuma senyum dan balik bertanya, "Coba baca lagi alamatnya. Mana yang dulu: kolom atau baris?" Kesalahan yang berakibat nyata di kursi tempat duduk lebih cepat dikoreksi daripada kesalahan yang hanya berakibat coret di kertas.
+Miskonsepsi klasik pun muncul di titik ini, dan justru itu yang saya cari. Sebagian siswa menulis $(3, 2)$ sebagai "baris 3, kolom 2" — terbalik. Di denah kursi, kesalahan ini langsung berakibat: mereka menunjuk kursi orang lain. Ada anak yang berkata, "Pak, kok yang saya tunjuk bukan kursi saya?" Saya cuma senyum dan balik bertanya, "Coba baca lagi alamatnya. Mana yang dulu: kolom atau baris?" Kesalahan yang berakibat nyata di kursi tempat duduk lebih cepat dikoreksi daripada kesalahan yang hanya berakibat coret di kertas.
 
 Ketika mereka berpindah ke bidang koordinat, saya tanyakan apa yang berubah. Jawaban yang saya harapkan: keduanya sekarang angka, urutannya tetap horizontal dulu lalu vertikal, dan sekarang ada bilangan negatif. Titik $(-2, 3)$ tidak ada padanannya di denah kelas — tidak ada kursi "di sebelah kiri tembok kelas". Dari situ siswa melihat bahwa bidang koordinat adalah perluasan dari denah yang sudah mereka kuasai, bukan benda baru yang muncul entah dari mana.
 
@@ -60,7 +60,7 @@ Aktivitas pertama: saya bagikan denah tanpa nama, hanya alamat. Tiap siswa menul
 
 Aktivitas kedua, untuk yang lebih lancar: saya sebut nama, mereka harus menentukan *tempat duduk baru* dari alamat yang saya berikan. Permainan pindah kursi ini ribut, tapi ribut yang produktif. Anak yang tadinya pasif ikut berdiri mencari kursinya, karena kalau tidak, kursi kolom B baris 4 akan diambil temannya.
 
-Yang membuat saya senang, kemarin ada siswa yang spontan berkata saat latihan bidang koordinat: "Bu, ini kan tinggal denah kursi yang diangkanya dua-duanya." Kalimat seperti itu tidak bisa saya tulis di capai pembelajaran, tapi itu persis jembatan pemahaman yang saya incar sejak awal.
+Yang membuat saya senang, kemarin ada siswa yang spontan berkata saat latihan bidang koordinat: "Pak, ini kan tinggal denah kursi yang diangkanya dua-duanya." Kalimat seperti itu tidak bisa saya tulis di capai pembelajaran, tapi itu persis jembatan pemahaman yang saya incar sejak awal.
 
 ## Penutup
 

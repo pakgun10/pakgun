@@ -21,7 +21,7 @@ Di antara semua kurva yang pernah saya gambar dengan TikZ untuk blog ini, kardio
 
 Beberapa minggu lalu saya menulis tentang koordinat kutub: titik yang punya alamat berupa jarak dan arah, bukan jarak horizontal dan vertikal. Ketika arsip blog itu saya baca ulang, saya menyadari satu kekurangan. Semua kurva kutub yang saya bahas sampai sekarang — lingkaran, elips, hiperbola — sebenarnya kurva-kurva lama yang kita kenal di koordinat Kartesius. Padahal bidang kutub punya "penduduk asli" yang justru paling cantik justru di sana: kurva-lima-kelopak, spiral Archimedes, dan yang paling terkenal, kardioida.
 
-Ide itu saya bawa ke kelas. Saya gambar dulu bentuknya di papan tanpa rumus, lalu saya tanya, "Menurut kalian, kurva seperti apa yang bisa menghasilkan bentuk ini?" Jawaban yang datang lucu-lucu: ada yang bilang gambar apel, ada yang bilang pantat bebek. Seorang siswi di baris belakang berkata tenang, "Kayak hati, Bu, tapi miring." Dia benar — dan dari komentar itu saja kelas sudah punya alasan untuk ikut bertahan sampai akhir jam pelajaran.
+Ide itu saya bawa ke kelas. Saya gambar dulu bentuknya di papan tanpa rumus, lalu saya tanya, "Menurut kalian, kurva seperti apa yang bisa menghasilkan bentuk ini?" Jawaban yang datang lucu-lucu: ada yang bilang gambar apel, ada yang bilang pantat bebek. Seorang siswi di baris belakang berkata tenang, "Kayak hati, Pak, tapi miring." Dia benar — dan dari komentar itu saja kelas sudah punya alasan untuk ikut bertahan sampai akhir jam pelajaran.
 
 ## Dari mana kardioida lahir
 

@@ -74,7 +74,7 @@ Empat garis koordinat itu menghasilkan kotak halus di sekitar kolom satuan. Keti
 ![](penjumlahan-bersusun-langkah.png)
 *Versi dengan sorotan: lingkaran kuning menunjukkan kolom yang sedang dihitung, dan angka simpanannya.*
 
-Di kelas, gambar berurutan seperti ini menolong anak yang biasanya pasif. Mereka bisa menunjuk gambar dan bilang, "Bu, yang ini kolomnya belum, ya?" -- hal yang jarang mereka lakukan ketika saya hanya menulis angka di papan.
+Di kelas, gambar berurutan seperti ini menolong anak yang biasanya pasif. Mereka bisa menunjuk gambar dan bilang, "Pak, yang ini kolomnya belum, ya?" -- hal yang jarang mereka lakukan ketika saya hanya menulis angka di papan.
 
 ## Pinjam di pengurangan: cerita yang serupa tapi beda rasa
 
@@ -92,7 +92,7 @@ Empat baris ini menghasilkan angka lama yang dicoret tipis dan angka baru yang l
 
 ## Ukuran font dan jarak antar kolom: detail yang menentukan
 
-Satu pelajaran teknis yang saya pelajari cara susah: jangan pernah menggambar perhitungan bersusun dengan jarak antar kolom yang terlalu rapat. Ketika saya pertama kali membuatnya, saya pakai `x=0.5cm`, dan hasilnya angka simpanan bertabrakan dengan angka utama di baris atasnya. Siswa bertanya, "Bu, ini angka satu atau garis kecil?" Sejak itu saya selalu pakai jarak minimal `x=1cm` dan menaikkan baris simpanan cukup jauh, sekitar 0.7 unit dari baris angka utama.
+Satu pelajaran teknis yang saya pelajari cara susah: jangan pernah menggambar perhitungan bersusun dengan jarak antar kolom yang terlalu rapat. Ketika saya pertama kali membuatnya, saya pakai `x=0.5cm`, dan hasilnya angka simpanan bertabrakan dengan angka utama di baris atasnya. Siswa bertanya, "Pak, ini angka satu atau garis kecil?" Sejak itu saya selalu pakai jarak minimal `x=1cm` dan menaikkan baris simpanan cukup jauh, sekitar 0.7 unit dari baris angka utama.
 
 Konsistensi juga penting. Kalau di satu halaman simpanan kuning dan di halaman lain simpanan merah, siswa akan menghabiskan energi kognitif untuk hal yang tidak penting. Sekarang saya definisikan warna simpanan, warna sorotan, dan warna coretan sekali saja di preamble, lalu semua gambar di seluruh dokumen mengikuti aturan yang sama.
 

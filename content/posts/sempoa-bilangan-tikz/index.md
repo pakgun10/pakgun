@@ -14,7 +14,7 @@ math:
 
 Minggu lalu saya membawa sempoa ke kelas VII. Bukan sempoa asli — jujur saja, di sekolah kami sempoa itu sudah masuk kategori barang antik. Yang saya bawa adalah gambarnya, digambar di proyektor, hasil kerja TikZ yang saya selesaikan malam sebelumnya. Ada empat tiang, manik-manik putih, dan empat digit: $3075$.
 
-Saat gambar itu muncul di layar, ada satu suara dari belakang: "Bu, itu mainan apa?" Pertanyaan itu sebenarnya jawaban. Sempoa memang bukan lagi mainan yang mereka kenal. Tapi justru karena asing itulah ia bekerja: anak-anak menatapnya dengan perhatian yang tidak pernah saya dapat kalau saya hanya menulis tabel nilai tempat di papan tulis.
+Saat gambar itu muncul di layar, ada satu suara dari belakang: "Pak, itu mainan apa?" Pertanyaan itu sebenarnya jawaban. Sempoa memang bukan lagi mainan yang mereka kenal. Tapi justru karena asing itulah ia bekerja: anak-anak menatapnya dengan perhatian yang tidak pernah saya dapat kalau saya hanya menulis tabel nilai tempat di papan tulis.
 
 <!--more-->
 
@@ -56,7 +56,7 @@ Sempoa tidak. Di sempoa, lima belas manik di satu tiang itu mustahil — tiang c
 
 Di panel kanan gambar, saya menggambar hasilnya: $4355$. Empat manik di ribuan — termasuk satu yang "pindah" dari penjumlahan ratusan. Saya juga menandai panah kecil berlabel "pindah 1" supaya saat menjelaskan saya bisa menunjuk sesuatu, bukan hanya berkata "ingat, ada menyimpannya".
 
-Ketika saya memutar gambar ini di kelas, saya minta murid membaca panel kiri dulu: "berapa manik di tiang kedua?" Nol. "Kalau tiang kedua kosong, bolehkah kita bilang bilangannya tiga ribu tujuh lima?" Mereka tertawa, "tidak, Bu, nolnya hilang!" Dan di titik itu, miskonsepsi klasik — bilangan dengan digit nol di tengah yang sering ditulis $375$ padahal $3075$ — sudah dikalahkan tanpa saya perlu menuliskan satu pun catatan "hati-hati" di papan.
+Ketika saya memutar gambar ini di kelas, saya minta murid membaca panel kiri dulu: "berapa manik di tiang kedua?" Nol. "Kalau tiang kedua kosong, bolehkah kita bilang bilangannya tiga ribu tujuh lima?" Mereka tertawa, "tidak, Pak, nolnya hilang!" Dan di titik itu, miskonsepsi klasik — bilangan dengan digit nol di tengah yang sering ditulis $375$ padahal $3075$ — sudah dikalahkan tanpa saya perlu menuliskan satu pun catatan "hati-hati" di papan.
 
 ## Kenapa Tidak Langsung Aplikasi Interaktif?
 

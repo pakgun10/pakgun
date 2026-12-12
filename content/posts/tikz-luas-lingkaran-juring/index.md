@@ -11,7 +11,7 @@ math:
   enable: true
 ---
 
-Kalau Bapak/Ibu guru matematika SMP menanyakan rumus luas lingkaran, hampir semua murid akan menjawab serempak: $L = \pi r^2$. Cepat, yakin, dan tidak butuh pikir. Tetapi cobalah balik pertanyaannya satu tingkat: "Dari mana rumus itu datang?" Suasana kelas biasanya langsung berubah. Anak-anak saling pandang, ada yang pura-pura mencari tulisan di buku, dan akhirnya satu suara berani menjawab, "Ya begitulah, Bu, di buku tertulis begitu." Itulah yang saya alami di kelas VII.B bulan lalu, ketika memulai bab lingkaran. Rumusnya sudah hafal semua; asal-usulnya tidak ada yang tahu.
+Kalau Bapak/Ibu guru matematika SMP menanyakan rumus luas lingkaran, hampir semua murid akan menjawab serempak: $L = \pi r^2$. Cepat, yakin, dan tidak butuh pikir. Tetapi cobalah balik pertanyaannya satu tingkat: "Dari mana rumus itu datang?" Suasana kelas biasanya langsung berubah. Anak-anak saling pandang, ada yang pura-pura mencari tulisan di buku, dan akhirnya satu suara berani menjawab, "Ya begitulah, Pak, di buku tertulis begitu." Itulah yang saya alami di kelas VII.B bulan lalu, ketika memulai bab lingkaran. Rumusnya sudah hafal semua; asal-usulnya tidak ada yang tahu.
 
 <!--more-->
 
@@ -31,11 +31,11 @@ Kegiatannya sederhana tapi butuh ketelitian. Setiap kelompok mendapat lingkaran 
 
 Setelah semua juring terpotong, bagian yang paling saya suka: menyusun ulang. Potongan-potongan itu disusun berjajar di meja, tapi tidak dengan arah yang sama — juring pertama diletakkan menghadap atas, juring kedua menghadap bawah, ketiga atas lagi, dan seterusnya, berselang-seling. Pola ini yang sering terlewat; kalau semua juring disusun searah, hasilnya tidak membentuk apa-apa yang dikenali. Tetapi begitu disusun berselang-seling, sesuatu yang ajaib muncul di atas meja kelompok: bentuk yang hampir seperti persegi panjang.
 
-## "Bu, Ini Kok Seperti Persegi Panjang?"
+## "Pak, Ini Kok Seperti Persegi Panjang?"
 
 Di titik ini ada satu juring yang nasibnya berbeda. Karena lingkaran punya jumlah juring genap (16), juring-juring tersisa setelah disusun akan menyisakan satu potongan yang tidak punya pasangan — dia menghadap ke satu arah sendirian di ujung susunan. Juring inilah yang kita potong lagi, tepat di tengah, menjadi dua bagian sama besar. Satu bagian ditempelkan di ujung kiri susunan, satu lagi di ujung kanan. Sekarang susunannya benar-benar tampak seperti persegi panjang — dengan dua tepi bergerigi halus, seperti gigi gergaji kecil.
 
-Saat itu juga ada yang berseru dari kelompok dekat jendela, "Bu, ini kok mirip persegi panjang?" Dan justru ketidaksempurnaan bentuk itulah yang saya ambil sebagai bahan diskusi. Gerigi di tepi atas dan bawah itu tidak akan hilang, tidak peduli seberapa teliti kita memotong. Tetapi bayangkan kalau kita memotong lingkaran menjadi 32 juring. Geriginya jadi lebih halus. 64 juring? Lebih halus lagi. Semakin banyak potongan, semakin jauh gerigi-gerigi itu saling mengisi, dan susunan kita semakin mendekati persegi panjang yang sejati. Murid-murid yang tadinya skeptis akhirnya mengiyakan: bentuk ini "menuju" persegi panjang, meskipun tidak pernah persis menjadi persegi panjang. Sebuah pengalaman pertama menyentuh gagasan limit, tanpa saya perlu menyebut kata itu.
+Saat itu juga ada yang berseru dari kelompok dekat jendela, "Pak, ini kok mirip persegi panjang?" Dan justru ketidaksempurnaan bentuk itulah yang saya ambil sebagai bahan diskusi. Gerigi di tepi atas dan bawah itu tidak akan hilang, tidak peduli seberapa teliti kita memotong. Tetapi bayangkan kalau kita memotong lingkaran menjadi 32 juring. Geriginya jadi lebih halus. 64 juring? Lebih halus lagi. Semakin banyak potongan, semakin jauh gerigi-gerigi itu saling mengisi, dan susunan kita semakin mendekati persegi panjang yang sejati. Murid-murid yang tadinya skeptis akhirnya mengiyakan: bentuk ini "menuju" persegi panjang, meskipun tidak pernah persis menjadi persegi panjang. Sebuah pengalaman pertama menyentuh gagasan limit, tanpa saya perlu menyebut kata itu.
 
 ## Menghitung Panjang dan Lebar Susunan
 

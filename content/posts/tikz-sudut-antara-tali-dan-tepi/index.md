@@ -14,7 +14,7 @@ weight: 1
 
 Ada satu momen di kelas VIII kemarin yang membuat saya berhenti sebentar sebelum melanjutkan papan tulis. Kami sedang membahas lingkaran: sudut pusat, sudut keliling, tali, dan garis singgung. Saya menulis di papan sebuah gambar lingkaran dengan tali $AB$ dan garis singgung yang menyentuh lingkaran di titik $A$, lalu berkata, "Sudut antara tali dan garis singgung ini, besarnya setengah sudut pusat yang menghadap busur yang sama."
 
-Seorang anak di baris ketiga, sebut saja Raka, mengangkat tangan. "Bu, kok bisa yakin setengah? Kalau saya geser talinya, apakah tetap setengah?"
+Seorang anak di baris ketiga, sebut saja Raka, mengangkat tangan. "Pak, kok bisa yakin setengah? Kalau saya geser talinya, apakah tetap setengah?"
 
 Pertanyaan itu bagus. Dan jujur saja, seperempat detik saya panik, karena jawaban yang biasa saya dengar dari buku paket adalah "ya, itu sifatnya" — seolah-olah geometri sekadar kumpulan klaim yang harus ditelan. Padahal kemampuan matematika yang paling saya ingin tumbuhkan di kelas itu justru kebiasaan untuk tidak percaya sebelum membuktikan. Artikel ini adalah cerita bagaimana kami membuktikannya bersama, dan bagaimana TikZ membantu saya menggambar bukti itu dengan jujur.
 
@@ -86,6 +86,6 @@ Satu hal lagi yang tidak saya duga ketika mulai serius dengan TikZ untuk materi 
 
 Untuk rekan guru yang belum berani mencoba TikZ: tidak perlu langsung menggambar semuanya. Mulai dari satu topik yang paling sering digambar asal-asalan di papan — bagi saya lingkaran dan garis singgung adalah juaranya — lalu pelan-pelan kumpulkan filenya. Kumpulan kecil itu lama-lama jadi lemari gambar yang bisa dipakai ulang tiap tahun ajaran, dan tugas kita tinggal mengajar, bukan menggambar ulang dari nol setiap semester.
 
-Kelas VIII kami sudah pindah ke bab berikutnya. Tapi kemarin, waktu lewat koridor, Raka manggil saya dari jauh, "Bu, kalau tali sama singgung ketemu di titik yang bukan ujung tali, gimana?" Saya hanya senyum. Pertanyaan itu akan kami bahas — dan tentu saja, dibuktikan dulu sebelum dipercaya.
+Kelas VIII kami sudah pindah ke bab berikutnya. Tapi kemarin, waktu lewat koridor, Raka manggil saya dari jauh, "Pak, kalau tali sama singgung ketemu di titik yang bukan ujung tali, gimana?" Saya hanya senyum. Pertanyaan itu akan kami bahas — dan tentu saja, dibuktikan dulu sebelum dipercaya.
 
 > 📎 **Berkas TikZ lengkap:** [tikz-sudut-tali-singgung.tex](tex/tikz-sudut-tali-singgung.tex) — siap kompilasi (butuh paket `tikz`).

@@ -59,7 +59,7 @@ Ini menurut saya pelajaran yang lebih besar daripada sekadar keahlian menggambar
 
 ## Siswa yang menyadari segitiganya "sejajar"
 
-Percakapan kelas yang paling saya ingat dari materi ini datang bukan dari soal luas permukaan, melainkan dari seorang murid yang menatap jaring-jaring di layar lalu berkata, "Bu, kok segitiganya nggak ada yang ketiban sama alasnya?" Dia memperhatikan bahwa puncak-puncak segitiga tegak menghadap ke empat arah berbeda, tidak pernah menindih persegi alas. Pertanyaan itu membuka diskusi sepuluh menit tentang mengapa demikian: kalau segitiga itu menindih alas, berarti kita belum memotongnya, limasnya masih utuh.
+Percakapan kelas yang paling saya ingat dari materi ini datang bukan dari soal luas permukaan, melainkan dari seorang murid yang menatap jaring-jaring di layar lalu berkata, "Pak, kok segitiganya nggak ada yang ketiban sama alasnya?" Dia memperhatikan bahwa puncak-puncak segitiga tegak menghadap ke empat arah berbeda, tidak pernah menindih persegi alas. Pertanyaan itu membuka diskusi sepuluh menit tentang mengapa demikian: kalau segitiga itu menindih alas, berarti kita belum memotongnya, limasnya masih utuh.
 
 Saya tidak pernah menyiapkan pertanyaan itu. Ia muncul karena gambarnya rapi sampai ke detail, sehingga yang tampak "salah" di gambar-gambar asal-asalan justru jadi bahan diskusi di gambar yang jujur. Itu keuntungan yang tidak saya rencanakan, tapi sudah beberapa kali saya rasakan sejak mulai serius dengan TikZ: ketika media saya rapi, siswa menatapnya lebih lama, dan menatap lebih lama berarti bertanya lebih banyak.
 

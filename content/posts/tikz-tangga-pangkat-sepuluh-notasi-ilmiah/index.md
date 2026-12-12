@@ -45,7 +45,7 @@ Gambar papan itu saya pindahkan ke TikZ supaya bisa dipakai ulang di lembar kerj
 \end{tikzpicture}
 ```
 
-Bagian yang paling saya senangi dari TikZ di sini adalah `\foreach`. Saya tidak mengetik sepuluh tanda secara manual; saya minta TikZ menggambar tanda di setiap bilangan bulat dari $-3$ sampai $6$, dan jarak antartanda dijamin sama persis. Ini poin yang selalu saya tekankan ke diri sendiri: kalau gambar mengklaim "satu tangga naiknya sama tinggi", gambar itu sendiri harus membuktikan klaimnya. Garis papan tulis yang saya gambar tangan kemarin jaraknya tidak seragam, dan satu murid memang mengomentari itu — "Bu, tangga yang ini pendek." Dia benar, dan TikZ menyelesaikan kejujuran itu.
+Bagian yang paling saya senangi dari TikZ di sini adalah `\foreach`. Saya tidak mengetik sepuluh tanda secara manual; saya minta TikZ menggambar tanda di setiap bilangan bulat dari $-3$ sampai $6$, dan jarak antartanda dijamin sama persis. Ini poin yang selalu saya tekankan ke diri sendiri: kalau gambar mengklaim "satu tangga naiknya sama tinggi", gambar itu sendiri harus membuktikan klaimnya. Garis papan tulis yang saya gambar tangan kemarin jaraknya tidak seragam, dan satu murid memang mengomentari itu — "Pak, tangga yang ini pendek." Dia benar, dan TikZ menyelesaikan kejujuran itu.
 
 Label pangkatnya saya taruh di bawah setiap tanda:
 

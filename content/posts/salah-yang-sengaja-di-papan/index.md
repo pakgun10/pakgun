@@ -15,7 +15,7 @@ Ada satu momen tahun lalu yang sampai sekarang masih saya ingat. Saya sedang mem
 
 $$12 + 8 \div 4 \times 2 = 12 + 8 \div 8 = 12 + 1 = 13$$
 
-Lalu saya mundur satu langkah, memandang kelas, dan bertanya santai, "Ada yang terasa janggal?" Awalnya sunyi. Beberapa anak menunduk seolah takut menyalahkan guru. Tapi tidak lama, ada suara dari baris belakang. "Bu... yang dikali dulu sama yang dibagi, kiri ke kanan." Saya pura-pura baru sadar, garis-garis jawaban saya, dan tulis besar-besar di pojok papan: *GURU JUGA BISA SALAH.*
+Lalu saya mundur satu langkah, memandang kelas, dan bertanya santai, "Ada yang terasa janggal?" Awalnya sunyi. Beberapa anak menunduk seolah takut menyalahkan guru. Tapi tidak lama, ada suara dari baris belakang. "Pak... yang dikali dulu sama yang dibagi, kiri ke kanan." Saya pura-pura baru sadar, garis-garis jawaban saya, dan tulis besar-besar di pojok papan: *GURU JUGA BISA SALAH.*
 
 Ruangan langsung berubah. Anak-anak yang tadi diam jadi berani menunjuk kesalahan lain — bahkan kesalahan yang mereka tulis sendiri di lembar jawab ulangan tadi pagi. Sepertinya ada perizinan baru yang lahir di kelas itu: boleh salah, boleh mengoreksi, bahkan boleh mengoreksi guru.
 
@@ -46,7 +46,7 @@ Ketiga, jangan salah sengaja pada momen yang salah. Ada siswa yang mudah terpeng
 
 ## Sesekali, memang saya benar-benar salah
 
-Pernah satu kali terjadi kebalikan yang lucu. Saya menulis soal contoh di papan, lalu tanpa sadar saya sendiri yang salah hitung — ini salah sungguhan, bukan yang disengaja. Seorang siswa mengangkat tangan pelan-pelan, "Bu, tadi kok 7 kali 3 jadi 21 tapi sekarang jadi 23?" Saya cek ulang, dan memang salah. Yang saya lakukan hanya satu: berhenti, bilang terima kasih, dan tulis koreksinya di papan.
+Pernah satu kali terjadi kebalikan yang lucu. Saya menulis soal contoh di papan, lalu tanpa sadar saya sendiri yang salah hitung — ini salah sungguhan, bukan yang disengaja. Seorang siswa mengangkat tangan pelan-pelan, "Pak, tadi kok 7 kali 3 jadi 21 tapi sekarang jadi 23?" Saya cek ulang, dan memang salah. Yang saya lakukan hanya satu: berhenti, bilang terima kasih, dan tulis koreksinya di papan.
 
 Dari situ saya sadar, salah yang sengaja dan salah yang tidak sengaja ternyata bermuara ke tempat yang sama. Keduanya memberi pesan yang sama ke kelas: kebenaran tidak ditentukan oleh siapa yang bicara, tapi oleh apakah alasannya kuat. Seorang siswa yang berani mengoreksi guru di papan tulis biasanya tidak akan keberatan memeriksa ulang jawabannya sendiri di lembar ujian. Dan kebiasaan memeriksa ulang itu, kalau boleh jujur, lebih berharga daripada sepuluh soal latihan tambahan.
 
@@ -54,7 +54,7 @@ Dari situ saya sadar, salah yang sengaja dan salah yang tidak sengaja ternyata b
 
 Tentu saya tidak menjadikan kelas penuh kejutan salah setiap hari. Kecurigaan berlebihan juga buruk — siswa bisa jadi tidak percaya apa pun yang saya tulis, termasuk yang benar. Pola yang saya pegang sekarang sederhana: mayoritas jam pelajaran berjalan wajar dan benar, tapi secara sengaja ada satu-dua momen per minggu di mana papan tulis menyimpan kesalahan, dan siswa tidak pernah tahu kapan.
 
-Yang menarik, kesalahan yang paling sering mereka temukan justru kesalahan mereka sendiri. Ada siswa yang bilang, "Bu, di ulangan saya kemarin persis seperti itu." Saya hanya tersenyum. Berarti papan tulis tadi pagi bekerja lebih keras daripada koreksi merah kemarin sore.
+Yang menarik, kesalahan yang paling sering mereka temukan justru kesalahan mereka sendiri. Ada siswa yang bilang, "Pak, di ulangan saya kemarin persis seperti itu." Saya hanya tersenyum. Berarti papan tulis tadi pagi bekerja lebih keras daripada koreksi merah kemarin sore.
 
 ## Penutup: guru yang boleh salah
 

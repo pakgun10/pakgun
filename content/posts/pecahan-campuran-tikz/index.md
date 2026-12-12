@@ -11,7 +11,7 @@ math:
   enable: true
 ---
 
-Ada satu momen di kelas VIII yang tidak pernah saya lupakan. Saya menulis $\tfrac{7}{4}$ di papan, lalu bertanya, "Ini nilainya kira-kira berapa? Lebih kecil atau lebih besar dari satu?" Jawaban yang paling banyak muncul, dijawab dengan percaya diri: "Kecil, Bu, soalnya seven di atas empat... eh, maksudnya pecahan kan selalu di bawah satu."
+Ada satu momen di kelas VIII yang tidak pernah saya lupakan. Saya menulis $\tfrac{7}{4}$ di papan, lalu bertanya, "Ini nilainya kira-kira berapa? Lebih kecil atau lebih besar dari satu?" Jawaban yang paling banyak muncul, dijawab dengan percaya diri: "Kecil, Pak, soalnya seven di atas empat... eh, maksudnya pecahan kan selalu di bawah satu."
 
 Pecahan itu, dalam kepala banyak siswa, identik dengan "bagian kecil". Sebagian dari sesuatu. Maka ketika pembilangnya tiba-tiba lebih besar dari penyebut, mereka tidak punya tempat untuk meletakkan bilangan itu di peta pikiran mereka. Tidak heran kalau beberapa hari kemudian, saat kita masuk ke bilangan campuran, muncul pertanyaan yang sebenarnya jujur: "Bapak, ini satu bilangan atau dua bilangan?" Mereka melihat $1\tfrac{3}{4}$ dan bingung: apakah ini satu ditambah tiga per empat, atau semacam penulisan berdampingan yang artinya tidak jelas?
 

@@ -51,7 +51,7 @@ Sepuluh menit pertama seru. Setiap kelompok punya versi rute masing-masing, dan 
 
 Lalu saya lakukan hal yang selalu ingin saya lakukan di kelas: saya hapus peta itu dan ganti dengan empat lingkaran dan tujuh garis. "Pulau, sungai, bentuk daratan — hilang semua. Yang tersisa cuma ini." Awalnya ada yang protes, "Lho, peta kok jadi begini?" Tapi justru setelah gambar disederhanakan, diskusi bergeser dari "rute mana yang harus dicoba" ke pertanyaan yang jauh lebih matang: *apa yang membuat rute itu mustahil?*
 
-Saat itu pula seorang murid bernama Rafi menghitung sendiri garis yang menempel di tiap lingkaran dan berkata pelan, "Semua ganjil, Bu." Dia belum tahu istilah derajat, tapi dia sudah menemukan invarian yang dicari Euler lebih dari dua abad lalu. Saya cuma menegaskan penemuan dia di papan dan memberi nama untuknya. Momen seperti itu tidak bisa saya rencanakan, tapi bisa saya *persiapkan* — dan gambar yang tepat adalah salah satu caranya.
+Saat itu pula seorang murid bernama Rafi menghitung sendiri garis yang menempel di tiap lingkaran dan berkata pelan, "Semua ganjil, Pak." Dia belum tahu istilah derajat, tapi dia sudah menemukan invarian yang dicari Euler lebih dari dua abad lalu. Saya cuma menegaskan penemuan dia di papan dan memberi nama untuknya. Momen seperti itu tidak bisa saya rencanakan, tapi bisa saya *persiapkan* — dan gambar yang tepat adalah salah satu caranya.
 
 ## Menggambar Graf yang Jujur dengan TikZ
 

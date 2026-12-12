@@ -13,7 +13,7 @@ math:
 
 Kelas 7C hari itu baru saja menerima jangka. Bukan jangka besar untuk guru di papan, tapi jangka kecil murah yang saya beli sekotak — yang matanya agak liar kalau diputar terlalu cepat. Saya tulis satu soal di papan: *gambarlah garis yang membagi sudut 60 derajat menjadi dua bagian sama besar*. Tanpa busur derajat.
 
-Hampir seketika ada yang mengangkat tangan. "Bu, bagaimana caranya kalau tidak boleh pakai busur?" Pertanyaan itu sebenarnya inti dari seluruh pertemuan, dan saya sengaja tidak menjawabnya lebih dulu. Saya biarkan hening beberapa detik. Di pojok kelas, seorang siswa sudah mulai mencoba-coba menarik garis di tengah-tengah sudutnya, menebak-nebak posisinya. Kelihatannya benar di mata, tapi saya tahu betul seberapa licik sifat "kelihatannya benar" dalam geometri.
+Hampir seketika ada yang mengangkat tangan. "Pak, bagaimana caranya kalau tidak boleh pakai busur?" Pertanyaan itu sebenarnya inti dari seluruh pertemuan, dan saya sengaja tidak menjawabnya lebih dulu. Saya biarkan hening beberapa detik. Di pojok kelas, seorang siswa sudah mulai mencoba-coba menarik garis di tengah-tengah sudutnya, menebak-nebak posisinya. Kelihatannya benar di mata, tapi saya tahu betul seberapa licik sifat "kelihatannya benar" dalam geometri.
 
 <!--more-->
 
@@ -33,7 +33,7 @@ Mari kita buat sudut $AOB$ — sebut saja besarnya $60^\circ$, sudut yang ramah.
 2. Tancapkan jangka di $P$ dan di $Q$, dengan jari-jari yang **sama** — ini penting — buat dua busur yang saling berpotongan. Titik potongnya kita beri nama $M$.
 3. Tarik garis $OM$. Itulah garis bagi sudut kita.
 
-Langkah kedua itulah yang paling sering disalahpahami siswa. Ada yang membuka jangka lagi dengan ukuran baru, ada yang lupa bahwa dua busur itu harus ditarik dari *dua titik berbeda*. Kalau jangka kecilnya liar, dua busurnya tidak bertemu dan muncul pertanyaan klasik: "Bu, busurnya tidak ketemu."
+Langkah kedua itulah yang paling sering disalahpahami siswa. Ada yang membuka jangka lagi dengan ukuran baru, ada yang lupa bahwa dua busur itu harus ditarik dari *dua titik berbeda*. Kalau jangka kecilnya liar, dua busurnya tidak bertemu dan muncul pertanyaan klasik: "Pak, busurnya tidak ketemu."
 
 ## Kenapa Cara Itu Bekerja
 

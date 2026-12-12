@@ -27,7 +27,7 @@ Pada iterasi pertama, satu segitiga menjadi tiga segitiga yang tersisa. Pada ite
 
 $$S_n = 3^n$$
 
-Bagian ini yang paling saya suka saat mengajarkannya. Tiga pangkat $n$ bukan sekadar rumus yang muncul dari mana-mana; murid bisa menghitungnya sendiri dengan menelusuri gambar, satu segitiga per segitiga. Anak yang biasanya mengantuk saat bab pola bilangan justru sibuk menghitung: "Bu, kalau iterasi sepuluh berapa banyak segitiganya?" Jawaban $3^{10} = 59049$ membuat mereka terdiam sebentar — banyaknya segitiga tumbuh lebih cepat daripada yang imajinasi mereka tangkap.
+Bagian ini yang paling saya suka saat mengajarkannya. Tiga pangkat $n$ bukan sekadar rumus yang muncul dari mana-mana; murid bisa menghitungnya sendiri dengan menelusuri gambar, satu segitiga per segitiga. Anak yang biasanya mengantuk saat bab pola bilangan justru sibuk menghitung: "Pak, kalau iterasi sepuluh berapa banyak segitiganya?" Jawaban $3^{10} = 59049$ membuat mereka terdiam sebentar — banyaknya segitiga tumbuh lebih cepat daripada yang imajinasi mereka tangkap.
 
 Ada juga hitungan yang lebih menarik lagi untuk dibagikan: luas. Setiap iterasi membuang tepat seperempat dari luas yang tersisa, jadi luas yang tertinggal setelah iterasi ke-$n$ adalah $\left(\frac{3}{4}\right)^n$ dari luas semula. Angka ini mengecil terus, mendekati nol, tapi tidak pernah habis. Bentuknya tetap ada, luasnya lenyap. Ketika saya menyebutkan ini di kelas, ada murid yang menjawab, "Jadi gambarnya seperti bayangan?" Saya tidak pernah menemukan analogi yang lebih tepat dari yang itu.
 

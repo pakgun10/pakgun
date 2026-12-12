@@ -45,7 +45,7 @@ Setelah itu tinggal mempercantik: grid tipis untuk membantu siswa membaca koordi
 
 ## Dua kesalahan yang dulu sering saya buat
 
-Pertama, menggambar simetri secara "perkiraan". Dulu saya gambar dulu kaki kanan, lalu meniru kaki kirinya dengan mata. Hasilnya sering kali kaki kiri sedikit lebih landai, dan anak-anak yang jeli langsung protes: "Bu, kok nggak sama?" Mereka benar. Dengan koordinat yang dihitung, protes itu tidak pernah muncul lagi.
+Pertama, menggambar simetri secara "perkiraan". Dulu saya gambar dulu kaki kanan, lalu meniru kaki kirinya dengan mata. Hasilnya sering kali kaki kiri sedikit lebih landai, dan anak-anak yang jeli langsung protes: "Pak, kok nggak sama?" Mereka benar. Dengan koordinat yang dihitung, protes itu tidak pernah muncul lagi.
 
 Kedua, label yang nempel di garis. Sekali label menempel pada garis yang digambar dengan `line width` tebal, bagian hurufnya tertutup. Sekarang saya biasakan memberi jarak: label diletakkan di ruang kosong grid, bukan persis di atas garis.
 

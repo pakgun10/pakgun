@@ -12,7 +12,7 @@ math:
   enable: true
 ---
 
-Ada satu momen di kelas VIII yang saya ingat sampai sekarang. Saya baru menulis barisan angka di papan: 1, 1, 2, 3, 5, 8, 13. Belum sempat saya tanya polanya, sudah ada yang berseru dari bangku tengah, "Bu, kayak jumlah penjualan gapoktan di majelis!" Saya sempat terdiam. Ternyata angka Fibonacci itu tidak asing sama sekali untuk anak-anak yang tiap Jumat melihat orang dewasa menghitung setoran gabungan hasil panen: bulan ini jumlahnya bulan kemarin ditambah bulan lusa yang lalu. Barisan itu memang cara alam dan masyarakat mencatat pertumbuhan.
+Ada satu momen di kelas VIII yang saya ingat sampai sekarang. Saya baru menulis barisan angka di papan: 1, 1, 2, 3, 5, 8, 13. Belum sempat saya tanya polanya, sudah ada yang berseru dari bangku tengah, "Pak, kayak jumlah penjualan gapoktan di majelis!" Saya sempat terdiam. Ternyata angka Fibonacci itu tidak asing sama sekali untuk anak-anak yang tiap Jumat melihat orang dewasa menghitung setoran gabungan hasil panen: bulan ini jumlahnya bulan kemarin ditambah bulan lusa yang lalu. Barisan itu memang cara alam dan masyarakat mencatat pertumbuhan.
 
 Tapi tanya kebalikannya, anak-anak langsung bengong. Kalau suku ke-sepuluh, berapa? Kalau diteruskan sampai dua puluh, masihkah masuk akal dihitung pakai jari? Di titik inilah saya biasa melambatkan laju kelas dan menyuruh mereka menggambar. Karena barisan Fibonacci punya satu keistimewaan yang tidak dimiliki kebanyakan barisan lain: ia bisa *dijabarkan menjadi gambar*, bukan sekadar ditulis sebagai angka.
 
@@ -66,7 +66,7 @@ Saya juga biasa mengajak siswa menambahkan busur seperempat lingkaran di dalam t
 
 Dengan gambar yang sudah rapi, pertanyaan kelas berubah kualitas. Dulu pertanyaannya "berapa suku berikutnya?", sekarang muncul hal yang lebih menarik:
 
-- "Bu, kalau persegi kepingnya diterus sampai 21, kertasnya cukup tidak?" — pintu masuk bicara pertumbuhan eksponensial.
+- "Pak, kalau persegi kepingnya diterus sampai 21, kertasnya cukup tidak?" — pintu masuk bicara pertumbuhan eksponensial.
 - "Perbandingan sisi keping besar sama keping kecil itu berapa?" — siswa kelas VIII menghitung $13/8 = 1{,}625$, $21/13 \approx 1{,}615$, dan mulai curiga angkanya "mantap di satu bilangan". Perkenalan rasio emas datang sendiri, tanpa saya paksa.
 - "Kenapa susunannya berputar?" — dan diskusi arah putar menjadi diskusi tentang konsistensi konstruksi, hal yang nanti mereka butuhkan saat menggambar transformasi.
 

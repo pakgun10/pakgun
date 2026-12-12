@@ -31,7 +31,7 @@ Kali ini saya mencoba jalan yang berbeda. Saya bawa salinan resep nasi uduk vers
 
 Tugasnya sederhana, tapi saya sengaja tidak memberi instruksi cara menghitung: "Kelas ini akan buka bazar di acara pentas seni. Kita hanya punya beras 750 gram. Hitung semua bahan yang perlu disiapkan."
 
-Saya membiarkan mereka bekerja berkelompok selama hampir lima belas menit tanpa saya bicara apa pun. Yang menarik justru prosesnya. Ada kelompok yang langsung membuat tabel — kolom resep dan kolom bazar. Ada yang mencoba menggambar gelas dan beras di kertasnya, membagi menjadi bagian-bagian kecil. Ada juga yang terjebak, mencari-cari tahu apakah harus pakai rumus, dan memanggil saya: "Bu, ini soalnya perbandingan senilai atau perbandingan berbalik nilai?"
+Saya membiarkan mereka bekerja berkelompok selama hampir lima belas menit tanpa saya bicara apa pun. Yang menarik justru prosesnya. Ada kelompok yang langsung membuat tabel — kolom resep dan kolom bazar. Ada yang mencoba menggambar gelas dan beras di kertasnya, membagi menjadi bagian-bagian kecil. Ada juga yang terjebak, mencari-cari tahu apakah harus pakai rumus, dan memanggil saya: "Pak, ini soalnya perbandingan senilai atau perbandingan berbalik nilai?"
 
 Pertanyaan itu, sejujurnya, lebih berharga daripada jawaban mereka. Selama ini saya yang selalu memberi tahu "ini perbandingan senilai, silakan pakai rumus". Sekarang mereka yang harus memutuskan sendiri — dan keputusan itu hanya bisa diambil kalau mereka paham maknanya, bukan sekadar hafal namanya.
 
@@ -45,7 +45,7 @@ Dari situ kami naik ke notasi formal. Saya tulis di papan:
 
 $$\frac{500}{600} = \frac{750}{x}$$
 
-dan tanyakan kepada mereka, "Angka $x$ ini kenapa memang harus 900? Jelaskan dengan kata-kata kalian, jangan dengan rumus." Jawaban yang saya dapat cukup beragam — "karena santan ikut naik satu setengah kali", "karena perbandingan beras dan santan harus tetap sama, kalau tidak rasanya berubah", sampai satu yang saya ingat sampai sekarang: "kalau santannya tidak ikut, nasi uduknya jadi nasi uduk hambar, Bu, dan pembeli kabur." Lucu, tapi tepat.
+dan tanyakan kepada mereka, "Angka $x$ ini kenapa memang harus 900? Jelaskan dengan kata-kata kalian, jangan dengan rumus." Jawaban yang saya dapat cukup beragam — "karena santan ikut naik satu setengah kali", "karena perbandingan beras dan santan harus tetap sama, kalau tidak rasanya berubah", sampai satu yang saya ingat sampai sekarang: "kalau santannya tidak ikut, nasi uduknya jadi nasi uduk hambar, Pak, dan pembeli kabur." Lucu, tapi tepat.
 
 Sifat tetapnya hasil kali — kalau $500 \times x = 600 \times 750$, maka $x = 900$ — jadi terasa bukan sebagai rumus yang diturunkan, melainkan sebagai cara menuliskan hubungan yang sudah mereka pahami lewat resep.
 

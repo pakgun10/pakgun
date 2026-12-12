@@ -68,7 +68,7 @@ Sederhana, kan? Tapi di balik kesederhanaan itu ada pekerjaan yang tidak terliha
 
 ## Satu Pelajaran yang Tidak Dikira Siswa
 
-Ketika saya pertama kali memperlihatkan labirin versi TikZ saya ke kelas, reaksi pertama adalah kekaguman biasa: "Wah, Bu bisa bikin game?" Reaksi kedua lebih menarik: seorang anak bertanya, "Bu, dari mana tahu jalur kuningnya itu jalan yang benar?"
+Ketika saya pertama kali memperlihatkan labirin versi TikZ saya ke kelas, reaksi pertama adalah kekaguman biasa: "Wah, Pak bisa bikin game?" Reaksi kedua lebih menarik: seorang anak bertanya, "Pak, dari mana tahu jalur kuningnya itu jalan yang benar?"
 
 Pertanyaan itu membuka diskusi yang tidak saya rencanakan. Kami berdiskusi soal perbedaan antara *jalan yang tersedia* dan *jalan terpendek*. Di labirin sempurna, hanya ada satu jalan antara dua titik — itu sifat pohon. Jadi kalau jalur kuning saya menghubungkan pintu masuk dan pintu keluar, jalur itu pasti satu-satunya. Anak itu puas, dan saya ikut puas, karena satu gambar labirin jadi pintu masuk ke konsep yang biasanya hanya muncul di bab teori graf.
 

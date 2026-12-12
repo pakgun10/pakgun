@@ -73,7 +73,7 @@ Satu pertanyaan konteks itu lebih awet di kepala daripada dua nama rumus. Bahkan
 
 ## Penutup: Pekerjaan Nyata Adalah Rumus yang Belum Dinamai
 
-Yang membuat saya senang dari pelajaran itu bukan nilai ulangannya — meski jujur, soal berbalik nilai hari itu dijawab jauh lebih rapi dari tahun-tahun sebelumnya. Yang saya senang adalah kalimat Rina saat kelas bubar: "Jadi kalau saya kerja PR sendirian tiga jam, kalau diajak teman tinggal satu setengah jam ya, Bu... eh, Pak?" Dia bercanda, tapi kalimatnya persis model $x_1 y_1 = x_2 y_2$, hanya saja digubah dalam bahasa sehari-hari.
+Yang membuat saya senang dari pelajaran itu bukan nilai ulangannya — meski jujur, soal berbalik nilai hari itu dijawab jauh lebih rapi dari tahun-tahun sebelumnya. Yang saya senang adalah kalimat Rina saat kelas bubar: "Jadi kalau saya kerja PR sendirian tiga jam, kalau diajak teman tinggal satu setengah jam ya, Pak... eh, Pak?" Dia bercanda, tapi kalimatnya persis model $x_1 y_1 = x_2 y_2$, hanya saja digubah dalam bahasa sehari-hari.
 
 Sering kali materi matematika itu tidak sulit; yang sulit adalah urutannya. Kalau rumus diberi duluan, siswa belajar menghafal. Kalau pengalaman diberi duluan — pagar di depan rumah, tabel yang diisi bertahap, pertanyaan jebakan yang jujur — rumus tinggal menjadi nama untuk hal yang sudah mereka pahami. Dan nama untuk hal yang sudah dipahami itu tidak pernah mudah terlupa.
 

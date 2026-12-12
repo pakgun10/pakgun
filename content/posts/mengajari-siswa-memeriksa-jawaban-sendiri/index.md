@@ -40,7 +40,7 @@ Pertanyaan ketiga kadang memicu perdebatan bagus. Ada siswa yang menyelesaikan p
 
 Dulu saya jengah kalau siswa selesai duluan. Kelas yang tidak sama kemampuannya membuat murah anak yang cepat menganggur, jadi biasanya saya memberi soal tambahan. Sekarang saya ganti kebijakannya: yang selesai duluan boleh memeriksa pekerjaannya sendiri memakai ketiga pertanyaan itu, dan kalau menemukan serta memperbaiki kesalahan sendiri, mereka menandai huruf K kecil di pojok halaman.
 
-Huruf K tidak menambah nilai. Tapi sepuluh menit pertama pemberlakannya, delapan anak menemukan kesalahan sendiri dan dengan senyum campur malu menandainya. Ada yang berkata, "Bu, tadi saya baca sekali langsung ketemu salahnya, padahal waktu ngerjain nggak sadar." Persis pengalaman Rafi. Ada jarak antara menulis dan memeriksa — mata yang baru saja menulis ternyata buta terhadap kesalahan tulisannya sendiri, dan jarak waktu itu menolong.
+Huruf K tidak menambah nilai. Tapi sepuluh menit pertama pemberlakannya, delapan anak menemukan kesalahan sendiri dan dengan senyum campur malu menandainya. Ada yang berkata, "Pak, tadi saya baca sekali langsung ketemu salahnya, padahal waktu ngerjain nggak sadar." Persis pengalaman Rafi. Ada jarak antara menulis dan memeriksa — mata yang baru saja menulis ternyata buta terhadap kesalahan tulisannya sendiri, dan jarak waktu itu menolong.
 
 Untuk anak yang lambat seperti Danu, lima menit pemeriksaan justru lebih aman daripada soal tambahan. Ia tidak dikejar jumlah soal, dia dikejar kualitas satu lembar. Nilainya tidak selalu naik besar, tapi kesalahan salin dan kesalahan satuan di lembarannya berkurang terasa, dan yang lebih penting: tidak ada lagi rasa kaget saat lembaran kembali merah.
 

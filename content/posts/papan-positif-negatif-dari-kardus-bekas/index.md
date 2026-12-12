@@ -45,7 +45,7 @@ Aturan dasarnya satu kalimat: **keping hitam menambah, keping merah mengurangi.*
 
 Misalnya $5 + 3$. Siswa taruh 5 keping hitam di garis bilangan mulai dari nol, maju 3 langkah, mendarat di 8. Tidak menarik, memang — ini soal SD yang sudah lancar. Yang menarik dimulai di sini:
 
-$5 + (-3)$. Lima keping hitam di garis. Lalu datang tiga keping merah dari kantong kanan. Anak menaruh satu keping merah di dekat keping hitam, dan saya tak pernah bosan menunggu momen ini: ada anak yang bertanya, "Bu, ini dua-duanya ditaruh apa dihapus?" Di kelas saya tahun lalu, yang bertanya namanya Dinar. Dia menaruh keping merah di atas keping hitam, menatap saya, menatap kepingnya lagi, lalu berkata pelan, "Oh. Saling habis."
+$5 + (-3)$. Lima keping hitam di garis. Lalu datang tiga keping merah dari kantong kanan. Anak menaruh satu keping merah di dekat keping hitam, dan saya tak pernah bosan menunggu momen ini: ada anak yang bertanya, "Pak, ini dua-duanya ditaruh apa dihapus?" Di kelas saya tahun lalu, yang bertanya namanya Dinar. Dia menaruh keping merah di atas keping hitam, menatap saya, menatap kepingnya lagi, lalu berkata pelan, "Oh. Saling habis."
 
 Saya tidak menjelaskan apa pun. Dia yang menemukannya. Tiga keping merah menghabiskan tiga keping hitam, tersisa dua keping hitam, jawabannya 2. Istilah "nilainya berlawanan dan jumlahnya nol" yang di buku tertulis rapi di kotak definisi, di papan itu bernama "saling habis". Dan "saling habis" itu milik anak-anak.
 
@@ -57,17 +57,17 @@ Saya tidak menjelaskan apa pun. Dia yang menemukannya. Tiga keping merah menghab
 
 Bagian yang paling saya tunggu adalah pengurangan. $3 - 5$, misalnya. Anak taruh tiga keping hitam, lalu disuruh mengambil lima. Tersedia tiga. Di titik ini biasanya kelas hening sebentar — dan justru keheningan itu yang saya cari. Anak merasa sesuatu yang ganjil: ingin mengambil lima, tapi cuma ada tiga.
 
-Dari keheningan itu, hampir selalu ada yang menemukan jalan keluarnya sendiri: "Bu, boleh tambah keping nol?" Dari mana keping nol? Ya dari pasangan hitam-merah yang saling menghabis. Tambah satu pasang: tetap nilainya 3, tapi keping hitamnya jadi empat. Tambah dua pasang: hitam jadi lima. Sekarang bisa ambil lima keping hitam. Tersisa? Tiga keping merah. Jawabannya $-3$.
+Dari keheningan itu, hampir selalu ada yang menemukan jalan keluarnya sendiri: "Pak, boleh tambah keping nol?" Dari mana keping nol? Ya dari pasangan hitam-merah yang saling menghabis. Tambah satu pasang: tetap nilainya 3, tapi keping hitamnya jadi empat. Tambah dua pasang: hitam jadi lima. Sekarang bisa ambil lima keping hitam. Tersisa? Tiga keping merah. Jawabannya $-3$.
 
 Kalau Anda pernah mengajar materi ini, Anda tahu betapa berharganya momen itu. Konsep "menambah pasangan yang jumlahnya nol tidak mengubah nilai" — yang biasanya cuma jadi catatan kaki di buku — di papan itu jadi keterampilan yang harus dipakai untuk menyelesaikan masalah. Anak tidak diberi tahu; anak dipaksa menemukan.
 
-Pengurangan dengan bilangan negatif, yang biasanya jadi neraka, jadi tahap lanjutan yang masuk akal: $4 - (-2)$. Empat keping hitam di garis, lalu diminta "mengurangi dua keping merah" — padahal tidak ada keping merah sama sekali. Gimana caranya mengurangi sesuatu yang tidak ada? Siswa menggeleng. Saya senyum. Lalu seseorang, biasanya yang paling ribut tadi, berkata: "Tambahin keping merahnya dulu, Bu. Yang saling habis juga." Dan begitu keping merah muncul, "mengurangi keping merah" berarti mengambil dua keping merah yang paling dekat — pasangan hitam-merahnya ikut bubar, dua keping hitam lepas, tersisa enam keping hitam. Jawabannya 6. Rumus "mengurangi bilangan negatif sama dengan menambah" tidak pernah saya sebut. Dia muncul sendiri.
+Pengurangan dengan bilangan negatif, yang biasanya jadi neraka, jadi tahap lanjutan yang masuk akal: $4 - (-2)$. Empat keping hitam di garis, lalu diminta "mengurangi dua keping merah" — padahal tidak ada keping merah sama sekali. Gimana caranya mengurangi sesuatu yang tidak ada? Siswa menggeleng. Saya senyum. Lalu seseorang, biasanya yang paling ribut tadi, berkata: "Tambahin keping merahnya dulu, Pak. Yang saling habis juga." Dan begitu keping merah muncul, "mengurangi keping merah" berarti mengambil dua keping merah yang paling dekat — pasangan hitam-merahnya ikut bubar, dua keping hitam lepas, tersisa enam keping hitam. Jawabannya 6. Rumus "mengurangi bilangan negatif sama dengan menambah" tidak pernah saya sebut. Dia muncul sendiri.
 
 ## Apa yang Berubah Setelah Papan Itu Ada
 
 Saya tidak mau berlebihan. Papan kardus ini bukan tongkat ajaib. Nilai ulangan harian anak saya tidak tiba-tiba semua 90. Tapi ada beberapa hal yang jelas berubah.
 
-Pertama, jumlah pertanyaan di kelas naik drastis. Kepingan yang bisa digeser membuat anak berani mencoba kombinasi yang tidak saya minta. "Bu, kalau minusnya lebih banyak dari plusnya terus ditambah minus lagi gimana?" Pertanyaan seperti itu jarang muncul waktu materinya cuma di papan tulis.
+Pertama, jumlah pertanyaan di kelas naik drastis. Kepingan yang bisa digeser membuat anak berani mencoba kombinasi yang tidak saya minta. "Pak, kalau minusnya lebih banyak dari plusnya terus ditambah minus lagi gimana?" Pertanyaan seperti itu jarang muncul waktu materinya cuma di papan tulis.
 
 Kedua, miskonsepsi jadi terlihat. Dulu, kesalahan anak baru ketahuan waktu saya koreksi jawaban di kertas — saat pemahaman yang salah sudah mengendap. Sekarang, kesalahan itu muncul di atas papan, di depan mata saya, dalam bentuk keping yang salah taruh, dan bisa dibetulkan sebelum sempat mengendap.
 

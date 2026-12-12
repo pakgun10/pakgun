@@ -11,7 +11,7 @@ math:
   enable: true
 ---
 
-Ada satu momen yang setiap tahun selalu terulang di kelas saya. Kita sedang membahas FPB, dan sebuah murid mengangkat tangan dengan wajah jujur: "Bu, kalau faktornya sudah ketemu lewat pohon faktor, kenapa harus belajar cara lain?" Pertanyaan itu tidak pernah saya jawab enteng. Karena jujur saja, pohon faktor memang cukup. Untuk angka-angka kecil di buku paket, pohon faktor selalu menang dalam hal kecepatan.
+Ada satu momen yang setiap tahun selalu terulang di kelas saya. Kita sedang membahas FPB, dan sebuah murid mengangkat tangan dengan wajah jujur: "Pak, kalau faktornya sudah ketemu lewat pohon faktor, kenapa harus belajar cara lain?" Pertanyaan itu tidak pernah saya jawab enteng. Karena jujur saja, pohon faktor memang cukup. Untuk angka-angka kecil di buku paket, pohon faktor selalu menang dalam hal kecepatan.
 
 Masalahnya, dunia tidak selalu memberi kita angka 24 dan 36. Suatu hari siswa akan bertemu dua bilangan yang besar dan tidak rajin difaktorkan, dan di titik itu mereka butuh alat yang lain. Alat itu sudah ada sejak lebih dari dua ribu tahun lalu, dan namanya algoritma Euclid.
 
@@ -80,7 +80,7 @@ Pertama, algoritma ini melatih sesuatu yang jarang tersentuh di materi lain: ber
 
 Kedua, ini pintu masuk yang enak ke ide "algoritma" sebelum mereka ketemu istilah itu di pelajaran informatika. Prosedur yang sama diulang, hasilnya dipakai untuk langkah berikutnya, dan ada kondisi berhenti yang jelas. Saya tidak perlu menyebut kata flowchart atau pseudocode; pengalaman menara persegi yang menyusut itu sudah menanamkan idenya.
 
-Ketiga — dan ini yang paling sering saya syukuri — algoritma ini mengubah hubungan siswa dengan soal bilangan besar. Kelas saya pernah mencoba FPB dari 2024 dan 1024 dengan cara ini. Menebak ubinnya mustahil, pohon faktornya mengerikan, tapi pembagian bersusunnya cuma tiga baris. Ada satu murid yang bilang, "jadi matematikanya tuh nemu jalan pintas, ya, Bu." Saya tidak punya kalimat penutup yang lebih bagus dari itu.
+Ketiga — dan ini yang paling sering saya syukuri — algoritma ini mengubah hubungan siswa dengan soal bilangan besar. Kelas saya pernah mencoba FPB dari 2024 dan 1024 dengan cara ini. Menebak ubinnya mustahil, pohon faktornya mengerikan, tapi pembagian bersusunnya cuma tiga baris. Ada satu murid yang bilang, "jadi matematikanya tuh nemu jalan pintas, ya, Pak." Saya tidak punya kalimat penutup yang lebih bagus dari itu.
 
 ## Catatan Praktis di Kelas
 

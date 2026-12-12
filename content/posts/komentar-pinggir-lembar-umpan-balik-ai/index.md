@@ -47,7 +47,7 @@ Setelah beberapa minggu mencoba, alur yang bertahan sampai sekarang sederhana:
 2. Untuk tiap pola kesalahan, saya minta AI membuat tiga varian draf komentar dengan nada berbeda: satu membangun, satu menantang, satu netral-singkat.
 3. Saya sunting tiap draf sebelum ditulis di lembar siswa — memotong kata-kata yang terlalu formal, menambahkan sesuatu yang personal ("ingat percobaan kita di papan tulis kemarin").
 
-Langkah ketiga yang paling penting, dan paling sering dilewati kalau saya lelah. Sekali saya iseng tidak menyunting dan langsung salin komentar AI ke lembar siswa, dua hari kemudian ada anak bertanya, "Bu, kata-kata di lembar saya ini bahasa buku ya?" Ia bukan menyalahkan — hanya mengamati. Tapi itu cukup membuat saya sadar: siswa mengenali suara gurunya, dan umpan balik yang kehilangan suara itu kehilangan sebagian kekuatannya.
+Langkah ketiga yang paling penting, dan paling sering dilewati kalau saya lelah. Sekali saya iseng tidak menyunting dan langsung salin komentar AI ke lembar siswa, dua hari kemudian ada anak bertanya, "Pak, kata-kata di lembar saya ini bahasa buku ya?" Ia bukan menyalahkan — hanya mengamati. Tapi itu cukup membuat saya sadar: siswa mengenali suara gurunya, dan umpan balik yang kehilangan suara itu kehilangan sebagian kekuatannya.
 
 ## Yang AI Tidak Bisa Lihat
 

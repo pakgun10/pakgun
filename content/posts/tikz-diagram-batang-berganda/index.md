@@ -61,7 +61,7 @@ Ketiga, **legenda**. Ini bagian yang paling sering saya kelirukan sendiri di per
 
 Ketika saya tampilkan diagram hasil TikZ ini di kelas, diskusinya berubah arah dibanding biasanya. Kalau dulu saya cuma minta siswa "bacakan grafik ini", kali ini saya tanya: *apa yang membuat grafik ini mudah dibaca, dan apa yang akan hilang kalau pasangan batangnya kita acak posisinya?*
 
-Jawaban siswa bervariasi, dan di situlah kekayaannya. Ada yang bilang "kan kelihatan langsung mana yang menang". Ada yang lebih tajam: "kalau diacak, sepertinya masih bisa dibaca, tapi capek, Bu, harus ingat warna terus". Yang terakhir ini yang paling saya suka, karena menyentuh inti masalahnya: grafik yang baik *menghemat kerja pembaca*. Warna dan susunan batang bukan hiasan, tapi sistem yang membantu mata memproses perbandingan dengan cepat.
+Jawaban siswa bervariasi, dan di situlah kekayaannya. Ada yang bilang "kan kelihatan langsung mana yang menang". Ada yang lebih tajam: "kalau diacak, sepertinya masih bisa dibaca, tapi capek, Pak, harus ingat warna terus". Yang terakhir ini yang paling saya suka, karena menyentuh inti masalahnya: grafik yang baik *menghemat kerja pembaca*. Warna dan susunan batang bukan hiasan, tapi sistem yang membantu mata memproses perbandingan dengan cepat.
 
 Saya tutup sesi itu dengan tugas kecil: mereka harus menemukan satu pasangan siswa (misal siswa ke-6) di mana 7B menang, dan menjelaskan kenapa kesimpulan "7A selalu lebih baik" itu salah. Semua berhasil menemukannya—dan ini, jujur saja, jauh lebih meyakinkan daripada penjelasan saya di papan tentang "cara membaca diagram".
 

@@ -22,7 +22,7 @@ Perubahan kecilnya bermula dari pertanyaan yang saya pinjam dari sebuah diskusi 
 
 Jadi sekarang, ketika ada siswa maju ke depan dan menulis penyelesaian, saya tidak langsung menilai jawabannya. Saya menulis di papan tulis, di pojok kanan, nama dia, lalu satu-dua kata tentang caranya: "Cara Sinta: Tabel." "Cara Bagas: Sketsa dulu." "Cara Nadia: Coba angka kecil." Tidak lebih dari itu. Tapi efeknya di kelas lumayan luar biasa untuk ukuran usaha sekecil itu.
 
-Alasannya sederhana. Nama di papan tulis itu membuat sesuatu. Anak yang strateginya ditulis namanya itu duduk lebih tegak sepanjang jam pelajaran itu. Dan anak-anak lain mulai menyebut strategi itu dengan nama pemiliknya, "Bu, pakai cara Sinta aja" — dan dalam bahasa mereka yang santai itu, sebenarnya sedang terjadi sesuatu yang serius: mereka mulai memperlakukan strategi sebagai benda yang bisa dimiliki, dibandingkan, dan dipinjam.
+Alasannya sederhana. Nama di papan tulis itu membuat sesuatu. Anak yang strateginya ditulis namanya itu duduk lebih tegak sepanjang jam pelajaran itu. Dan anak-anak lain mulai menyebut strategi itu dengan nama pemiliknya, "Pak, pakai cara Sinta aja" — dan dalam bahasa mereka yang santai itu, sebenarnya sedang terjadi sesuatu yang serius: mereka mulai memperlakukan strategi sebagai benda yang bisa dimiliki, dibandingkan, dan dipinjam.
 
 ## Tiga Strategi yang Punya Nama di Kelas Saya
 

@@ -13,7 +13,7 @@ math:
   enable: true
 ---
 
-Ada satu momen setiap tahun yang saya tunggu-tunggu, dan sekaligus takut kehilangan: momen ketika siswa kelas VII menyadari bahwa jawaban perkalian pecahan bisa lebih kecil daripada kedua bilangannya. "Bu/Pak, kok dikali malah jadi kecil?" Itu pertanyaan yang bagus. Sayangnya, kalau kita buru-buru menjawab dengan aturan "kalikan atas, kalikan bawah", pertanyaan bagus itu mati di tempat. Anak itu dapat prosedurnya, tapi kehilangan maknanya.
+Ada satu momen setiap tahun yang saya tunggu-tunggu, dan sekaligus takut kehilangan: momen ketika siswa kelas VII menyadari bahwa jawaban perkalian pecahan bisa lebih kecil daripada kedua bilangannya. "Pak, kok dikali malah jadi kecil?" Itu pertanyaan yang bagus. Sayangnya, kalau kita buru-buru menjawab dengan aturan "kalikan atas, kalikan bawah", pertanyaan bagus itu mati di tempat. Anak itu dapat prosedurnya, tapi kehilangan maknanya.
 
 Tahun lalu saya mengalaminya langsung. Di satu kelas, hampir separuh anak menjawab $\frac{2}{3} \times \frac{1}{2} = \frac{2}{5}$. Bukan karena mereka tidak bisa menghitung — mereka menghitung dengan sangat konsisten: dua kali satu di atas, tiga kali dua di bawah. Prosedurnya benar, tetapi pembilang dan penyebut mereka perlakukan sama padahal tidak. Ketika saya tanya "pecahan itu bagian dari apa?", jawabannya lirih: "bagian dari... yang atas?"
 

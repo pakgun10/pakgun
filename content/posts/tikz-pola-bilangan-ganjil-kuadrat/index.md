@@ -15,7 +15,7 @@ Minggu lalu, di kelas VIII, saya menulis satu baris angka di papan:
 
 $$1 + 3 + 5 + 7 + 9 + 11 = ?$$
 
-Jawaban pertama yang muncul adalah suara serempak: "Tiga puluh satu, Bu!" Lalu saya tulis di bawahnya $6^2 = 36$, dan kelas jadi hening sejenak. Ada yang mengangkat tangan, "Bu, kok tadi salah ya?" Ternyata tidak ada yang salah — dua-duanya benar, dan justru di situ letak kejutannya. Jumlah enam bilangan ganjil pertama itu sama dengan $6^2$. Sepuluh detik kemudian ada yang menyahut dari pojok kelas, "Kebetulan mungkin, Bu?"
+Jawaban pertama yang muncul adalah suara serempak: "Tiga puluh satu, Pak!" Lalu saya tulis di bawahnya $6^2 = 36$, dan kelas jadi hening sejenak. Ada yang mengangkat tangan, "Pak, kok tadi salah ya?" Ternyata tidak ada yang salah — dua-duanya benar, dan justru di situ letak kejutannya. Jumlah enam bilangan ganjil pertama itu sama dengan $6^2$. Sepuluh detik kemudian ada yang menyahut dari pojok kelas, "Kebetulan mungkin, Pak?"
 
 Nah, kata "kebetulan" itu yang menurut saya paling berharga. Kalau dibiarkan, siswa akan mencatat identitas ini di buku sebagai fakta yang tinggal dihafal: jumlah $n$ bilangan ganjil pertama sama dengan $n^2$. Tapi kalau "kebetulan" itu diberi tempat, dia bisa berubah menjadi pemahaman yang menetap. Dan cara paling jujur yang saya temukan untuk memberi tempat pada kebetulan adalah menggambar.
 
@@ -27,7 +27,7 @@ $$1 + 3 + 5 + 7 = 16 = 4^2$$
 
 $$1 + 3 + 5 + 7 + 9 = 25 = 5^2$$
 
-Di kelas itu ada Nadia — bukan nama sebenarnya — yang biasanya paling cepat curiga kalau saya menyiapkan jebakan. Dia bilang, "Kalau kebetulan dua kali, itu bukan kebetulan lagi, Bu." Kalimat itu saya tulis di papan, di dalam kotak. Saya suka sekali kalimat semacam itu, karena kalimat seperti itu yang justru jarang muncul di kisi-kisi, tapi paling menentukan cara pandang anak terhadap matematika.
+Di kelas itu ada Nadia — bukan nama sebenarnya — yang biasanya paling cepat curiga kalau saya menyiapkan jebakan. Dia bilang, "Kalau kebetulan dua kali, itu bukan kebetulan lagi, Pak." Kalimat itu saya tulis di papan, di dalam kotak. Saya suka sekali kalimat semacam itu, karena kalimat seperti itu yang justru jarang muncul di kisi-kisi, tapi paling menentukan cara pandang anak terhadap matematika.
 
 Tapi percaya saja pada pola lima langkah itu juga belum ilmiah. Matematika menuntut alasan: *kenapa* jumlah bilangan ganjil itu selalu kuadrat? Di titik inilah gambar bekerja lebih cepat dari aljabar.
 
@@ -76,7 +76,7 @@ Dari sini, kalau kita buka berturut-turut dari $n$ sampai $1$, semua suku $(n-1)
 
 $$1 + 3 + 5 + \dots + (2n-1) = n^2$$
 
-Perhatikan apa yang terjadi di sini: rumus itu tidak diturunkan dengan "aljabar yang cunning" semata, tapi dengan cerita dari gambar — kolom kanan, baris atas, pojok yang dihitung dua kali. Siswa yang saat itu mengangkat "kebetulan mungkin, Bu" bisa melihat sendiri bahwa tidak ada satu kotak pun yang datang dari kebetulan.
+Perhatikan apa yang terjadi di sini: rumus itu tidak diturunkan dengan "aljabar yang cunning" semata, tapi dengan cerita dari gambar — kolom kanan, baris atas, pojok yang dihitung dua kali. Siswa yang saat itu mengangkat "kebetulan mungkin, Pak" bisa melihat sendiri bahwa tidak ada satu kotak pun yang datang dari kebetulan.
 
 ## Yang Saya Catat di Jurnal Hari Itu
 

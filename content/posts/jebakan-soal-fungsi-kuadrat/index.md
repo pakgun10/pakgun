@@ -23,7 +23,7 @@ Miskonsepsi yang paling sering saya temui soal fungsi kuadrat $f(x) = ax^2 + bx 
 
 Jadi di salah satu versi soal, saya sengaja memilih koefisien yang membuat absis puncaknya pecahan: $f(x) = 2x^2 - 6x + 5$. Puncaknya ada di $x = \frac{6}{4} = 1{,}5$ — bukan bilangan bulat. Pengecoh yang saya pasang: "1" dan "2". Dua-duanya bilangan bulat yang "dekat", dan siswa yang tidak percaya diri dengan pecahan akan lompat ke salah satunya. Yang menjawab 1,5 adalah siswa yang benar-benar menyelesaikan $-\frac{b}{2a}$ sampai tuntas.
 
-Yang menarik, tahun lalu ada siswa saya yang menjawab 2, lalu saat kita bahas bersama dia berkata, "Bu, saya pikir puncaknya pasti di bilangan bulat, karena semua grafik di buku puncaknya begitu." Saya diam sebentar. Dia benar — di buku paket, hampir semua contoh sengaja memilih angka yang cantik. Jebakan kecil di soal saya justru membuka percakapan tentang itu.
+Yang menarik, tahun lalu ada siswa saya yang menjawab 2, lalu saat kita bahas bersama dia berkata, "Pak, saya pikir puncaknya pasti di bilangan bulat, karena semua grafik di buku puncaknya begitu." Saya diam sebentar. Dia benar — di buku paket, hampir semua contoh sengaja memilih angka yang cantik. Jebakan kecil di soal saya justru membuka percakapan tentang itu.
 
 ![Pencarian titik puncak pada parabola f(x) = 2x² - 6x + 5, dengan puncak di x = 1,5](puncak-parabola.png)
 

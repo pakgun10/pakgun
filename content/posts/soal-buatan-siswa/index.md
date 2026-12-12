@@ -19,11 +19,11 @@ Saya tidak menyangka sesederhana itu bisa begitu mengguncang kelas.
 
 <!--more-->
 
-## "Ini lebih susah dari mengerjakan, Bu"
+## "Ini lebih susah dari mengerjakan, Pak"
 
 Ketentuan saya sederhana. Soalnya harus tentang barisan aritmetika atau geometri. Harus ada angka yang masuk akal — bukan seperti barisan yang suku pertamanya jutaan dan rasionya nol koma tiga. Harus bisa diselesaikan temannya dalam waktu yang wajar, jadi mereka diminta menyelesaikan soal buatan sendiri dulu sebelum menukarnya. Kalau soalnya tidak bisa diselesaikan si penulis sendiri, itu sinyal pertama bahwa ada yang belum paham.
 
-Fase yang paling saya nikmati justru fase menyusun soalnya. Anak-anak yang biasa diam saat saya memberi soal, hari itu ramai dengan pertanyaan yang berbeda arahnya. Bukan "Bu, nomor dua gimana?" tapi "Bu, kalau rasionya negatif boleh?" dan "Nanti yang ditanya suku ke berapa itu harus ada tulisannya ya?"
+Fase yang paling saya nikmati justru fase menyusun soalnya. Anak-anak yang biasa diam saat saya memberi soal, hari itu ramai dengan pertanyaan yang berbeda arahnya. Bukan "Pak, nomor dua gimana?" tapi "Pak, kalau rasionya negatif boleh?" dan "Nanti yang ditanya suku ke berapa itu harus ada tulisannya ya?"
 
 Mereka mempertanyakan struktur soal. Hal yang biasanya hanya saya yang menyentuhnya.
 
@@ -48,7 +48,7 @@ Tidak semua berjalan mulus. Ada tiga hal yang kalau saya ulangi, akan saya beda 
 
 Pertama, waktu. Sepuluh menit yang saya janjikan berubah jadi hampir setengah jam karena menyusun soal memakan waktu lebih lama dari mengerjakan. Untuk pertama kali, itu wajar — tapi kalau mau jadi kebiasaan, harus ada jatah waktunya yang jujur, bukan sisa waktu yang kebetulan ada.
 
-Kedua, soal yang "menyerah". Ada siswa yang menyerahkan soal tanpa kunci, dengan alasan "soalnya terlalu susah, Bu, jadi gak aku kerjain dulu". Itu bukan soal — itu imbauan. Saya jadikan momen diskusi kecil: kalau penulisnya sendiri tidak sanggup, siapa yang sanggup? Wajib dikerjakan sendiri dulu. Aturan itu ternyata berfungsi dua kali: sebagai penyaring kualitas soal dan sebagai alat diagnosis diri.
+Kedua, soal yang "menyerah". Ada siswa yang menyerahkan soal tanpa kunci, dengan alasan "soalnya terlalu susah, Pak, jadi gak aku kerjain dulu". Itu bukan soal — itu imbauan. Saya jadikan momen diskusi kecil: kalau penulisnya sendiri tidak sanggup, siapa yang sanggup? Wajib dikerjakan sendiri dulu. Aturan itu ternyata berfungsi dua kali: sebagai penyaring kualitas soal dan sebagai alat diagnosis diri.
 
 Ketiga, kecemburuan peringkat. Beberapa siswa mengeluh soal temannya lebih gampang dari soal mereka. Saya balas dengan pertanyaan: "Kalau kamu yang dapat soal itu, nilainya pasti 100. Tapi apa kamu jadi paham lebih banyak?" Hening sebentar, lalu mereka mengerti sendiri bahwa yang dinilai hari itu bukan skor — tapi kualitas soal yang mereka tulis.
 
@@ -56,7 +56,7 @@ Ketiga, kecemburuan peringkat. Beberapa siswa mengeluh soal temannya lebih gampa
 
 Karena penulisnya siswa, cara saya menilai juga tidak bisa lagi seperti biasa. Skor jawaban temannya jadi bagian kecil; yang besar justru soalnya sendiri. Saya menilai tiga hal: apakah soalnya masuk akal secara matematis, apakah kuncinya benar, dan apakah penulisnya bisa menjelaskan kenapa langkah penyelesaiannya seperti itu.
 
-Hal ketiga itulah yang paling saya sayangi. Siswa yang bisa menjelaskan kunci jawabannya sendiri — lantaran ia yang menulisnya — mempraktikkan sesuatu yang di ulangan biasa hampir tidak pernah saya minta: mempertanggungjawabkan langkah, bukan sekadar menemukan angka. Ketika saya tanya ke Rifa kenapa ia memilih rasio 3, ia menjawab "biar jawabannya gak gampang ditebak temanku, Bu, aku takut dia tinggal lihat polanya." Kalimat itu — tentang membuat soal yang adil tapi menantang — itu pekerjaan yang biasanya saya lakukan diam-diam di meja guru.
+Hal ketiga itulah yang paling saya sayangi. Siswa yang bisa menjelaskan kunci jawabannya sendiri — lantaran ia yang menulisnya — mempraktikkan sesuatu yang di ulangan biasa hampir tidak pernah saya minta: mempertanggungjawabkan langkah, bukan sekadar menemukan angka. Ketika saya tanya ke Rifa kenapa ia memilih rasio 3, ia menjawab "biar jawabannya gak gampang ditebak temanku, Pak, aku takut dia tinggal lihat polanya." Kalimat itu — tentang membuat soal yang adil tapi menantang — itu pekerjaan yang biasanya saya lakukan diam-diam di meja guru.
 
 ## Kenapa Ini Terasa Berat Padahal Seharusnya Ringan
 

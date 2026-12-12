@@ -59,7 +59,7 @@ Hasil kompilasinya bisa Anda lihat di atas. Yang saya suka dari gambar seperti i
 
 ## Apa yang Berubah di Kelas
 
-Tahun lalu, materi ini saya ajarkan dengan gambar hasil coretan papan tulis. Tahun ini saya bawa gambar hasil TikZ yang sama untuk semua soal latihan — gambar yang konsisten dari soal nomor satu sampai terakhir, dengan konvensi tanda busur yang tidak berubah-ubah. Bedanya terasa pada satu hal: pertanyaan siswa berubah. Dulu yang sering muncul "Bu, yang mana sehadapnya?" — pertanyaan yang menandakan mereka belum bisa *membaca* gambar. Sekarang yang lebih sering muncul justru "Kalau transversalnya digeser miring ke arah lain, apakah $\alpha$-nya berubah?" — pertanyaan yang menandakan mereka sudah berpikir tentang hubungan, bukan posisi.
+Tahun lalu, materi ini saya ajarkan dengan gambar hasil coretan papan tulis. Tahun ini saya bawa gambar hasil TikZ yang sama untuk semua soal latihan — gambar yang konsisten dari soal nomor satu sampai terakhir, dengan konvensi tanda busur yang tidak berubah-ubah. Bedanya terasa pada satu hal: pertanyaan siswa berubah. Dulu yang sering muncul "Pak, yang mana sehadapnya?" — pertanyaan yang menandakan mereka belum bisa *membaca* gambar. Sekarang yang lebih sering muncul justru "Kalau transversalnya digeser miring ke arah lain, apakah $\alpha$-nya berubah?" — pertanyaan yang menandakan mereka sudah berpikir tentang hubungan, bukan posisi.
 
 Pertanyaan semacam itu tidak bisa saya beli dengan lembar soal yang gambarnya asal. Dia lahir dari gambar yang cukup jujur sehingga siswa berani bermain dengannya.
 

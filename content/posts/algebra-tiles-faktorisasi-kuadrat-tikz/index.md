@@ -11,7 +11,7 @@ math:
   enable: true
 ---
 
-Di kelas VIII semester lalu, saya menulis $x^2 + 5x + 6$ di papan dan bertanya: "Kalau ini dipecah jadi perkalian dua bentuk aljabar, isinya apa?" Jawaban yang muncul pertama bukan jawaban matematika, tapi keluhan: "Bu, ini nggak ada rumusnya di buku, ya?" Seolah faktorisasi itu resep yang harus dihafal, bukan sesuatu yang bisa dilihat.
+Di kelas VIII semester lalu, saya menulis $x^2 + 5x + 6$ di papan dan bertanya: "Kalau ini dipecah jadi perkalian dua bentuk aljabar, isinya apa?" Jawaban yang muncul pertama bukan jawaban matematika, tapi keluhan: "Pak, ini nggak ada rumusnya di buku, ya?" Seolah faktorisasi itu resep yang harus dihafal, bukan sesuatu yang bisa dilihat.
 
 Padahal kalau kita pikirkan, faktorisasi itu sebenarnya soal persegi panjang. $x^2 + 5x + 6$ adalah luas. Pertanyaannya cuma satu: persegi panjang berukuran berapa yang luasnya segitu?
 
@@ -59,7 +59,7 @@ Label dimensi di bawah dan di kiri gambar ($x$, $3$ di bawah; $x$, $2$ di kiri) 
 
 ## Dari Ubin ke Kertas Ber garis
 
-Yang menarik, setelah dua kali pertemuan bermain ubin, siswa mulai bisa "melihat" ubin yang tidak ada. Saya tulis $x^2 + 7x + 10$ tanpa gambar, dan beberapa anak langsung berkomentar: "Sepuluhnya dibagi dua kali lima, Bu, soalnya tujuh harus pas." Mereka tidak lagi menyebutnya rumus — mereka menyebutnya celah yang harus ditutup.
+Yang menarik, setelah dua kali pertemuan bermain ubin, siswa mulai bisa "melihat" ubin yang tidak ada. Saya tulis $x^2 + 7x + 10$ tanpa gambar, dan beberapa anak langsung berkomentar: "Sepuluhnya dibagi dua kali lima, Pak, soalnya tujuh harus pas." Mereka tidak lagi menyebutnya rumus — mereka menyebutnya celah yang harus ditutup.
 
 Apakah semua siswa sampai ke situ? Tidak. Ada yang tetap lebih nyaman dengan daftar pasangan faktor, dan itu tidak apa-apa. Algebra tiles bukan pengganti prosedur, melainkan jembatan: agar saat prosedur dipakai, siswa tahu bahwa di balik simbol-simbol itu ada persegi panjang yang bisa disusun, dicocokkan, dan kadang punya satu ubin kecil yang hilang di pojok — menunggu ditemukan.
 

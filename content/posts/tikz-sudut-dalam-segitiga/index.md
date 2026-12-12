@@ -21,7 +21,7 @@ Saya tertawa, tapi di dalam hati saya tergores. Setahun lebih mengajar, ternyata
 
 Bukti klasiknya sederhana: gambar segitiga di kertas, potong ketiga sudutnya dengan gunting, lalu susun potongan-potongan itu di satu garis lurus. Ketiganya akan rapat dan membentuk sudut $180^\circ$ — sudut lurus.
 
-Saya mengajak siswa melakukannya langsung. Gunting, lem, kertas HVS bekas. Lima belas menit kelas berubah jadi bengkel kecil. Ada yang potongannya miring, ada yang sudutnya terpotong sebagian karena guntingnya tumpul, dan justru dari ketidaksempurnaan itu diskusi muncul: "Bu, kok ada sisa sedikit?" Saya jelaskan bahwa sisa itu bagian dari ketelitian menggambar, bukan pembantahan teorema.
+Saya mengajak siswa melakukannya langsung. Gunting, lem, kertas HVS bekas. Lima belas menit kelas berubah jadi bengkel kecil. Ada yang potongannya miring, ada yang sudutnya terpotong sebagian karena guntingnya tumpul, dan justru dari ketidaksempurnaan itu diskusi muncul: "Pak, kok ada sisa sedikit?" Saya jelaskan bahwa sisa itu bagian dari ketelitian menggambar, bukan pembantahan teorema.
 
 Tapi ketika saya mau mencetak lembar kerja dengan gambar segitiga berlabel $\alpha$, $\beta$, $\gamma$, masalah lama kembali: gambar dari internet sering tidak akurat. Sudut yang di gambar tertulis $60^\circ$ rupanya tergambar $70^\circ$. Bagi mata siswa mungkin tidak masalah, tapi bagi saya itu masalah prinsip: gambar soal boleh sederhana, tidak boleh mengelabui.
 

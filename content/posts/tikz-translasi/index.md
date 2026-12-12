@@ -11,13 +11,13 @@ math:
   enable: true
 ---
 
-Anak-anak kelas VIII saya biasanya tidak kesulitan dengan definisi translasi. "Setiap titik bergeser searah dan sejauh sama," begitu bunyinya di buku. Tapi ketika saya minta mereka menggambar bayangan titik $A(1, 2)$ oleh translasi $\begin{pmatrix} 3 \\ -1 \end{pmatrix}$, di papan tulis muncul segala macam arah panah. Ada yang menggeser tiga satuan ke kanan lalu satu ke atas. Ada yang menukar ordina dan absis. Ada satu anak, Dava, yang menggambar bayangannya persis di titik asal — "soalnya angkanya minus, Bu, jadi hilang," katanya dengan wajah paling yakin di kelas.
+Anak-anak kelas VIII saya biasanya tidak kesulitan dengan definisi translasi. "Setiap titik bergeser searah dan sejauh sama," begitu bunyinya di buku. Tapi ketika saya minta mereka menggambar bayangan titik $A(1, 2)$ oleh translasi $\begin{pmatrix} 3 \\ -1 \end{pmatrix}$, di papan tulis muncul segala macam arah panah. Ada yang menggeser tiga satuan ke kanan lalu satu ke atas. Ada yang menukar ordina dan absis. Ada satu anak, Dava, yang menggambar bayangannya persis di titik asal — "soalnya angkanya minus, Pak, jadi hilang," katanya dengan wajah paling yakin di kelas.
 
 <!--more-->
 
 Dari situ saya sadar bahwa masalahnya bukan definisi, tapi gambar. Translasi adalah transformasi yang paling "bisa dibayangkan" — geser saja — tapi juga paling gampang digambar asal-asalan, karena tidak ada sudut yang harus diukur, tidak ada cermin, tidak ada faktor skala. Cuma panah. Dan panah yang digambar tangan memang sering menipu: satu panah kelihatan lebih panjang dari yang lain padahal seharusnya sama, bayangan bentuknya sedikit melebar karena penggaris bergeser setengah milimeter.
 
-Makanya untuk materi translasi ini saya kembali ke TikZ. Kalau gambar soal ujian dan contoh kelas saya bikin dengan koordinat yang persis, panahnya pasti sama panjang, bayangannya pasti kongruen, dan saya tidak perlu lagi menjawab pertanyaan "Bu, kok gambarnya di buku beda dengan di papan?"
+Makanya untuk materi translasi ini saya kembali ke TikZ. Kalau gambar soal ujian dan contoh kelas saya bikin dengan koordinat yang persis, panahnya pasti sama panjang, bayangannya pasti kongruen, dan saya tidak perlu lagi menjawab pertanyaan "Pak, kok gambarnya di buku beda dengan di papan?"
 
 ![Tiga panah translasi yang sama panjang dari segitiga merah ke bayangannya yang biru](img-translasi.png)
 

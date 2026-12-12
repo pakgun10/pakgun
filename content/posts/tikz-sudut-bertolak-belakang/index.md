@@ -11,7 +11,7 @@ math:
   enable: true
 ---
 
-Minggu lalu, di kelas VIII.B, saya menulis dua garis berpotongan di papan tulis. Cuma dua garis silang, satu titik potong di tengah. Lalu saya tanya, "Kalau sudut di sini saya ukur 65 derajat, berapa sudut di seberangnya?" Saya tunjuk sudut kiri atas dan sudut kanan bawah. Hampir separuh kelas menjawab, "Tidak tahu, Bu, soalnya tidak ada angkanya." Ada juga yang berteriak, "Sama, Pak!" — tapi ketika saya tanya balik, "Kenapa sama?" jawabannya menjadi sunyi senyum. Jawaban "sama" itu benar, tetapi ia lahir dari hafalan, bukan dari penglihatan.
+Minggu lalu, di kelas VIII.B, saya menulis dua garis berpotongan di papan tulis. Cuma dua garis silang, satu titik potong di tengah. Lalu saya tanya, "Kalau sudut di sini saya ukur 65 derajat, berapa sudut di seberangnya?" Saya tunjuk sudut kiri atas dan sudut kanan bawah. Hampir separuh kelas menjawab, "Tidak tahu, Pak, soalnya tidak ada angkanya." Ada juga yang berteriak, "Sama, Pak!" — tapi ketika saya tanya balik, "Kenapa sama?" jawabannya menjadi sunyi senyum. Jawaban "sama" itu benar, tetapi ia lahir dari hafalan, bukan dari penglihatan.
 
 Di situ saya menyadari sesuatu yang sudah berulang berkali-kali di karier mengajar saya: siswa sering tahu *apa* jawabannya, tetapi tidak pernah diberi kesempatan melihat *kenapa*. Sudut bertolak belakang adalah contoh yang bagus. Ia terdengar seperti mantra: "sudut yang berhadapan itu sama". Mantra itu dihafalkan, dipakai di soal, dan dua tahun kemudian lenyap begitu siswa lulus SMP.
 

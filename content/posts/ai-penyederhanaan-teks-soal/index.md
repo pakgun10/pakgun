@@ -77,4 +77,4 @@ Dulu saya menganggap soal cerita yang berbahasa bagus sudah otomatis soal yang b
 
 AI, dalam pengalaman saya, tidak menggantikan pekerjaan menyusun soal. Ia mengambil satu pekerjaan yang melelahkan dan berulang: menulis ulang kalimat yang sama dengan kata-kata yang lebih ringan, tanpa menyentuh jeroannya. Pekerjaan yang paling penting — memutuskan apa yang diukur, memeriksa bahwa maknanya tidak bergeser, dan memutuskan kapan perancah boleh dilepas — tetap milik guru.
 
-Dan Dina? Minggu lalu dia berhenti di tengah soal, mengangkat tangan, dan bertanya, "Bu, kalimat ini maksudnya yang mana dulu — dia beli dulu atau jual dulu?" Itu pertanyaan matematika. Dari dia, soal cerita pertama kali terasa seperti miliknya sendiri.
+Dan Dina? Minggu lalu dia berhenti di tengah soal, mengangkat tangan, dan bertanya, "Pak, kalimat ini maksudnya yang mana dulu — dia beli dulu atau jual dulu?" Itu pertanyaan matematika. Dari dia, soal cerita pertama kali terasa seperti miliknya sendiri.

@@ -17,14 +17,14 @@ Ada satu lembar kertas yang selalu saya simpan di tas: struk belanja. Bukan stru
 
 Awalnya bukan rencana besar. Saya sedang masuk ke materi perbandingan, dan seperti biasa, soal di buku paket menyajikannya dengan rapi: "Harga 3 buku Rp12.000. Berapa harga 5 buku?" Murid bisa. Nilainya bagus. Tapi ada satu hal yang mengganjal di kepala saya: soal seperti itu sudah memberi tahu murid *apa yang harus dihitung*. Di kehidupan nyata, tidak ada yang memberi tahu. Yang ada hanya dua kemasan di rak minimarket dan tanda tanya di kepala: mana yang lebih murah?
 
-Kesempatan datang dari hal sepele. Seorang murid, sebut saja Rahmat, bilang di kelas, "Bu, kemarin saya disuruh ibu beli sabun. Yang isi dua harganya Rp12.500, yang tunggal Rp7.000. Saya ambil yang isi dua, kan keliatan lebih murah." Rahmat mengatakannya dengan yakin sekali, dan setengah kelas mengangguk.
+Kesempatan datang dari hal sepele. Seorang murid, sebut saja Rahmat, bilang di kelas, "Pak, kemarin saya disuruh ibu beli sabun. Yang isi dua harganya Rp12.500, yang tunggal Rp7.000. Saya ambil yang isi dua, kan keliatan lebih murah." Rahmat mengatakannya dengan yakin sekali, dan setengah kelas mengangguk.
 
 Saya tidak langsung menjawab benar atau salah. Saya hanya menulis di papan: **Rp12.500 ÷ 2** dan **Rp7.000 ÷ 1**. Lalu saya diam.
 
 ![](harga-satuan-papan.png)
 *Papan tulis kelas: dua kemasan, dua pembagian, dan keputusan yang sekarang bisa dihitung — bukan ditebak.*
 
-Kelasnya hening sebentar. Lalu ada yang menyahut, "Bu, yang tunggal malah murah?!" Rp6.250 per bungkus versus Rp7.000 per bungkus. Yang isi dua memang lebih murah per satuan — tapi selisihnya hanya Rp750, bukan "jauh lebih murah" seperti kesan pertama. Dan kalau misalnya angkanya sedikit berubah, kesimpulannya bisa terbalik total. Rahmat bengong. Bagus, bengongnya. Itu bengong yang produktif.
+Kelasnya hening sebentar. Lalu ada yang menyahut, "Pak, yang tunggal malah murah?!" Rp6.250 per bungkus versus Rp7.000 per bungkus. Yang isi dua memang lebih murah per satuan — tapi selisihnya hanya Rp750, bukan "jauh lebih murah" seperti kesan pertama. Dan kalau misalnya angkanya sedikit berubah, kesimpulannya bisa terbalik total. Rahmat bengong. Bagus, bengongnya. Itu bengong yang produktif.
 
 ## Struk Masuk Kelas
 
@@ -42,13 +42,13 @@ Setelah beberapa kali kelas seperti ini, ada tiga hal yang saya catat.
 
 **Pertama, unit yang tidak ditulis adalah musuh.** Di struk, "isi 2" kadang tertulis kecil sekali, atau bahkan hanya terbaca dari harga totalnya. Murid yang terbiasa dengan soal buku — di mana data selalu lengkap dan rapi — perlu belajar bahwa di dunia nyata, data kadang harus *dicari*. Ini latihan literasi yang bagus: membaca struk itu juga keterampilan.
 
-**Kedua, konteks menumbuhkan pertanyaan.** Anak-anak mulai bertanya hal-hal yang tidak saya ajarkan: "Bu, kalau diskon 20% dihitung setelah harga satuan atau sebelum?" Pertanyaan seperti itu adalah pintu masuk ke materi aritmetika sosial, dan karena lahir dari kebutuhan mereka sendiri, tidak perlu saya paksa.
+**Kedua, konteks menumbuhkan pertanyaan.** Anak-anak mulai bertanya hal-hal yang tidak saya ajarkan: "Pak, kalau diskon 20% dihitung setelah harga satuan atau sebelum?" Pertanyaan seperti itu adalah pintu masuk ke materi aritmetika sosial, dan karena lahir dari kebutuhan mereka sendiri, tidak perlu saya paksa.
 
 **Ketiga, tidak semua murid butuh angka yang sama.** Untuk murid yang sudah lancar, saya beri struk dengan tiga produk sekaligus dan minta mereka menyusun "peringkat hemat". Untuk yang masih berat dengan pembagian, cukup satu pasang produk. Media yang sama, tangga yang berbeda. Tidak ada yang merasa diberi soal anak kelas satu.
 
 ## Dari Struk ke Kebiasaan
 
-Ada satu momen yang saya simpan di jurnal mengajar saya. Beberapa minggu setelah materi itu, Rahmat datang dengan wajah bangga, "Bu, kemarin di minimarket saya hitung duluan sebelum ibu saya pilih. Yang keluarga Rp9.500 tiga bungkus ternyata lebih murah dari yang tunggal Rp4.000." Saya tanya, "Jadi?" Dia menjawab, "Jadi saya bilang ke ibu, ambil yang tiga bungkus. Ibu saya kaget saya bisa hitung begitu cepat."
+Ada satu momen yang saya simpan di jurnal mengajar saya. Beberapa minggu setelah materi itu, Rahmat datang dengan wajah bangga, "Pak, kemarin di minimarket saya hitung duluan sebelum ibu saya pilih. Yang keluarga Rp9.500 tiga bungkus ternyata lebih murah dari yang tunggal Rp4.000." Saya tanya, "Jadi?" Dia menjawab, "Jadi saya bilang ke ibu, ambil yang tiga bungkus. Ibu saya kaget saya bisa hitung begitu cepat."
 
 Momen seperti itu yang membuat saya percaya bahwa numerasi paling melekat bukan yang dilatih lewat lembar soal tambahan, tapi yang dipakai untuk memecahkan persoalan kecil yang benar-benar milik murid. Harga satuan hanyalah satu contoh. Sama halnya dengan diskon, bunga, atau takaran resep — matematika aritmetika sosial seharusnya diajarkan dari barang-barang yang murid lihat setiap hari, bukan dari tokoh fiktif yang membeli 12 buku tulis dengan harga yang dibulatkan rapi.
 

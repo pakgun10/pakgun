@@ -11,7 +11,7 @@ math:
   enable: true
 ---
 
-Ada satu momen di kelas VIII semester lalu yang sampai sekarang masih saya ingat. Kami sedang membahas perbandingan senilai, dan saya bertanya, "Kalo dua jumlahnya tetap, tapi nilainya makin kecil, itu namanya apa, Neng?" Anak itu menjawab dengan mantap, "Yang ada kata 'berbalik', Bu." Kalimat yang benar, tetapi berbahasa Indonesia campur sisa hafalan. Dia tahu jawabannya ada di halaman tertentu, tapi tidak dianggap sebagai bahasa yang bisa dipakai untuk berpikir.
+Ada satu momen di kelas VIII semester lalu yang sampai sekarang masih saya ingat. Kami sedang membahas perbandingan senilai, dan saya bertanya, "Kalo dua jumlahnya tetap, tapi nilainya makin kecil, itu namanya apa, Neng?" Anak itu menjawab dengan mantap, "Yang ada kata 'berbalik', Pak." Kalimat yang benar, tetapi berbahasa Indonesia campur sisa hafalan. Dia tahu jawabannya ada di halaman tertentu, tapi tidak dianggap sebagai bahasa yang bisa dipakai untuk berpikir.
 
 Dari situ saya mulai sadar sesuatu yang, sejujurnya, agak telat saya tangkap setelah bertahun-tahun mengajar: siswa saya tidak sedang kesulitan matematikanya. Mereka kesulitan **bahasanya**. Istilah seperti "berbalik nilai", "penyebut", "konstan", "substitusi" itu bagi mereka seperti bahasa asing yang kebetulan muncul di buku paket. Kalau bahasanya belum dimiliki, konsepnya tidak pernah benar-benar menempel.
 
@@ -62,7 +62,7 @@ Saya tidak mau menyamarkan keterbatasan eksperimen ini. Ada beberapa hal yang be
 
 1. **Kamus itu butuh disiplin.** Kalau saya lupa mengembalikan ke kamus setiap kali ada istilah baru, dia mati. Dalam dua minggu sibuk persiapan ujian, kamus di kelas saya sempat tidak diisi sama sekali — dan ketika kembali, ada jeda canggung yang harus dihangatkan lagi.
 2. **Definisi siswa tidak selalu akurat.** Ada entri yang secara teknis menyesatkan dan butuh koreksi halus dari saya, dengan cara yang tidak merusak rasa memiliki. Ini keahlian tersendiri yang saya masih terus mengasah.
-3. **Efeknya pada nilai sulit diukur.** Saya tidak punya angka yang bisa menunjukkan kamus itu menaikkan hasil belajar. Yang saya punya hanya pengamatan kualitatif: siswa lebih sering memakai istilah dengan tepat, lebih berani bertanya "kalau 'berbalik nilai' itu maksudnya gimana, Bu?", dan lebih jarang menghafal tanpa mengerti.
+3. **Efeknya pada nilai sulit diukur.** Saya tidak punya angka yang bisa menunjukkan kamus itu menaikkan hasil belajar. Yang saya punya hanya pengamatan kualitatif: siswa lebih sering memakai istilah dengan tepat, lebih berani bertanya "kalau 'berbalik nilai' itu maksudnya gimana, Pak?", dan lebih jarang menghafal tanpa mengerti.
 
 ## Catatan untuk Bapak/Ibu yang Mau Mencoba
 

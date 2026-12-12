@@ -11,7 +11,7 @@ math:
   enable: true
 ---
 
-Materi konversi suhu mungkin terlihat sepele di mata kita. Tiga rumus, sedikit aljabar, selesai. Tetapi setiap tahun, di setiap kelas tujuh yang saya ajari, saya selalu menemukan wajah yang sama: murid yang menghafal $\frac{C}{5} = \frac{R}{4} = \frac{F-32}{9}$ tanpa pernah benar-benar tahu apa yang sedang mereka bandingkan. Bulan lalu ada Nia, murid yang selalu paling cepat mengangkat tangan, bertanya sambil menggaruk kepala, "Bu, kalau $F$ kok dikurangi dulu 32, yang Celcius dan Reamur nggak usah? Memangnya beda jalan?" Dan seperti biasa, pertanyaan paling sederhana itulah yang paling sulit dijawab dengan mulut saja.
+Materi konversi suhu mungkin terlihat sepele di mata kita. Tiga rumus, sedikit aljabar, selesai. Tetapi setiap tahun, di setiap kelas tujuh yang saya ajari, saya selalu menemukan wajah yang sama: murid yang menghafal $\frac{C}{5} = \frac{R}{4} = \frac{F-32}{9}$ tanpa pernah benar-benar tahu apa yang sedang mereka bandingkan. Bulan lalu ada Nia, murid yang selalu paling cepat mengangkat tangan, bertanya sambil menggaruk kepala, "Pak, kalau $F$ kok dikurangi dulu 32, yang Celcius dan Reamur nggak usah? Memangnya beda jalan?" Dan seperti biasa, pertanyaan paling sederhana itulah yang paling sulit dijawab dengan mulut saja.
 
 <!--more-->
 

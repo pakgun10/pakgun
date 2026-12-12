@@ -66,7 +66,7 @@ Tanda siku di $O$ saya gambar manual dengan tiga segmen pendek: naik 0.35, ke sa
 
 ## Satu perangkap yang saya alami sendiri
 
-Gambar pertama yang saya buat untuk tema ini gagal dengan cara yang memalukan: saya menggambar belah ketupat dengan koordinat $(0,3)$, $(2.9,0)$, $(0,-3)$, $(-2.9,0)$. Niatnya supaya terlihat "agak pipih" biar tidak monoton. Tapi ketika saya cetak dan perbesar, siswa di kelas langsung berkomentar: "Bu, kok diagonalnya kayak nggak lurus?"
+Gambar pertama yang saya buat untuk tema ini gagal dengan cara yang memalukan: saya menggambar belah ketupat dengan koordinat $(0,3)$, $(2.9,0)$, $(0,-3)$, $(-2.9,0)$. Niatnya supaya terlihat "agak pipih" biar tidak monoton. Tapi ketika saya cetak dan perbesar, siswa di kelas langsung berkomentar: "Pak, kok diagonalnya kayak nggak lurus?"
 
 Dia memang lurus — secara matematika. Yang tidak lurus adalah persepsi kita: diagonal yang hampir tapi tidak persis sama panjang di kedua sisi titik potong membuat mata mengira ada kemiringan. Sejak itu saya berpegang pada satu aturan untuk bangun yang punya sifat simetri: **jangan mencari keunikan di tempat yang sifatnya harus tetap**. Kalau ingin belah ketupat terlihat berbeda, ubah proporsinya keseluruhan — skala, ketebalan garis, posisi di halaman — bukan dengan mengorbankan tegak lurusnya atau kesamaan pembagian diagonalnya. TikZ membuat aturan ini gratis: koordinat yang simetris menghasilkan gambar yang simetris, dan variasi bisa dicari di luar geometrinya.
 

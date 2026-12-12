@@ -54,7 +54,7 @@ Perhatikan garis putus-putus dari puncak ke sisi atas persegi panjang. Garis kec
 
 ## Ketika Siswa Ditunjukkan Gambar yang Konsisten
 
-Efeknya di kelas terasa di pertanyaan yang berubah. Dulu, setelah saya tunjukkan contoh, pertanyaan yang muncul biasanya "Bu, rumusnya mana yang dipakai?" Sekarang, dengan gambar yang jelas, pertanyaan yang muncul justru soal gambar itu sendiri: "Lho, kenapa garis tingginya diturunkan ke situ, Bu? Bukannya ke sisi miring?"
+Efeknya di kelas terasa di pertanyaan yang berubah. Dulu, setelah saya tunjukkan contoh, pertanyaan yang muncul biasanya "Pak, rumusnya mana yang dipakai?" Sekarang, dengan gambar yang jelas, pertanyaan yang muncul justru soal gambar itu sendiri: "Lho, kenapa garis tingginya diturunkan ke situ, Pak? Bukannya ke sisi miring?"
 
 Itu pertanyaan yang saya tunggu bertahun-tahun. Karena kalau siswa sampai bertanya begitu, artinya dia melihat ada pilihan yang harus diputuskan — dan keputusan itulah inti dari bangun gabungan, bukan penjumlahan dua luas. Setelah keputusan itu dipahami, rumusnya cuma formalitas.
 

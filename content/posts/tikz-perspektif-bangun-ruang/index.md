@@ -12,7 +12,7 @@ math:
   enable: true
 ---
 
-Malam itu saya sedang menyiapkan soal volume balok untuk kelas VIII. Gambar baloknya saya buat seperti biasa: paralelogram di atas, paralelogram di bawah, empat garis menghubungkan. Saat dicetak, saya sendiri yang sempat bingung. Balok itu terlihat seperti kotak yang diremas dari samping. Siswa yang duduk di bangku belakang bahkan bertanya, "Bu, ini yang mana depannya?"
+Malam itu saya sedang menyiapkan soal volume balok untuk kelas VIII. Gambar baloknya saya buat seperti biasa: paralelogram di atas, paralelogram di bawah, empat garis menghubungkan. Saat dicetak, saya sendiri yang sempat bingung. Balok itu terlihat seperti kotak yang diremas dari samping. Siswa yang duduk di bangku belakang bahkan bertanya, "Pak, ini yang mana depannya?"
 
 Pertanyaan sederhana itu menyadarkan saya bahwa menggambar bangun ruang bukan sekadar "nggambar kubus". Ada konvensi visual yang membuat mata kita percaya bahwa gambar dua dimensi itu mewakili benda tiga dimensi. Konvensi itu namanya perspektif. Dan seperti topik-topik TikZ lain yang saya tulis di blog ini, saya ingin gambar di lembar soal jujur: jarak dan sudut yang digambar sesuai dengan yang bisa dipertanggungjawabkan, bukan asal terlihat seperti kotak.
 
@@ -75,7 +75,7 @@ Ketiga, **skala di bidang belakang**. Kalau bidang belakang digambar terlalu bes
 
 ## Kalau Dipakai di Kelas
 
-Untuk siswa SMP, saya tidak bermaksud mengajarkan proyeksi sebagai materi resmi. Yang saya tuju lebih sederhana: mereka membiasakan membaca gambar ruang dengan kritis. Ketika bertemu soal volume limas yang gambarnya buruk, mereka berani protes: "Bu, ini titik puncaknya di mana?" Kemampuan menanyakan itu jauh lebih berharga daripada hafal gambar.
+Untuk siswa SMP, saya tidak bermaksud mengajarkan proyeksi sebagai materi resmi. Yang saya tuju lebih sederhana: mereka membiasakan membaca gambar ruang dengan kritis. Ketika bertemu soal volume limas yang gambarnya buruk, mereka berani protes: "Pak, ini titik puncaknya di mana?" Kemampuan menanyakan itu jauh lebih berharga daripada hafal gambar.
 
 Bapak/Ibu yang ingin mencoba, silakan ambil kode lengkapnya di bawah, ubah koordinat titik hilangnya, dan lihat apa yang terjadi. TikZ membuat eksperimen semacam ini jadi murah: satu angka bergeser, wajah rumah pun berubah.
 

@@ -11,7 +11,7 @@ math:
   enable: true
 ---
 
-Materi lingkaran di kelas VIII hampir selalu saya buka dengan pertanyaan yang terdengar sepele: "Kalau saya titik satu titik di papan, lalu menggambar banyak titik lain yang jaraknya sama dari titik pertama, bentuk apa yang muncul?" Anak-anak menjawab berdesakan: "Lingkaran, Bu!" Benar. Tapi begitu saya lanjutkan — "Sekarang sebutkan bagian-bagiannya" — jawaban mereka menurun drastis. Jari-jari, kata beberapa. Diameter, kata yang lain. Tali busur, biasanya hanya dari anak yang mengingat buku paketnya semalam. Apotema? Hampir selalu hening.
+Materi lingkaran di kelas VIII hampir selalu saya buka dengan pertanyaan yang terdengar sepele: "Kalau saya titik satu titik di papan, lalu menggambar banyak titik lain yang jaraknya sama dari titik pertama, bentuk apa yang muncul?" Anak-anak menjawab berdesakan: "Lingkaran, Pak!" Benar. Tapi begitu saya lanjutkan — "Sekarang sebutkan bagian-bagiannya" — jawaban mereka menurun drastis. Jari-jari, kata beberapa. Diameter, kata yang lain. Tali busur, biasanya hanya dari anak yang mengingat buku paketnya semalam. Apotema? Hampir selalu hening.
 
 Hening itu bukan karena anaknya malas. Apotema memang bagian yang paling jarang kelihatan: dia tidak digambar di banyak soal, dia hanya "ada" di dalam lingkaran, garis pendek dari pusat yang berhenti tepat di tengah sebuah tali busur. Dan di lembar soal buatan saya sendiri dulu, apotema sering digambar tidak tegak lurus terhadap tali busurnya — cukup miring sehingga kalau dilihat sekilas tidak masalah, tapi kalau diukur, keliru. Anak yang jujur mengukur akan menemukan inkonsistensi itu. Beberapa akan bertanya. Sebagian besar hanya diam dan menurunkan rasa tidak percaya pada gambar-gambar di lembar matematika.
 
@@ -80,7 +80,7 @@ Perhatikan juga bahwa apotema tidak lain adalah *jari-jari terpendek yang mengar
 
 ## Hening yang akhirnya terisi
 
-Kelas terakhir yang memakai gambar ini berjalan berbeda dari tahun-tahun sebelumnya. Ketika saya tanya lagi di akhir pertemuan, "Apa itu apotema?", anak-anak tidak lagi menjawab dengan tatapan kosong. Satu anak bahkan menjawab dengan analoginya sendiri: "Jalan pintas dari pusat ke tali, Bu. Yang paling pendek."
+Kelas terakhir yang memakai gambar ini berjalan berbeda dari tahun-tahun sebelumnya. Ketika saya tanya lagi di akhir pertemuan, "Apa itu apotema?", anak-anak tidak lagi menjawab dengan tatapan kosong. Satu anak bahkan menjawab dengan analoginya sendiri: "Jalan pintas dari pusat ke tali, Pak. Yang paling pendek."
 
 Saya mencatat jawaban itu di jurnal digital saya malam harinya, karena itu bukan jawaban buku paket — itu bukti bahwa gambar yang jujur menumbuhkan pemahaman yang juga jujur. Anak bisa melihat dari gambar bahwa $OM$ memang terpendek dibanding jari-jari yang miring ke arah $A$ atau $B$, dan penemuan itu dia rumuskan dengan bahasanya sendiri.
 

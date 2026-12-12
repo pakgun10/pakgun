@@ -61,7 +61,7 @@ Tembereng logikanya sedikit berbeda. Pembatasnya adalah busur (dari $150^\circ$ 
 
 Perhatikan: di sini `-- cycle` menutup dari titik akhir busur ($F$) langsung ke titik awal ($E$). Garis lurus itu *adalah* tali busurnya. Jadi satu baris `-- cycle` sekaligus jadi pembatas dan jadi tali busur yang mau saya tunjukkan ke anak. Efisien, dan jujur secara geometri.
 
-Kalau anak menanyakan "Bu, kok temberengnya kurus, juringnya gemuk?", itu justru pintu diskusi bagus. Tembereng $80^\circ$ memang lebih kecil luasnya daripada juring $80^\circ$ — karena juring mendapat tambahan segitiga $OEF$ yang tidak dimiliki tembereng. Rumusnya pun bicara begitu:
+Kalau anak menanyakan "Pak, kok temberengnya kurus, juringnya gemuk?", itu justru pintu diskusi bagus. Tembereng $80^\circ$ memang lebih kecil luasnya daripada juring $80^\circ$ — karena juring mendapat tambahan segitiga $OEF$ yang tidak dimiliki tembereng. Rumusnya pun bicara begitu:
 
 $$L_{\text{juring}} = \frac{\theta}{360^\circ} \cdot \pi r^2, \qquad L_{\text{tembereng}} = L_{\text{juring}} - L_{\Delta OEF}$$
 

@@ -63,7 +63,7 @@ Langkah praktisnya sederhana, dan tidak butuh aplikasi apa pun:
 
 - **Normalisasi dulu.** Saya ceritakan sendiri di depan kelas bahwa saya dulu juga menghitung dengan jari, dan beberapa orang dewasa di bidang yang butuh hitung cepat tetap pakai teknik jari tertentu. Malu yang tidak dibicarakan tidak akan hilang sendiri.
 - **Lalu geser, jangan larang.** Latihan hitung cepat lima menit dengan satu aturan: jawab boleh pakai cara apa pun, tapi setelah tiga pertemuan, jumlah $7 + 8$ harus muncul "tanpa jari". Tidak dihukum kalau belum — hanya dicatat sendiri oleh siswa di kartu kemajuannya, kapan strateginya mulai terasa otomatis.
-- **Minta siswa menjelaskan strateginya.** Ini bagian favorit saya. Yang jawab $9 + 6$ cepat, saya tanya, "Kamu lihat apa di kepalamu?" Jawabannya beragam: "Sembilan kurang satu dari sepuluh, Bu," atau "Enam tambah enam dikurangi satu." Ketiak siswa saling mendengar strategi satu sama lain, mereka belajar bahwa ada banyak jalan, dan jari hanya salah satu dari jalan awal.
+- **Minta siswa menjelaskan strateginya.** Ini bagian favorit saya. Yang jawab $9 + 6$ cepat, saya tanya, "Kamu lihat apa di kepalamu?" Jawabannya beragam: "Sembilan kurang satu dari sepuluh, Pak," atau "Enam tambah enam dikurangi satu." Ketiak siswa saling mendengar strategi satu sama lain, mereka belajar bahwa ada banyak jalan, dan jari hanya salah satu dari jalan awal.
 
 ![Tiga jalan menuju 9+6: hitung semua, kumpulkan ke sepuluh, ambil dari jarak](jari-tiga-jalan.png)
 *Tiga jalan menuju $9 + 6$: semua jalan sah, yang membedakan hanya efisiensinya.*

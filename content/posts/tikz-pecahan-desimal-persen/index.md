@@ -11,7 +11,7 @@ math:
   enable: true
 ---
 
-Ada satu momen yang saya masih ingat sampai sekarang. Saat membahas soal diskon di kelas delapan, saya menulis di papan: diskon 25% artinya kita membayar 75% dari harga. Seorang anak mengangkat tangan dan berkata, "Bu, kok tiba-tiba jadi pecahan? Tadi persen, sekarang $\frac{3}{4}$?" Dia tidak sedang bercanda. Di kepala dia, persen itu satu jenis bilangan, pecahan jenis lain, desimal jenis lain lagi -- tiga makhluk berbeda yang kebetulan sering saling menggantikan di papan tulis.
+Ada satu momen yang saya masih ingat sampai sekarang. Saat membahas soal diskon di kelas delapan, saya menulis di papan: diskon 25% artinya kita membayar 75% dari harga. Seorang anak mengangkat tangan dan berkata, "Pak, kok tiba-tiba jadi pecahan? Tadi persen, sekarang $\frac{3}{4}$?" Dia tidak sedang bercanda. Di kepala dia, persen itu satu jenis bilangan, pecahan jenis lain, desimal jenis lain lagi -- tiga makhluk berbeda yang kebetulan sering saling menggantikan di papan tulis.
 
 <!--more-->
 
@@ -71,7 +71,7 @@ Yang perlu dijaga justru di bagian lain: garis bilangan harus dibagi 8 bagian su
 
 Cara saya memakai gambar ini biasanya seperti ini: saya tunjukkan gambar tanpa angka di labelnya dulu, lalu tanya, "tunjukkan bagian mana yang terarsir di gambar ketiga?" Ketika siswa bilang "tiga dari empat" untuk gambar pertama, saya minta dia menaksir posisi titik di garis bilangan sebelum saya kasih tahu letaknya. Ketegangan kecil antara "menaksir" dan "memastikan" itu, dari pengalaman saya, lebih membekas daripada langsung diberi tahu.
 
-Setelah ketiga bagian gambar terbaca, baru pertanyaan pemantik ditampilkan: "kalau gambar pertama bilang $\frac{3}{4}$ dan gambar ketiga bilang $75\%$, apakah keduanya bilangan yang sama atau kebetulan mirip?" Jawaban yang saya harap bukan "ya, Bu" -- tapi argumen: karena yang terarsir sama besar, karena titik di garis bilangan sama tempatnya, karena porsinya sama. Kesetaraan yang dibuktikan dari gambar, bukan dari rumus konversi yang dihafal.
+Setelah ketiga bagian gambar terbaca, baru pertanyaan pemantik ditampilkan: "kalau gambar pertama bilang $\frac{3}{4}$ dan gambar ketiga bilang $75\%$, apakah keduanya bilangan yang sama atau kebetulan mirip?" Jawaban yang saya harap bukan "ya, Pak" -- tapi argumen: karena yang terarsir sama besar, karena titik di garis bilangan sama tempatnya, karena porsinya sama. Kesetaraan yang dibuktikan dari gambar, bukan dari rumus konversi yang dihafal.
 
 Menariknya, dari gambar ini siswa juga bisa menemukan sendiri kenapa $0{,}75$ dan $75\%$ punya hubungan yang begitu langsung: karena persen memang artinya "per seratus", dan desimal dengan dua angka di belakang koma juga menyebut bilangan dalam potongan seperseratus. Tanda koma dan tanda % itu, kalau mau, hanya dua cara penulisan untuk bilangan dengan penyebut seratus yang sama. Siswa yang menemukan ini sendiri jarang lagi tertukar di soal berikutnya.
 
