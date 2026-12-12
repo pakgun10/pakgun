@@ -1,0 +1,28 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{tikz}
+
+\begin{document}
+\begin{tikzpicture}[x=0.85cm, y=0.045cm]
+  % kisi dan sumbu: waktu 0-10 menit, volume 0-120 liter
+  \draw[gray!40, very thin] (0,0) grid[xstep=2, ystep=20] (10,120);
+  \draw[->, thick] (0,0) -- (10.8,0) node[below right] {waktu (menit)};
+  \draw[->, thick] (0,0) -- (0,132) node[above] {volume (liter)};
+
+  % label sumbu
+  \foreach \x in {0,2,4,6,8,10}
+    \node[below] at (\x,0) {\x};
+  \foreach \y in {0,20,40,60,80,100,120}
+    \node[left] at (0,\y) {\y};
+
+  % tiga ruas pengisian: curam, datar, landai
+  % laju ruas 1: (80-0)/(4-0)   = 20 liter/menit
+  % laju ruas 2: (80-80)/(6-4)  = 0  liter/menit (keran ditutup)
+  % laju ruas 3: (120-80)/(10-6)= 10 liter/menit
+  \draw[very thick, blue!60!black]
+    (0,0) -- (4,80) -- (6,80) -- (10,120);
+
+  % titik-titik sudut
+  \foreach \x/\y in {0/0, 4/80, 6/80, 10/120}
+    \fill[orange!85!black] (\x,\y) circle (2.6pt);
+\end{tikzpicture}
+\end{document}
