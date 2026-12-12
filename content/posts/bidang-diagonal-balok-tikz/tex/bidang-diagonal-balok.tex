@@ -1,0 +1,53 @@
+\documentclass[tikz]{standalone}
+\usepackage{xcolor}
+\definecolor{pagebg}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\begin{document}
+\begin{tikzpicture}[scale=1.0, line join=round]
+  % halaman gelap
+  \fill[pagebg] (-1.5,-2.5) rectangle (14,7.5);
+  % Balok 8 x 6 x 4, proyeksi oblique: sumbu y digambar miring 30 derajat.
+  % Titik: A(0,0,0) B(8,0,0) C(8,6,0) D(0,6,0) E(0,0,4) F(8,0,4) G(8,6,4) H(0,6,4)
+  % proyeksi: (x + 0.45*y*cos30, z + 0.45*y*sin30)
+  \newcommand{\obs}[3]{({#1+0.39*#2},{#3+0.225*#2})}
+  % alas
+  \path \obs{0}{0}{0} coordinate (A);
+  \path \obs{8}{0}{0} coordinate (B);
+  \path \obs{8}{6}{0} coordinate (C);
+  \path \obs{0}{6}{0} coordinate (D);
+  % atas
+  \path \obs{0}{0}{4} coordinate (E);
+  \path \obs{8}{0}{4} coordinate (F);
+  \path \obs{8}{6}{4} coordinate (G);
+  \path \obs{0}{6}{4} coordinate (H);
+  % sisi belakang & atas (tidak terlihat penuh, digambar dulu)
+  \draw[white!60!pagebg, dashed] (D) -- (C);
+  \draw[white!60!pagebg, dashed] (D) -- (H);
+  \draw[white!60!pagebg, dashed] (D) -- (A);
+  \draw[white!60!pagebg, dashed] (C) -- (G);
+  % sisi depan
+  \draw[white, thick] (A) -- (B) -- (F) -- (E) -- cycle;
+  \draw[white, thick] (B) -- (C);
+  \draw[white, thick] (E) -- (H);
+  \draw[white, thick] (F) -- (G);
+  \draw[white, thick] (H) -- (G);
+  \draw[white, thick] (G) -- (C);
+  % Bidang diagonal: persegi panjang A-C-G-E
+  \fill[aksen, opacity=0.28] (A) -- (C) -- (G) -- (E) -- cycle;
+  \draw[aksen, very thick] (A) -- (C) -- (G) -- (E) -- cycle;
+  % diagonal bidang
+  \draw[aksen, very thick] (A) -- (G);
+  \draw[aksen, thick, dashed] (C) -- (E);
+  % label
+  \node[white, below left] at (A) {\small $A$};
+  \node[white, below right] at (B) {\small $B$};
+  \node[white, right] at (C) {\small $C$};
+  \node[white!70!pagebg, above left] at (D) {\small $D$};
+  \node[white, left] at (E) {\small $E$};
+  \node[white, below right] at (F) {\small $F$};
+  \node[white, above right] at (G) {\small $G$};
+  \node[white!70!pagebg, above left] at (H) {\small $H$};
+  \node[aksen] at (5,-1.9) {\small $d^2 = p^2 + l^2 + t^2$};
+  \node[aksen] at (11.8,-1.9) {\small $\overline{AG}$ : diagonal ruang};
+\end{tikzpicture}
+\end{document}
