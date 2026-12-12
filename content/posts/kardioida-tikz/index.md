@@ -5,7 +5,7 @@ date: 2026-12-12T02:00:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Menggambar kardioida r = 2(1 - cos θ) dengan TikZ: satu cusp, satu lingkaran bantu, dan persoalan orientasi kutub yang nyaris membuat saya menyerah."
-featuredImage: "featured-image.png"
+featuredImage: "featured-image.webp"
 tags: ["Kardioida", "Koordinat Kutub", "Kurva", "TikZ"]
 categories: ["Matematika"]
 
