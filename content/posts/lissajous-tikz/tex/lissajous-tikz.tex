@@ -1,0 +1,15 @@
+\documentclass[tikz]{standalone}
+\definecolor{pagebg}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\begin{document}
+\begin{tikzpicture}[line cap=round,line join=round,>=stealth,x=1cm,y=1cm]
+\fill[pagebg] (-4.6,-3.6) rectangle (4.6,3.6);
+\draw[gray!50,very thin] (-4.2,-3.2) grid[step=0.7] (4.2,3.2);
+\draw[->,white!70] (-4.2,0) -- (4.3,0) node[right,white] {$x$};
+\draw[->,white!70] (0,-3.2) -- (0,3.4) node[above,white] {$y$};
+\draw[aksen,line width=1.4pt,smooth,samples=400,domain=0:360,variable=\t]
+  plot ({3*sin(3*\t+90)},{3*sin(2*\t)});
+\fill[white] ({3*sin(3*90+90)},{3*sin(2*90)}) circle (0.09);
+\node[white,font=\small] at (0,-3.55) {$x(t)=3\sin(3t+90^\circ),\quad y(t)=3\sin(2t)$};
+\end{tikzpicture}
+\end{document}
