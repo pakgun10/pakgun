@@ -1,0 +1,52 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{bg}{HTML}{171D2B}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{teks}{HTML}{FFFFFF}
+\definecolor{abu}{HTML}{8B9BB4}
+\pagecolor{bg}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=1.1pt,%
+    every node/.style={text=teks,font=\sffamily\small}]
+  % alas segitiga ABC (dilihat dari depan-atas)
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (5,0);
+  \coordinate (C) at (3.4,-1.6);
+  \coordinate (T) at (2.2,4.2); % titik puncak
+  \coordinate (K) at (2.2,0);   % proyeksi puncak di alas
+
+  % sisi yang tampak (terang)
+  \draw[aksen,thick] (A) -- (B);
+  \draw[aksen,thick] (B) -- (T);
+  \draw[aksen,thick] (A) -- (T);
+  % sisi tersembunyi (abu, putus-putus)
+  \draw[abu,dashed,thick] (A) -- (C);
+  \draw[abu,dashed,thick] (C) -- (T);
+  \draw[abu,dashed,thick] (B) -- (C);
+
+  % tinggi limas: garis dari puncak tegak lurus bidang alas
+  \draw[teks,thick] (T) -- (K);
+  \draw[teks,fill=teks] (K) circle (1.6pt);
+
+  % penanda siku-siku di K (bidang alas vs tinggi)
+  \draw[teks,thin] (1.7,0) -- (1.7,0.5) -- (2.2,0.5);
+
+  % label titik
+  \node[below left=1pt] at (A) {$A$};
+  \node[below right=1pt] at (B) {$B$};
+  \node[below right=2pt] at (C) {$C$};
+  \node[above=2pt] at (T) {$T$};
+  \node[below=3pt,teks!70] at (K) {$K$};
+
+  % label tinggi
+  \node[above left=0pt,rotate=0,teks!80] at (1.35,2.1) {$t$};
+
+  % keterangan bidang alas
+  \node[below=10pt,abu,font=\sffamily\footnotesize] at (2.2,-1.6)
+    {Alas: segitiga $ABC$};
+
+  % panjang sisi sebagai contoh (tegak sama panjang)
+  \node[above right=1pt,aksen,font=\sffamily\footnotesize] at (2.9,2.7)
+    {Tegak: sama panjang};
+\end{tikzpicture}
+\end{document}
