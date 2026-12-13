@@ -1,0 +1,74 @@
+% Daerah arsiran dengan clip TikZ
+% Pendamping artikel: Yang Diarsir Itu yang Dihitung
+% Kompilasi: pdflatex daerah-arsiran-clip.tex
+\documentclass[11pt]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{patterns}
+\usepackage{amsmath}
+
+\title{Menggambar Daerah Arsiran dengan Clip TikZ}
+\author{Gunanto, S.Pd.}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Sudut Persegi di Luar Lingkaran}
+
+Persegi bersisi $14$ cm, lingkaran berjari-jari $7$ cm menyinggung
+keempat sisi. Daerah persegi di luar lingkaran diarsir.
+Luas arsiran $= 14 \times 14 - \frac{22}{7} \times 7 \times 7
+= 196 - 154 = 42$ cm$^2$.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.35]
+  \begin{scope}
+    \clip (0,0) rectangle (14,14);
+    \fill[gray!35] (0,0) rectangle (14,14);
+    \fill[white] (7,7) circle (7);
+  \end{scope}
+  \draw[thick] (0,0) rectangle (14,14);
+  \draw[thick] (7,7) circle (7);
+  \node[below] at (7,0) {$14$ cm};
+\end{tikzpicture}
+\end{center}
+
+\section{Irisan Dua Lingkaran}
+
+Dua lingkaran berjari-jari $3$ cm yang pusatnya berjarak $3$ cm.
+Daerah irisan (lensa) diarsir: gunting mengikuti lingkaran pertama,
+lalu warnai lingkaran kedua.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.6]
+  \begin{scope}
+    \clip (0,0) circle (3);
+    \fill[gray!35] (3,0) circle (3);
+  \end{scope}
+  \draw[thick] (0,0) circle (3);
+  \draw[thick] (3,0) circle (3);
+  \fill (0,0) circle (2pt);
+  \fill (3,0) circle (2pt);
+\end{tikzpicture}
+\end{center}
+
+\section{Versi Pola Garis Miring untuk Fotokopi}
+
+Gambar pertama yang sama, tetapi arsiran memakai pola garis miring
+agar tetap terbaca setelah difotokopi hitam-putih.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.35]
+  \begin{scope}
+    \clip (0,0) rectangle (14,14);
+    \fill[pattern=north east lines] (0,0) rectangle (14,14);
+    \fill[white] (7,7) circle (7);
+  \end{scope}
+  \draw[thick] (0,0) rectangle (14,14);
+  \draw[thick] (7,7) circle (7);
+  \node[below] at (7,0) {$14$ cm};
+\end{tikzpicture}
+\end{center}
+
+\end{document}
