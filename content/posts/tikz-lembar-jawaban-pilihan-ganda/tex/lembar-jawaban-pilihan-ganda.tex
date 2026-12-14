@@ -1,0 +1,46 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+
+% Satu kolom lembar jawaban: 10 baris, pilihan A--D.
+% #1 = nomor soal awal kolom ini, #2 = geser mendatar (cm)
+\newcommand{\kolomjawaban}[2]{%
+  \foreach \n in {0,...,9} {%
+    \pgfmathtruncatemacro{\nomor}{#1+\n}
+    \node[anchor=east] at (#2, -\n*0.85) {\nomor.};
+    \foreach \i/\huruf in {0/A, 1/B, 2/C, 3/D} {%
+      \draw (#2+0.7+\i*1.1, -\n*0.85) circle (0.32);
+      \node at (#2+0.7+\i*1.1, -\n*0.85) {\small \huruf};
+    }
+  }%
+}
+
+\begin{document}
+
+\begin{center}
+  {\large\bfseries Lembar Jawaban}\\[2mm]
+  Pilihan Ganda
+\end{center}
+
+\vspace{4mm}
+\noindent Nama \dotfill\qquad Kelas \dotfill\qquad No.\ Absen \dotfill
+
+\vspace{3mm}
+\noindent\textit{Petunjuk: hitamkan satu lingkaran penuh pada jawaban
+yang benar. Bila ingin mengganti jawaban, hapus sampai bersih lalu
+hitamkan lingkaran yang baru.}
+
+\vspace{6mm}
+\begin{center}
+\begin{tikzpicture}
+  % Kolom kiri: nomor 1--10, kolom kanan: nomor 11--20.
+  % Untuk 30 soal, tambahkan \kolomjawaban{21}{...} dan sesuaikan
+  % geser mendatarnya; untuk pilihan A--E, tambahkan 4/E pada
+  % daftar huruf di perintah \kolomjawaban di atas.
+  \kolomjawaban{1}{0}
+  \kolomjawaban{11}{8.5}
+\end{tikzpicture}
+\end{center}
+
+\end{document}
