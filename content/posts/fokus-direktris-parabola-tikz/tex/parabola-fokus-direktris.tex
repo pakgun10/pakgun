@@ -1,0 +1,30 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{latar}{HTML}{171D2B}
+\begin{document}
+\pagecolor{latar}
+\begin{tikzpicture}[scale=1.6,color=white,line width=1pt,
+  axis/.style={thin,gray!60},pt/.style={fill=aksen,draw=aksen}]
+\draw[axis,-{stealth}] (-1.2,0)--(5.2,0) node[right]{};
+\draw[axis,-{stealth}] (0,-2.6)--(0,4.0) node[above]{};
+% parabola y^2 = 2px with p=2 => y^2=4x
+\draw[aksen,very thick,variable=\t,domain=-2.35:2.35,samples=200]
+ plot({\t*\t/2},{\t});
+% focus
+\fill[pt] (1,0) circle (2.2pt) node[below=3pt,white]{$F(1,0)$};
+% directrix
+\draw[thick,gray!80] (-1.6,-2.4)--(-1.6,3.6) node[above,white]{direktris $\ell:\,x=-1$};
+% point P on parabola, t=1.6: (1.28,1.6)
+\fill[pt] (1.28,1.6) circle (2.2pt) node[above right,white]{$P$};
+% segment PF
+\draw[dashed,white] (1.28,1.6)--(1,0) node[midway,sloped,above,white]{\small $PF$};
+% foot of perpendicular to directrix: L(-1,1.6)
+\fill[pt] (-1,1.6) circle (2.2pt) node[left=2pt,white]{$L$};
+\draw[dashed,white] (1.28,1.6)--(-1,1.6) node[midway,above,white]{\small $PL$};
+% right angle mark at L
+\draw[thin,white] (-0.8,1.6)--(-0.8,1.42)--(-0.62,1.42);
+% tick at intersection of axis and directrix
+\draw[thin,white] (-1,-0.08)--(-1,0.08);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,25 @@
+\documentclass[tikz]{standalone}
+\usepackage{amsmath}
+\definecolor{aksen}{HTML}{F7B538}
+\definecolor{latar}{HTML}{171D2B}
+\begin{document}
+\pagecolor{latar}
+\begin{tikzpicture}[scale=1.5,color=white,line width=1pt,
+  axis/.style={thin,gray!60},pt/.style={fill=aksen,draw=aksen}]
+\draw[axis,-{stealth}] (-1.2,0)--(5.4,0);
+\draw[axis,-{stealth}] (0,-2.4)--(0,3.6);
+\draw[aksen,very thick,variable=\t,domain=-2.05:2.05,samples=200]
+ plot({\t*\t/2},{\t});
+\fill[pt] (1,0) circle (2.2pt) node[below=3pt,white]{$F$};
+\draw[thick,gray!80] (-1.6,-2.2)--(-1.6,3.2) node[above,white]{$\ell$};
+% several points, each with PF and PL
+\foreach \t in {-1.9,-1.1,0,1.1,1.9}{
+  \coordinate (P) at (\t*\t/2,\t);
+  \fill[pt] (P) circle (1.9pt);
+  \fill[pt] (\t*\t/2,\t) circle (0pt);
+  \draw[very thin,gray!70] (P)--(1,0);
+  \draw[very thin,gray!70] (P)--(-1,\t);
+}
+\node[white,font=\small] at (3.4,-1.6) {$PF=PL$ untuk setiap $P$};
+\end{tikzpicture}
+\end{document}
