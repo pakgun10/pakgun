@@ -1,6 +1,6 @@
 ---
 title: "Ketika Siswa Minta Soal yang Lebih Mudah"
-date: 2026-12-20T02:40:00+07:00
+date: 2026-12-19T23:59:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Seorang siswa berbisik minta soal yang lebih mudah. Permintaan itu membuat saya menoleh ke lembar soal saya sendiri dan menilai ulang apa yang sebenarnya saya uji."
