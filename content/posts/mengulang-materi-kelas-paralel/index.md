@@ -1,6 +1,6 @@
 ---
 title: "Materi yang Sama, Dua Kelas yang Berbeda"
-date: 2026-12-21T09:00:00+07:00
+date: 2026-12-22T05:40:00+07:00
 draft: false
 authors: ["Gunanto"]
 description: "Refleksi tentang mengajar materi yang sama di dua kelas paralel dan mengapa hasilnya tidak pernah benar-benar sama."
